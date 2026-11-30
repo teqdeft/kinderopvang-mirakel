@@ -25,6 +25,30 @@ function mirakel_assets() {
 add_action( 'wp_enqueue_scripts', 'mirakel_assets' );
 
 /**
+ * Favicon: the coloured Mirakel M. A Site Icon set in WordPress (Appearance → Customize) takes precedence.
+ */
+function mirakel_favicon() {
+	if ( has_site_icon() ) {
+		return;
+	}
+	printf( '<link rel="icon" href="%s" sizes="32x32" type="image/png">' . "\n", esc_url( mirakel_asset( 'img/shared/favicon-32.png' ) ) );
+	printf( '<link rel="icon" href="%s" type="image/svg+xml">' . "\n", esc_url( mirakel_asset( 'svg/shared/favicon.svg' ) ) );
+	printf( '<link rel="apple-touch-icon" href="%s">' . "\n", esc_url( mirakel_asset( 'img/shared/apple-touch-icon.png' ) ) );
+}
+add_action( 'wp_head', 'mirakel_favicon', 5 );
+
+/**
+ * Requests for /favicon.ico get the Mirakel icon instead of WordPress's default W logo.
+ */
+function mirakel_favicon_ico() {
+	if ( ! has_site_icon() ) {
+		wp_redirect( mirakel_asset( 'img/shared/favicon-32.png' ) );
+		exit;
+	}
+}
+add_action( 'do_faviconico', 'mirakel_favicon_ico' );
+
+/**
  * Preconnect to Google Fonts.
  */
 function mirakel_resource_hints( $urls, $relation ) {
