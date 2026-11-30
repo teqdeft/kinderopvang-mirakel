@@ -1,0 +1,462 @@
+/* ---- vacancy.html: page styles ---- */
+
+  /* Vacancy page only; shared styles live in css/mirakel.css */
+  .label{line-height:1.4;}
+  .label img{height:21px;}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+  button.knop{border:0;padding:0;background:none;cursor:pointer;}
+  :focus-visible{outline:2px solid var(--navy);outline-offset:3px;}
+
+  /* ---------- Hero ---------- */
+  .hero{height:877.81px;padding-top:115.81px;background:linear-gradient(to bottom,#fbf8f3 0%,#f7f2ea 60%,#eef2fa 100%);}
+  .hero .inhoud{position:relative;display:flex;gap:80px;align-items:center;padding:100px 120px 0;}
+  .hero .tekst{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
+  .kruimel{font:400 14px/1.6 var(--sans);color:var(--muted);white-space:pre;}
+  .kruimel a{color:inherit;}
+  .kruimel a:hover{text-decoration:underline;}
+  /* Source Serif 4 runs ~60px wider than Figma's Source Serif Pro here, so the Figma line breaks are fixed explicitly. */
+  .hero h1{font:400 84px/1 var(--serif);letter-spacing:-2.52px;color:var(--navy);width:894px;white-space:nowrap;}
+  .hero h1 span{color:var(--soft);letter-spacing:-.48px;}
+  .hero .intro{font:400 18px/1.6 var(--sans);color:var(--ink);width:894px;}
+  .hero .knoppen{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+  .hero .beeld{width:706px;flex:none;display:flex;flex-direction:column;gap:19.2px;}
+  .feiten{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;margin:0;}
+  .feit{width:345px;padding:29px;border-radius:28px;display:flex;flex-direction:column;gap:4px;}
+  .feit dt{font:500 14px/1.4 var(--sans);color:var(--muted);}
+  .feit dd{margin:0;font:600 23px/1.25 var(--display);color:var(--navy);}
+  .hero .check{font:400 15px/1.5 var(--sans);color:var(--muted);}
+
+  /* ---------- Over de functie ---------- */
+  .functie{height:704px;padding:150px 120px 0;}
+  .functie .kolommen{display:flex;gap:19px;align-items:flex-start;}
+  .lijstkaart{width:547px;background:#fff;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px;}
+  .lijstkaart h2{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+  .punten{display:flex;flex-direction:column;gap:10px;}
+  .punten li{display:flex;gap:12px;align-items:flex-start;font:400 18px/1.55 var(--sans);color:var(--ink);}
+  .punten li img{width:8px;height:27.9px;flex:none;}
+  .punten li span{flex:1 0 0;min-width:0;}
+
+  /* ---------- Team en contact ---------- */
+  .team{height:590px;padding:150px 120px 0;}
+  .team .rij{display:flex;gap:38px;align-items:center;}
+  .team .golf{width:1004px;height:440px;flex:none;}
+  .team .golf img{width:1004px;height:439.994px;margin-top:.01px;}
+  .contactkaart{width:638px;flex:none;background:#fff;border-radius:28px;padding:43px;display:flex;flex-direction:column;gap:16px;}
+  .wie{display:flex;gap:14px;align-items:center;}
+  .wie img{width:64px;height:64px;flex:none;}
+  .wie h3{font:600 20px/1.3 var(--display);color:var(--navy);}
+  .wie p{font:400 15px/1.4 var(--sans);color:var(--muted);}
+  .contactkaart .regel{font:500 18px/1.6 var(--sans);color:var(--navy);}
+  .contactkaart .regel a:hover{text-decoration:underline;}
+  .contactkaart .klein{font:400 15px/1.6 var(--sans);color:var(--ink);}
+
+  /* ---------- Sollicitatieformulier ---------- */
+  /* Figma height is 1024px; min-height lets inline error messages grow the card instead of being clipped. */
+  .sollicitatie{min-height:1024px;padding:150px 120px 0;}
+  .sollicitatie .rij{display:flex;gap:48px;align-items:flex-start;}
+  .formvak{flex:1 0 0;min-width:0;align-self:stretch;display:flex;}
+  .formkaart{flex:1;background:#fff;border-radius:28px;padding:43px;display:flex;flex-direction:column;gap:19px;}
+  .formkaart h2{font:400 48px/1.02 var(--serif);letter-spacing:-1.44px;color:var(--navy);}
+  .formkaart h2 span{color:var(--soft);letter-spacing:-.48px;}
+  .veld{display:flex;flex-direction:column;gap:8px;}
+  .veld>label,.veld>.veldlabel{font:500 15px/1.4 var(--sans);color:var(--navy);}
+  .veldrij{display:flex;gap:19px;}
+  .veldrij .veld{flex:1 0 0;min-width:0;}
+  .invoer{display:block;width:100%;height:56px;padding:0 18px;background:#fff;border:1.2px solid #e3dacb;border-radius:7px;font:400 15px/1.4 var(--sans);color:var(--ink);}
+  .invoer::placeholder{color:#9a9db0;opacity:1;}
+  .invoer[readonly]{background:#dce6f5;font-weight:500;color:var(--navy);}
+  textarea.invoer{height:120px;padding:16px 18px;resize:vertical;}
+  .invoer:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 2px rgba(19,35,123,.18);}
+  .drop{position:relative;display:flex;align-items:center;height:56px;padding:0 18px;background:#f7f8fc;border:1.2px dashed #e3dacb;border-radius:7px;font:400 15px/1.4 var(--sans);color:#9a9db0;cursor:pointer;}
+  .drop.gekozen{color:var(--navy);font-weight:500;}
+  .drop.sleep{border-color:var(--navy);background:#eef2fa;}
+  .drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;}
+  .drop:focus-within{border-color:var(--navy);box-shadow:0 0 0 2px rgba(19,35,123,.18);}
+  .akkoord{display:flex;gap:12px;align-items:center;font:400 15px/1.4 var(--sans);color:var(--ink);}
+  .akkoord input{appearance:none;-webkit-appearance:none;margin:0;width:20px;height:20px;flex:none;background:#fff;border:1.5px solid var(--navy);border-radius:6px;cursor:pointer;}
+  .akkoord input:checked{background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 6.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;}
+  .akkoord label{cursor:pointer;}
+  .knoprij{display:flex;justify-content:flex-end;}
+  .fout{font:500 13px/1.4 var(--sans);color:#c62832;}
+  .fout:empty{display:none;}
+  .ongeldig .invoer,.ongeldig .drop{border-color:#c62832;}
+  .ongeldig.akkoord input{border-color:#c62832;}
+  .akkoord-veld{display:flex;flex-direction:column;gap:6px;}
+
+  .bevestiging{flex:1;background:#fff;border-radius:28px;padding:43px;display:flex;flex-direction:column;gap:19px;align-items:flex-start;}
+  .bevestiging[hidden]{display:none;}
+  .bevestiging h2{font:400 48px/1.02 var(--serif);letter-spacing:-1.44px;color:var(--navy);}
+  .bevestiging h2:focus{outline:none;}
+  .bevestiging p{font:400 17px/1.6 var(--sans);color:var(--ink);}
+
+  .stappen{width:617px;flex:none;align-self:stretch;background:#dce6f5;border-radius:28px;padding:43px;display:flex;flex-direction:column;gap:24px;align-items:flex-start;}
+  .stappen h2{font:600 24px/1.15 var(--display);letter-spacing:-.48px;color:var(--navy);}
+  .tijdlijn{display:flex;flex-direction:column;width:100%;}
+  .stap{display:flex;gap:16px;}
+  .markering{display:flex;flex-direction:column;align-items:center;flex:none;}
+  .nummer{width:40px;height:40px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:600 16px/1 var(--display);color:#fff;flex:none;}
+  .lijn{flex:1 0 0;width:2px;background:rgba(18,36,122,.2);}
+  .stap .tekst{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:3px;padding:3px 0 24px;}
+  .stap:last-child .tekst{padding-bottom:0;}
+  .stap .wanneer{font:500 15px/1.4 var(--sans);color:var(--muted);}
+  .stap h3{font:600 22px/1.15 var(--display);letter-spacing:-.44px;color:var(--navy);}
+  .stap p{font:400 16px/1.6 var(--sans);color:var(--ink);}
+
+  /* ---------- Andere vacatures ---------- */
+  .andere{height:750.4px;padding:150px 120px;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
+  .andere h2{font:400 60px/1.02 var(--serif);letter-spacing:-1.8px;color:var(--navy);}
+  .andere h2 span{color:var(--soft);letter-spacing:-.48px;}
+  .vacatures{display:flex;gap:19px;width:1680px;}
+  .vacature{width:830px;background:#fff;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;}
+  .vacature h3{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+  .chips-rij{display:flex;flex-wrap:wrap;gap:8px;}
+  .tag{border:1.2px solid var(--navy);border-radius:999px;padding:7px 14px;font:500 14px/1.4 var(--sans);color:var(--navy);white-space:nowrap;}
+  .linkpijl{font:600 16px/1.6 var(--sans);color:var(--navy);text-decoration:underline;white-space:pre;}
+
+
+/* ---- css/pages/vacancy.css: breakpoints ---- */
+/* Vacancy page – responsive overrides per Figma breakpoint frame.
+   The inline <style> in vacancy.html is the 1920 base; each block below matches one Figma frame 1:1
+   (js/mirakel.js zooms the fixed canvas to the window). Only the page's own sections live here:
+   hero content + fact cards, Over de functie, Team en contact, Sollicitatieformulier, Andere vacatures.
+   Ticker, header and footer belong to the shared components. */
+
+/* Base (1920): breakpoint-only variants stay hidden. */
+.team .golf--1440,.team .golf--768{display:none;}
+.feit__tablet{display:none;}
+/* The vacancy field is a read-only textarea so it can wrap at 390; elsewhere it looks like the one-line input. */
+.invoer.invoer--vast{height:56px;padding:16.3px 18px;resize:none;overflow:hidden;}
+
+/* ===================================================================== BP1440 */
+@media (min-width:1232px) and (max-width:1679.98px){
+  /* Figma rounds each text line to whole pixels; px line-heights keep the stacked cards at its exact heights. */
+  .label{font-size:14px;line-height:20px;}
+  /* Dot SVGs use preserveAspectRatio="none": keep their natural ratio and trim the box with margins. */
+  .label img{height:21px;margin:-.7px 0;}
+
+  /* Hero (glows carry inline 1920 geometry) */
+  .hero{height:809.81px;}
+  .hero>.gloed:nth-child(1){left:792px!important;top:-72px!important;width:720px!important;height:460.8px!important;}
+  .hero>.gloed:nth-child(2){left:-172.8px!important;top:216px!important;width:576px!important;height:403.2px!important;}
+  .hero .inhoud{gap:60px;padding:80px 90px 0;}
+  .hero .tekst{gap:19px;}
+  .kruimel{font-size:13px;}
+  .hero h1{font-size:66px;letter-spacing:-1.98px;width:auto;white-space:normal;}
+  .hero h1 br{display:none;}
+  .hero .intro{font-size:17px;width:auto;}
+  .hero .beeld{width:529px;gap:14.4px;}
+  .feiten{gap:12px;}
+  .feit{width:258px;padding:24px;border-radius:24px;}
+  .feit dt{font-size:13px;}
+  .feit dd{font-size:20px;}
+
+  /* Over de functie */
+  .functie{height:734.3px;padding:120px 90px 0;}
+  .functie .kolommen{gap:14px;}
+  .lijstkaart{width:410px;padding:30px;border-radius:24px;gap:12px;}
+  .lijstkaart h2{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
+  .punten li{font-size:17px;line-height:26px;}
+  .punten li img{height:27.9px;margin:-.8px 0;}
+
+  /* Team en contact */
+  .team{height:560px;padding:120px 90px 0;}
+  .team .rij{gap:29px;}
+  .team .golf--1920{display:none;}
+  .team .golf--1440{display:block;width:752px;height:440px;}
+  .team .golf--1440 img,.team .golf--1440 .hz-mask{width:752px!important;height:440px!important;margin:0;}
+  .contactkaart{width:479px;padding:36px;gap:12px;border-radius:24px;}
+  .wie h3{font-size:19px;}
+  .wie p{font-size:14px;}
+  .contactkaart .regel{font-size:17px;}
+  .contactkaart .klein{font-size:14px;}
+
+  /* Sollicitatieformulier */
+  .sollicitatie{min-height:923px;padding:120px 90px 0;}
+  .sollicitatie .rij{gap:36px;}
+  .formkaart,.bevestiging{padding:36px;gap:14px;border-radius:24px;}
+  .formkaart h2,.bevestiging h2{font-size:38px;letter-spacing:-1.14px;}
+  .veld>label,.veld>.veldlabel{font-size:14px;line-height:20px;}
+  .veldrij{gap:14px;}
+  .invoer,.drop,.akkoord{font-size:14px;}
+  .invoer.invoer--vast{padding:17px 18px;}
+  .stappen{width:462px;padding:36px;border-radius:24px;}
+  .stappen h2{font-size:21px;letter-spacing:-.42px;}
+  .stap .wanneer{font-size:14px;}
+  .stap h3{font-size:21px;letter-spacing:-.42px;}
+  .stap p{font-size:15px;}
+
+  /* Andere vacatures */
+  .andere{height:613.4px;padding:120px 90px;gap:36px;}
+  .andere h2{font-size:48px;letter-spacing:-1.44px;}
+  .vacatures{width:1260px;gap:14px;}
+  .vacature{width:623px;padding:30px;gap:12px;border-radius:24px;}
+  .vacature h3{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
+  .tag{font-size:13px;}
+  .linkpijl{font-size:15px;}
+}
+
+/* ===================================================================== BP1024 */
+@media (min-width:896px) and (max-width:1231.98px){
+  .label{gap:7px;font-size:14px;line-height:20px;}
+  .label img{width:7.111px;height:14.933px;margin:2.333px 0;}
+  .feit__breed{display:none;}
+  .feit__tablet{display:inline;}
+
+  /* Hero (the 1920 <br>s give exactly the Figma line breaks here) */
+  .hero{height:618px;padding-top:94px;}
+  .hero>.gloed:nth-child(1){left:563.2px!important;top:-51.2px!important;width:512px!important;height:327.68px!important;}
+  .hero>.gloed:nth-child(2){left:-122.88px!important;top:153.6px!important;width:409.6px!important;height:286.72px!important;}
+  .hero .inhoud{gap:40px;padding:40px 40px 0;}
+  .hero .tekst{gap:14px;}
+  .kruimel{font-size:14px;}
+  .hero h1{font-size:46px;line-height:48px;letter-spacing:-1.38px;width:auto;}
+  .hero .intro{font-size:16px;line-height:26px;width:auto;}
+  .hero .knoppen{gap:9px;margin-top:22px;}
+  .hero .knoppen .knop{height:48px;}
+  .hero .knoppen .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .snede-pijl{width:54px;}
+  .hero .beeld{width:376.18px;gap:10px;}
+  .feiten{gap:24px;}
+  .feit{width:176px;height:146px;padding:24px;border-radius:12px;gap:3px;}
+  .feit:nth-child(n+3){height:141px;}
+  .feit dt{font-size:14px;}
+  .feit dd{font-size:19px;line-height:1.3;overflow-wrap:break-word;}
+  .hero .check{font-size:14px;}
+
+  /* Over de functie: two cards, the third full width with a two-column list */
+  .functie{height:813px;padding:85px 40px 0;}
+  .functie .kolommen{flex-wrap:wrap;gap:22px;}
+  .lijstkaart{width:460px;height:366px;padding:28px;gap:9px;border-radius:12px;}
+  .lijstkaart:nth-child(3){width:944px;height:auto;}
+  .lijstkaart h2{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .punten{gap:5px;}
+  .punten li{gap:6px;font-size:16px;line-height:25px;}
+  .punten li img{width:6px;height:20.925px;margin:1.9375px 0;}
+  .lijstkaart:nth-child(3) .punten{flex-flow:row wrap;align-content:flex-start;gap:5px 32px;height:249px;}
+  .lijstkaart:nth-child(3) .punten li{width:428px;}
+
+  /* Team en contact: photo column is cropped on the right */
+  .team{height:398px;padding:85px 40px 0;}
+  .team .rij{gap:32px;}
+  .team .golf--1920{display:none;}
+  .team .golf--1440{display:block;flex:1 0 0;min-width:0;width:auto;height:312.889px;overflow:hidden;}
+  .team .golf--1440 img,.team .golf--1440 .hz-mask{width:534.756px!important;height:312.889px!important;margin:0;}
+  .contactkaart{width:430px;padding:26px;gap:9px;border-radius:12px;}
+  .wie{gap:10px;}
+  .wie img{width:45.511px;height:45.511px;}
+  .wie h3{font-size:18px;}
+  .wie p{font-size:14px;}
+  .contactkaart .regel{font-size:16px;}
+  .contactkaart .klein{font-size:14px;}
+
+  /* Sollicitatieformulier */
+  .sollicitatie{min-height:717px;padding:85px 40px 0;}
+  .sollicitatie .rij{gap:26px;}
+  .formkaart{padding:32px;gap:12px;border-radius:12px;}
+  .bevestiging{padding:32px;gap:10px;border-radius:12px;}
+  .formkaart h2,.bevestiging h2{font-size:33px;letter-spacing:-.99px;}
+  .bevestiging p{font-size:16px;}
+  .veld{gap:6px;}
+  .veld>label,.veld>.veldlabel{font-size:14px;line-height:20px;}
+  .veldrij{gap:10px;}
+  .invoer{height:44px;padding:0 13px;border-width:.853px;font-size:14px;}
+  textarea.invoer,.invoer.invoer--vast{height:44px;min-height:44px;padding:11.35px 13px;}
+  .drop{height:44px;padding:0 13px;border-width:.853px;font-size:14px;}
+  .akkoord{gap:9px;font-size:14px;line-height:20px;}
+  .akkoord input{width:14.222px;height:14.222px;border-width:1.067px;border-radius:4.267px;}
+  .akkoord input:checked{background-size:11.4px;}
+  .knoprij .knop{height:48px;}
+  .knoprij .knop .blok{font-size:15px;}
+  .knoprij .knop .snede-pijl{width:54px;}
+  .stappen{width:329px;padding:32px 28px;gap:20px;border-radius:12px;}
+  .stappen h2{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .stap{gap:14px;}
+  .nummer{width:28.444px;height:28.444px;font-size:15px;}
+  .stap .tekst{gap:2px;padding:2px 0 18px;}
+  .stap .wanneer{font-size:14px;}
+  .stap h3{font-size:18px;line-height:1.3;letter-spacing:-.36px;}
+  .stap p{font-size:14px;}
+
+  /* Andere vacatures */
+  .andere{height:576px;padding:85px 40px;gap:26px;}
+  .andere h2{font-size:40px;letter-spacing:-1.2px;}
+  .vacatures{width:944px;gap:24px;}
+  .vacature{width:460px;height:245.413px;padding:28px;gap:12px;border-radius:12px;}
+  .vacature h3{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .vacature .chips-rij{margin-top:20px;}
+  .tag{border-width:.853px;padding:5px 10px;font-size:14px;}
+  .linkpijl{font-size:14px;}
+}
+
+/* ===================================================================== BP768 */
+@media (min-width:579px) and (max-width:895.98px){
+  .label{font-size:14px;line-height:20px;}
+  .label img{height:21px;margin:-.7px 0;}
+  .feit__breed{display:none;}
+  .feit__tablet{display:inline;}
+
+  /* Hero: text on top, fact cards below */
+  .hero{height:757.84px;padding-top:74.24px;}
+  .hero>.gloed:nth-child(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
+  .hero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
+  .hero .inhoud{flex-direction:column;gap:24px;padding:24px 40px 0;}
+  .hero .tekst{flex:none;width:100%;gap:13px;}
+  .kruimel{font-size:14px;line-height:22px;}
+  .hero h1{font-size:40px;line-height:40px;letter-spacing:-1.2px;width:auto;white-space:normal;}
+  .hero h1 br{display:none;}
+  .hero .intro{font-size:16px;line-height:26px;width:auto;}
+  .hero .knoppen{gap:12px;margin-top:23px;}
+  .hero .knoppen .knop{height:48px;}
+  .hero .knoppen .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .snede-pijl{width:54px;}
+  .hero .beeld{width:100%;gap:9.6px;}
+  .feiten{gap:24px;}
+  .feit{width:332px;height:101px;padding:28px;border-radius:12px;gap:4px;}
+  .feit dt{font-size:14px;line-height:20px;}
+  .feit dd{font-size:17px;line-height:21px;}
+  .hero .check{font-size:14px;line-height:21px;}
+
+  /* Over de functie: two cards, the third full width with a two-column list */
+  .functie{height:1027px;padding:72px 40px 0;}
+  .functie .kolommen{flex-wrap:wrap;gap:24px;}
+  .lijstkaart{width:332px;height:493px;padding:28px;gap:8px;border-radius:12px;}
+  .lijstkaart:nth-child(3){width:688px;height:auto;}
+  .lijstkaart h2{font-size:22px;line-height:29px;letter-spacing:-.44px;}
+  .punten{gap:5px;}
+  .punten li{gap:6px;font-size:16px;line-height:25px;}
+  .punten li img{width:8px;height:27.9px;margin:-1.55px 0;}
+  .lijstkaart:nth-child(3) .punten{flex-flow:row wrap;align-content:flex-start;gap:5px 32px;height:345px;}
+  .lijstkaart:nth-child(3) .punten li{width:300px;}
+
+  /* Team en contact */
+  .team{height:446px;padding:72px 40px 0;}
+  .team .rij{gap:32px;}
+  .team .golf--1920{display:none;}
+  .team .golf--768{display:block;flex:none;width:300px;height:215.407px;}
+  .team .golf--768 img,.team .golf--768 .hz-mask{width:289.971px!important;height:215.407px!important;margin:0;}
+  .contactkaart{flex:1 0 0;min-width:0;width:auto;padding:32px;gap:8px;border-radius:12px;}
+  .wie h3{font-size:18px;}
+  .wie p{font-size:14px;}
+  .contactkaart .regel{font-size:16px;line-height:26px;}
+  .contactkaart .klein{font-size:14px;line-height:22px;}
+
+  /* Sollicitatieformulier: steps card below the form. After submit the confirmation card
+     hugs its content and the steps card follows directly (overrides the side-by-side row lock). */
+  .sollicitatie{min-height:1390px;padding:72px 40px 0;}
+  .sollicitatie:has(.bevestiging:not([hidden])){min-height:0;}
+  .sollicitatie .rij{flex-direction:column;gap:24px;min-height:0!important;}
+  .formvak{flex:none;width:100%;align-self:stretch!important;}
+  .formkaart{padding:32px;gap:10px;border-radius:12px;}
+  .bevestiging{padding:32px;gap:10px;border-radius:12px;}
+  .formkaart h2,.bevestiging h2{font-size:26px;letter-spacing:-.78px;}
+  .bevestiging p{font-size:16px;}
+  .veld>label,.veld>.veldlabel{font-size:14px;line-height:20px;}
+  .veldrij{flex-direction:column;gap:10px;}
+  .invoer{height:44px;font-size:14px;}
+  .invoer.invoer--vast{height:44px;padding:11px 18px;}
+  .drop{height:44px;font-size:14px;}
+  .akkoord{font-size:14px;line-height:20px;}
+  .knoprij .knop{height:48px;}
+  .knoprij .knop .blok{font-size:15px;}
+  .knoprij .knop .snede-pijl{width:54px;}
+  .stappen{width:100%;padding:32px 28px;gap:20px;border-radius:12px;}
+  .stappen h2{font-size:18px;line-height:1.3;letter-spacing:-.36px;}
+  .stap{gap:14px;}
+  .stap .tekst{gap:2px;padding:2px 0 18px;}
+  .stap .wanneer{font-size:14px;}
+  .stap h3{font-size:18px;line-height:1.3;letter-spacing:-.36px;}
+  .stap p{font-size:15px;}
+
+  /* Andere vacatures */
+  .andere{height:605px;padding:72px 40px;gap:24px;}
+  .andere h2{font-size:32px;letter-spacing:-.96px;}
+  .vacatures{width:688px;gap:24px;}
+  .vacature{width:332px;height:311.8px;padding:28px;gap:12px;border-radius:12px;}
+  .vacature h3{font-size:22px;line-height:1.3;letter-spacing:-.44px;}
+  .vacature .chips-rij{margin-top:20px;}
+  .tag{font-size:14px;}
+  .vacature:first-child .tag:first-child{width:276px;white-space:normal;border-radius:16px;}
+  .linkpijl{font-size:15px;}
+}
+
+/* ===================================================================== BP390 */
+@media (max-width:578.98px){
+  .label{font-size:14px;line-height:20px;}
+  .label img{height:21px;margin:-.7px 0;}
+
+  /* Hero: text on top, fact cards stacked below */
+  .hero{height:1095.84px;padding-top:74.24px;}
+  .hero>.gloed:nth-child(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
+  .hero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
+  .hero .inhoud{flex-direction:column;gap:24px;padding:24px 20px 0;}
+  .hero .tekst{flex:none;width:100%;gap:13px;}
+  .kruimel{font-size:14px;line-height:22px;}
+  .hero h1{font-size:40px;line-height:40px;letter-spacing:-1.2px;width:auto;white-space:normal;}
+  .hero h1 br{display:none;}
+  .hero .intro{font-size:16px;line-height:26px;width:auto;}
+  .hero .knoppen{gap:12px;}
+  .hero .knoppen .knop{height:48px;}
+  .hero .knoppen .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .snede-pijl{width:54px;}
+  .hero .beeld{width:100%;gap:9.6px;}
+  .feiten{gap:8px;}
+  .feit{width:350px;padding:18px;border-radius:20px;gap:4px;}
+  .feit dt{font-size:14px;line-height:20px;}
+  .feit dd{font-size:17px;line-height:21px;}
+  .hero .check{font-size:14px;line-height:21px;}
+
+  /* Over de functie: stacked cards */
+  .functie{height:1478px;padding:72px 20px 0;}
+  .functie .kolommen{flex-direction:column;gap:10px;}
+  .lijstkaart{width:350px;padding:22px;gap:8px;border-radius:20px;}
+  .lijstkaart h2{font-size:22px;line-height:25px;letter-spacing:-.44px;}
+  .punten{gap:5px;}
+  .punten li{font-size:16px;line-height:25px;}
+  .punten li img{width:8px;height:27.9px;margin:-1.55px 0;}
+
+  /* Team en contact: photo above the contact card */
+  .team{height:713px;padding:72px 20px 0;}
+  .team .rij{flex-direction:column;gap:19px;}
+  .team .golf--1920{display:none;}
+  .team .golf--768{display:block;flex:none;width:350px;height:260px;}
+  .team .golf--768 img,.team .golf--768 .hz-mask{width:350px!important;height:260px!important;margin:0;}
+  .contactkaart{width:350px;padding:26px;gap:8px;border-radius:20px;}
+  .wie h3{font-size:18px;}
+  .wie p{font-size:14px;}
+  .contactkaart .regel{font-size:16px;line-height:26px;}
+  .contactkaart .klein{font-size:14px;line-height:22px;}
+
+  /* Sollicitatieformulier: stacked, full-width send button; confirmation hugs its content */
+  .sollicitatie{min-height:1508px;padding:72px 20px 0;}
+  .sollicitatie:has(.bevestiging:not([hidden])){min-height:0;}
+  .sollicitatie .rij{flex-direction:column;gap:24px;min-height:0!important;}
+  .formvak{flex:none;width:100%;align-self:stretch!important;}
+  .formkaart{padding:26px;gap:10px;border-radius:20px;}
+  .bevestiging{padding:26px;gap:10px;border-radius:20px;}
+  .formkaart h2,.bevestiging h2{font-size:26px;letter-spacing:-.78px;}
+  .bevestiging p{font-size:16px;}
+  .veld>label,.veld>.veldlabel{font-size:14px;line-height:20px;}
+  .veldrij{flex-direction:column;gap:10px;}
+  .invoer,.drop{font-size:14px;}
+  .invoer.invoer--vast{padding:7.2px 18px;}
+  .akkoord{font-size:14px;line-height:20px;}
+  .knoprij .knop{width:100%;height:48px;}
+  .knoprij .knop .blok{flex:1 0 0;justify-content:center;font-size:15px;}
+  .knoprij .knop .snede-pijl{width:54px;}
+  .stappen{width:100%;padding:26px 24px;gap:20px;border-radius:20px;}
+  .stappen h2{font-size:18px;line-height:1.15;letter-spacing:-.36px;}
+  .stap{gap:14px;}
+  .stap .tekst{gap:2px;padding:2px 0 18px;}
+  .stap .wanneer{font-size:14px;}
+  .stap h3{font-size:18px;line-height:1.15;letter-spacing:-.36px;}
+  .stap p{font-size:15px;}
+
+  /* Andere vacatures: stacked cards */
+  .andere{height:766px;padding:72px 20px;gap:24px;}
+  .andere h2{font-size:32px;letter-spacing:-.96px;}
+  .vacatures{width:350px;flex-direction:column;gap:10px;}
+  .vacature{width:350px;padding:22px;gap:8px;border-radius:20px;}
+  .vacature h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
+  .tag{font-size:14px;}
+  .linkpijl{font-size:15px;}
+}

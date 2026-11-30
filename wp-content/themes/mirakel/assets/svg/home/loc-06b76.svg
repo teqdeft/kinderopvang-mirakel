@@ -1,0 +1,87 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="320" height="300" viewBox="0 0 320 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Kaartillustratie" clip-path="url(#clip0_0_4)">
+<path id="Vector" d="M-10 60C60 46 110 76 170 62C230 48 260 34 330 52" stroke-width="18" stroke-linecap="round" stroke="#1C2E8E"/>
+<path id="Vector_2" d="M180 170C210 158 240 182 270 170C294 160 312 182 330 178V310H170C164 270 158 194 180 170Z" fill="#1A2B88"/>
+<path id="Vector_3" d="M40 140C70 126 108 146 130 132C150 118 172 130 168 156C164 182 136 196 106 194C72 190 20 170 40 140Z" fill="#14266F"/>
+<g id="Group">
+<path id="Vector_4" d="M100 -10C106 80 94 170 116 310" stroke-width="3" stroke="#24368F"/>
+<path id="Vector_5" d="M-10 118C90 114 190 106 330 100" stroke-width="3" stroke="#24368F"/>
+<path id="Vector_6" d="M210 -10C204 66 228 126 210 204C192 282 192 270 198 310" stroke-width="3" stroke="#24368F"/>
+</g>
+<g id="Group_2">
+<g id="Vector_7">
+<path d="M0 0V300Z" fill="black"/>
+<path d="M0 0V300" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_8">
+<path d="M40 0V300Z" fill="black"/>
+<path d="M40 0V300" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_9">
+<path d="M80 0V300Z" fill="black"/>
+<path d="M80 0V300" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_10">
+<path d="M120 0V300Z" fill="black"/>
+<path d="M120 0V300" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_11">
+<path d="M160 0V300Z" fill="black"/>
+<path d="M160 0V300" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_12">
+<path d="M200 0V300Z" fill="black"/>
+<path d="M200 0V300" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_13">
+<path d="M240 0V300Z" fill="black"/>
+<path d="M240 0V300" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_14">
+<path d="M280 0V300Z" fill="black"/>
+<path d="M280 0V300" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_15">
+<path d="M320 0V300Z" fill="black"/>
+<path d="M320 0V300" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_16">
+<path d="M0 0H320Z" fill="black"/>
+<path d="M0 0H320" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_17">
+<path d="M0 40H320Z" fill="black"/>
+<path d="M0 40H320" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_18">
+<path d="M0 80H320Z" fill="black"/>
+<path d="M0 80H320" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_19">
+<path d="M0 120H320Z" fill="black"/>
+<path d="M0 120H320" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_20">
+<path d="M0 160H320Z" fill="black"/>
+<path d="M0 160H320" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_21">
+<path d="M0 200H320Z" fill="black"/>
+<path d="M0 200H320" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_22">
+<path d="M0 240H320Z" fill="black"/>
+<path d="M0 240H320" stroke="white" stroke-opacity="0.06"/>
+</g>
+<g id="Vector_23">
+<path d="M0 280H320Z" fill="black"/>
+<path d="M0 280H320" stroke="white" stroke-opacity="0.06"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_4">
+<rect width="320" height="300" fill="white"/>
+</clipPath>
+</defs>
+</svg>

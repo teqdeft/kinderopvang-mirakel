@@ -1,0 +1,810 @@
+/* ---- mirakel-home.html: page styles ---- */
+
+  /* Homepage-only styles; shared styles live in css/mirakel.css */
+
+
+
+
+
+  /* Copy variants: .bp-kort is the shorter copy of the 768/390 Figma frames (shown in css/pages/home.css) */
+  .page .bp-kort{display:none;}
+
+  /* ---------- Hero ---------- */
+  .hero{height:1319px;background:linear-gradient(to bottom,#fbf8f3 0%,#fcf1e2 55%,#f9dccb 100%);}
+  .hero h1{position:absolute;left:0;top:195px;width:1920px;text-align:center;font:700 109px/1 var(--logo);letter-spacing:-2.18px;color:var(--navy);margin:0;}
+  .hero h1 em{font-style:italic;}
+  .hero h1 .grad{font-style:italic;background:linear-gradient(90deg,var(--navy) 0%,var(--blue) 45%,var(--red) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .hero .intro{position:absolute;left:530px;top:353px;width:860px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;}
+  .hero .intro h2{font:600 20px/1.4 var(--sans);color:var(--navy);}
+  .hero .intro p{font:400 18px/1.6 var(--sans);color:var(--ink);}
+  .hero .cta{position:absolute;left:844px;top:542px;}
+
+  /* Feature cards follow the dev build: a 4-column grid in the content width, tilted cards.
+     The dev build's vw-based clamps are evaluated against the canvas: --cvw = canvas width / 100
+     (set per breakpoint in css/pages/home.css). */
+  .hero .cards{--cvw:19.2px;position:absolute;left:120px;top:720px;width:1680px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,calc(1.4 * var(--cvw)),28px);padding-bottom:clamp(40px,calc(4 * var(--cvw)),80px);}
+  .card{position:relative;aspect-ratio:440/520;border-radius:clamp(22px,calc(2 * var(--cvw)),40px);box-shadow:0 20px 44px rgba(19,35,123,.14);overflow:hidden;}
+  .card.fact{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(20px,calc(2.1 * var(--cvw)),40px);color:var(--navy);}
+  .card.fact .big{font:600 clamp(56px,calc(6.6 * var(--cvw)),128px)/1 var(--display);letter-spacing:-.05em;}
+  .card.fact .lbl h3{font:600 clamp(18px,calc(1.6 * var(--cvw)),30px)/1.2 var(--display);letter-spacing:-.02em;padding-bottom:12px;border-bottom:1.5px solid var(--navy);margin-bottom:12px;}
+  .card.fact .lbl p{font:400 clamp(13px,calc(.85 * var(--cvw)),16px)/1.45 var(--sans);}
+  .card.photo img{width:100%;height:100%;object-fit:cover;transition:scale 1.1s var(--ease);}
+
+  /* ---------- Quick links (columns) ---------- */
+  .snel{height:1080px;padding:120px 120px 0;}
+  .snel .cols{display:flex;border-radius:40px;overflow:hidden;width:1680px;}
+  .snel .col{flex:1 0 0;min-width:0;display:flex;flex-direction:column;}
+  .snel .panel{height:500px;padding:80px 64px 64px;display:flex;flex-direction:column;gap:24px;align-items:flex-start;color:var(--navy);}
+  .snel .panel h2{font:600 52px/1.08 var(--display);letter-spacing:-1.04px;white-space:nowrap;}
+  .snel .panel p{font:400 18px/1.6 var(--sans);width:420px;}
+  .snel .pills{display:flex;flex-wrap:wrap;gap:12px;}
+  .snel .col .photo{height:460px;width:100%;overflow:hidden;}
+  .snel .col .photo img{width:100%;height:100%;object-fit:cover;}
+
+  /* ---------- Opvangsoorten ---------- */
+  .opvang{height:1776px;padding:180px 120px 0;display:flex;flex-direction:column;gap:96px;}
+  .opvang h2.kop{font:400 104px/.98 var(--serif);letter-spacing:-3.12px;color:var(--navy);width:1300px;}
+  .opvang h2.kop span{color:#a7aecf;letter-spacing:-.48px;}
+  .row{display:flex;align-items:center;gap:120px;}
+  .row .foto{width:780px;height:600px;border-radius:28px;overflow:hidden;flex:none;}
+  .row .foto img{width:100%;height:100%;object-fit:cover;}
+  .row .tekst{display:flex;flex-direction:column;gap:28px;align-items:flex-start;}
+  .row .tekst h3{font:600 56px/1.08 var(--display);letter-spacing:-1.12px;color:var(--navy);white-space:nowrap;}
+  .twee{display:flex;gap:40px;font:400 17px/1.65 var(--sans);color:var(--ink);}
+  .twee p{width:350px;}
+
+  /* ---------- Locaties ---------- */
+  .locaties{height:1171px;padding:180px 120px 0;}
+  .locaties .box{background:var(--navy);border-radius:40px;display:flex;gap:56px;align-items:stretch;padding:24px 24px 24px 72px;height:991px;}
+  .loc-lijst{width:600px;display:flex;flex-direction:column;padding:56px 0 40px;flex:none;color:#fff;}
+  .loc-lijst .label{color:#fff;}
+  .loc-lijst .label img{width:10px;height:22.5px;}
+  .loc-lijst h2{font:400 72px/1 var(--serif);letter-spacing:-1.44px;color:#fff;margin-top:20px;}
+  .loc-lijst h2 span{color:#8e9ad6;letter-spacing:-.32px;}
+  .filters{display:flex;gap:8px;margin-top:32px;}
+  .filter{padding:9px 16px;border-radius:999px;font:500 14px/1 var(--sans);color:#fff;border:1px solid rgba(255,255,255,.35);background:transparent;cursor:pointer;transition:.2s;}
+  .filter:hover{border-color:#fff;}
+  .filter[aria-pressed="true"]{background:#fff;color:var(--navy);border-color:#fff;font-weight:600;}
+  .locs{margin-top:28px;}
+  .locs li+li{border-top:1px solid rgba(255,255,255,.12);}
+  .locs li[hidden]{display:none;}
+  .loc-row{width:100%;display:flex;align-items:center;gap:20px;padding:16px 14px;border:0;border-radius:16px;background:none;color:#fff;cursor:pointer;text-align:left;transition:background .2s;}
+  .loc-row:hover,.loc-row[aria-current="true"]{background:rgba(255,255,255,.07);}
+  .num{font:500 13px/1 var(--sans);color:#8e9ad6;width:20px;}
+  .ico{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none;background:rgba(255,255,255,.1);transition:background .2s;}
+  .loc-row[aria-current="true"] .ico{background:var(--yellow);}
+  .ico .pin-on,.loc-row[aria-current="true"] .ico .pin-off{display:none;}
+  .loc-row[aria-current="true"] .ico .pin-on{display:block;}
+  .ico.y{background:var(--yellow);}
+  .ico img{width:18px;height:18px;}
+  .naam{flex:1;min-width:0;}
+  .naam b{display:block;font:600 21px/1.2 var(--display);color:#fff;}
+  .naam small{display:block;font:400 14px/1.4 var(--sans);color:#b9c2ea;}
+  .badge{border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:3px 10px;font:500 12px/1.2 var(--sans);color:#fff;}
+  .badges{display:flex;gap:8px;}
+  .loc-kaart{flex:1;min-width:0;background:#0f1c66;border-radius:28px;position:relative;overflow:hidden;}
+  .loc-kaart .illu{position:absolute;left:0;top:0;width:1100px;height:1000px;}
+  .loc-kaart .illu img{width:100%;height:100%;}
+  .loc-kaart .t{position:absolute;font:500 13px/1 var(--sans);color:#c9d0ee;white-space:nowrap;}
+  .loc-kaart .t.yy{font:500 12px/1 var(--sans);color:#6d7ac0;}
+  .loc-kaart .stad{position:absolute;font:italic 400 24px/1 var(--serif);color:#5e6bb0;white-space:nowrap;}
+  .pin{position:absolute;background:var(--yellow);border-radius:3px;box-shadow:0 0 0 0 rgba(255,235,103,.6);transition:transform .25s,opacity .25s;}
+  .pin.is-on{transform:scale(1.45);animation:ping 1.8s ease-out infinite;}
+  .pin.is-dim{opacity:.25;}
+  @keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,235,103,.55);}100%{box-shadow:0 0 0 16px rgba(255,235,103,0);}}
+  .loc-kaart .lijn{transition:opacity .3s;}
+  .loc-kaart:not(.first-on) .lijn{opacity:0;}
+  .popup{position:absolute;left:462px;top:280px;background:rgba(15,28,102,.85);border:1.5px solid rgba(255,255,255,.4);border-radius:4px;padding:28px;display:flex;flex-direction:column;gap:14px;width:440px;}
+  .popup .kop{display:flex;gap:12px;align-items:center;}
+  .popup .kop i{width:12px;height:12px;background:var(--yellow);border-radius:3px;display:block;flex:none;}
+  .popup .kop h3{font:600 20px/1.2 var(--display);color:#fff;white-space:nowrap;}
+  .popup .meta{display:flex;gap:48px;font:500 12px/1.4 var(--sans);letter-spacing:.72px;color:#c9d0ee;}
+  .popup .meta div{display:flex;flex-direction:column;gap:6px;}
+  .popup .knop{margin-top:4px;}
+
+  /* ---------- Bewijs ---------- */
+  .bewijs{height:1160px;padding:180px 120px 0;}
+  .bewijs .inner{position:relative;height:980px;width:1680px;}
+  .bewijs .tekst{position:absolute;left:0;top:60px;width:560px;display:flex;flex-direction:column;gap:28px;align-items:flex-start;}
+  .bewijs .tekst h2{font:400 76px/1 var(--serif);letter-spacing:-1.52px;color:var(--navy);}
+  .bewijs .tekst h2 span{color:#a7aecf;letter-spacing:-.32px;}
+  .bewijs .tekst p{font:400 18px/1.65 var(--sans);color:var(--ink);width:520px;}
+  .glass{position:absolute;background:rgba(255,255,255,.62);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,.85);border-radius:24px;box-shadow:0 16px 40px 0 rgba(19,35,122,.1);padding:28px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;color:var(--navy);}
+  .glass .pilltag{background:#f1e6cb;border-radius:999px;padding:4px 12px;font:500 13px/normal var(--sans);color:var(--navy);white-space:nowrap;}
+  .glass .jaar{font:400 96px/.9 var(--serif);letter-spacing:-2.88px;white-space:nowrap;}
+  .stats{display:flex;gap:28px;}
+  .stats div{display:flex;flex-direction:column;}
+  .stats b{font:600 28px/1.08 var(--display);color:var(--navy);}
+  .stats span{font:400 14px/1.4 var(--sans);color:#4a4f66;}
+  .quote-txt{font:italic 400 22px/1.35 var(--serif);color:var(--navy);width:414px;}
+  .quote-by{display:flex;gap:14px;align-items:center;}
+  .quote-by img{width:52px;height:52px;}
+  .quote-by b{font:600 15px/1.4 var(--sans);color:var(--navy);display:block;}
+  .quote-by span{font:400 13px/1.4 var(--sans);color:var(--muted);display:block;}
+  .placeholder{font:500 12px/1.4 var(--sans);letter-spacing:.72px;color:var(--red);}
+  .glass h3{font:600 20px/1.3 var(--display);color:var(--navy);}
+  .vandaag{display:flex;gap:12px;align-items:flex-start;width:100%;font:400 16px/1.5 var(--sans);color:var(--navy);}
+  .vandaag img{width:12px;height:24px;flex:none;}
+  .vandaag p{flex:1;}
+  .meer{font:600 16px/1.5 var(--sans);color:var(--navy);text-decoration:underline;}
+
+  /* ---------- Werken bij ---------- */
+  .werk{height:948px;padding:180px 120px 0;}
+  .werk .box{background:var(--navy);border-radius:40px;display:flex;align-items:center;gap:80px;padding:24px 24px 24px 96px;height:720px;}
+  .werk .tekst{flex:1;min-width:0;display:flex;flex-direction:column;gap:28px;align-items:flex-start;color:#fff;}
+  .werk .label{color:#fff;}
+  .werk h2{font:700 72px/1.04 var(--display);letter-spacing:-1.8px;color:#fff;}
+  .werk p{font:400 18px/1.65 var(--sans);color:#d5dbf3;width:560px;}
+  .werk .acties{display:flex;gap:28px;align-items:center;}
+  .werk .acties a.open{font:600 16px/1 var(--sans);color:#fff;text-decoration:underline;}
+  .werk .foto{position:relative;width:860px;height:720px;flex:none;overflow:hidden;}
+  .werk .foto img{position:absolute;left:0;top:7.05%;width:860px;height:669.2px;}
+  /* shaped-photo wrappers (added by js/mirakel.js with load-time inline sizes): pin them per canvas so a resize across breakpoints stays right */
+  .werk .foto>.hz-mask{left:0!important;top:50.76px!important;width:860px!important;height:669.2px!important;}
+  .bewijs .inner>.hz-mask{left:640px!important;top:40px!important;width:640px!important;height:900px!important;}
+
+  /* ---------- Instagram ---------- */
+  .insta{height:779px;padding:180px 120px 0;display:flex;flex-direction:column;gap:44px;}
+  .insta .kop{display:flex;align-items:flex-end;justify-content:space-between;}
+  .insta h2{font:400 88px/1.02 var(--serif);letter-spacing:-2.2px;color:var(--navy);}
+  .insta h2 em{font-style:italic;}
+  .insta h2 span{color:#a7aecf;}
+  .insta .volg{display:flex;gap:10px;align-items:center;font:600 16px/1 var(--sans);color:var(--navy);white-space:nowrap;}
+  .insta .volg u{text-decoration:underline;text-decoration-color:rgba(19,35,123,.35);text-decoration-thickness:1.5px;text-underline-offset:4px;}
+  .insta .volg img{width:20px;height:20px;}
+  .posts{display:flex;gap:20px;}
+  .post{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:14px;}
+  .post .beeld{position:relative;height:405px;border-radius:28px;overflow:hidden;}
+  .post .beeld>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .post .beeld .dot{position:absolute;left:20px;top:auto;bottom:20px;width:14px;height:14px;}
+  .post p{font:400 15px/1.5 var(--sans);color:var(--ink);width:380px;}
+
+
+
+  /* ---------- Homepage motion (from the dev build) ---------- */
+  .hero>.gloed:nth-child(1){animation:roamA 26s ease-in-out infinite alternate;}
+  .hero>.gloed:nth-child(2){animation:roamB 32s ease-in-out infinite alternate;}
+  .hero>.gloed:nth-child(3){animation:roamC 29s ease-in-out infinite alternate;}
+  @keyframes roamA{50%{transform:translate(-538px,173px) scale(1.15);}100%{transform:translate(-1075px,58px) scale(1);}}
+  @keyframes roamB{50%{transform:translate(576px,-115px) scale(1.2);}100%{transform:translate(1190px,-230px) scale(1.05);}}
+  @keyframes roamC{50%{transform:translate(-461px,-269px) scale(.9);}100%{transform:translate(-960px,-77px) scale(1.15);}}
+  .hero h1>span{display:inline-block;animation:rise 1s var(--ease) backwards;}
+  .hero h1 .grad{animation-delay:.12s;padding-right:.06em;}
+  .hero .intro,.hero .cta{animation:rise 1s .25s var(--ease) backwards;}
+  .card{--tx:0px;--ty:0px;--rz:0deg;transition:transform .7s var(--ease);will-change:transform;animation:deal 1.1s var(--ease) backwards;}
+  .card:nth-child(1){transform:translate(var(--tx),var(--ty)) rotate(calc(-4deg + var(--rz))) translateY(10px);}
+  .card:nth-child(2){transform:translate(var(--tx),var(--ty)) rotate(calc(5deg + var(--rz))) translateY(-40px);animation-delay:.1s;}
+  .card:nth-child(3){transform:translate(var(--tx),var(--ty)) rotate(calc(-3deg + var(--rz))) translateY(10px);animation-delay:.2s;}
+  .card:nth-child(4){transform:translate(var(--tx),var(--ty)) rotate(calc(6deg + var(--rz))) translateY(-40px);animation-delay:.3s;}
+  .card:hover{transform:translate(var(--tx),var(--ty)) rotate(0deg) translateY(-10px);z-index:2;}
+  .card.photo:hover img{scale:1.08;}
+  @keyframes deal{from{opacity:0;translate:0 120px;}to{opacity:1;translate:0 0;}}
+  .opvang .row .foto img{scale:1.14;translate:0 var(--py,0px);transition:scale 1.1s var(--ease);}
+  .opvang .row:hover .foto img{scale:1.2;}
+  .opvang .row .tekst{will-change:translate;}
+  .glass{animation:float 7s ease-in-out infinite;}
+  .glass.rv.in{animation:rise .9s var(--ease) backwards,float 7s ease-in-out .9s infinite;}
+  @keyframes float{50%{transform:translateY(-10px);}}
+  .meer{text-decoration-thickness:1.5px;text-underline-offset:5px;text-decoration-color:rgba(19,35,123,.3);transition:color .2s,text-decoration-color .2s;}
+  .meer:hover{color:var(--blue);text-decoration-color:currentColor;}
+  .werk .acties a.open{text-decoration-thickness:1.5px;text-underline-offset:5px;text-decoration-color:rgba(255,255,255,.45);transition:color .2s,text-decoration-color .2s,text-underline-offset .2s;}
+  .werk .acties a.open:hover{color:var(--yellow);text-decoration-color:var(--yellow);text-underline-offset:8px;}
+  .insta .volg{transition:color .2s;}
+  .insta .volg u{transition:text-decoration-color .2s;}
+  .insta .volg span{display:inline-block;transition:transform .2s;}
+  .insta .volg:hover{color:var(--blue);}
+  .insta .volg:hover u{text-decoration-color:currentColor;}
+  .insta .volg:hover span{transform:translate(2px,-2px);}
+  .post p{transition:color .2s;}
+  .post:hover p{color:var(--navy);}
+
+
+/* ---- css/pages/home.css: breakpoints ---- */
+/* Mirakel – homepage responsive overrides (mirakel-home.html).
+   The inline <style> in the page is the 1920 design; each block below re-lays the homepage
+   sections (hero, snelknoppen, opvang, locaties, bewijs, werken bij, instagram) on the
+   fixed 1440 / 1024 / 768 / 390 canvases from the Figma breakpoint frames.
+   Elements positioned with inline styles in the markup (hero glows and cards, map pins,
+   bewijs photo and glass cards) are overridden with !important.
+   Shared parts (ticker, header, "Kom kijken", footer) are not touched here. */
+
+/* ======================================================================
+   BP1440
+   ====================================================================== */
+@media (min-width:1232px) and (max-width:1679.98px){
+
+  /* ---------- Hero (41:2609) ---------- */
+  .hero{height:1057px;}
+  .hero>.gloed:nth-child(1){left:820px!important;top:80px!important;width:820px!important;height:640px!important;}
+  .hero>.gloed:nth-child(2){left:-200px!important;top:420px!important;width:800px!important;height:600px!important;}
+  .hero>.gloed:nth-child(3){left:980px!important;top:560px!important;width:700px!important;height:500px!important;}
+  .hero h1{top:134px;width:100%;font-size:83px;letter-spacing:-1.66px;}
+  .hero .intro{left:320px;top:255px;width:800px;}
+  .hero .cta{left:604px;top:438px;}
+  /* cards: dev-build grid in the 1260 content width; first fact card top = Figma's (605.5) */
+  .hero .cards{--cvw:14.4px;left:90px;top:595.5px;width:1260px;}
+
+  /* ---------- Snelknoppen (41:2663) ---------- */
+  .snel{height:890px;padding:110px 90px 0;}
+  .snel .cols{width:1260px;}
+  .snel .panel{height:420px;padding:60px 44px 64px;}
+  .snel .panel h2{font-size:40px;letter-spacing:-.8px;}
+  .snel .panel p{width:auto;font-size:17px;}
+  .snel .pills{margin-top:32px;}
+  .snel .pill{padding:11px 14px 11px 18px;font-size:15px;}
+  .snel .col .photo{height:360px;}
+
+  /* ---------- Opvangsoorten (41:2714) ---------- */
+  .opvang{height:1386px;padding:150px 90px 0;gap:80px;}
+  .opvang h2.kop{width:1000px;font-size:80px;letter-spacing:-2.4px;}
+  .opvang .row{gap:72px;}
+  .opvang .row .foto{width:580px;height:460px;}
+  .opvang .row .tekst h3{font-size:44px;letter-spacing:-.88px;}
+  .opvang .twee{font-size:16px;}
+  .opvang .twee p{width:280px;}
+  .opvang .row .tekst .knop{margin-top:8px;}
+
+  /* ---------- Locaties (41:2742) ---------- */
+  .locaties{height:1117px;padding:150px 90px 0;}
+  .locaties .box{height:967px;gap:40px;padding:24px 24px 24px 56px;}
+  .loc-lijst{width:500px;}
+  .loc-lijst h2{font-size:60px;letter-spacing:-1.2px;}
+  .loc-kaart .illu:not(.lijn){width:825px;height:750px;}
+  .loc-kaart .t,.loc-kaart .stad{line-height:normal;}
+  .loc-kaart>span:nth-of-type(1){left:13.64px!important;top:88.32px!important;}
+  .loc-kaart>span:nth-of-type(2){left:13.64px!important;top:493.12px!important;}
+  .loc-kaart>span:nth-of-type(3){left:291.4px!important;top:82.8px!important;}
+  .loc-kaart>span:nth-of-type(4){left:40px!important;top:276px!important;}
+  .loc-kaart>span:nth-of-type(5){left:459px!important;top:480px!important;}
+  .loc-kaart>span:nth-of-type(6){left:331.08px!important;top:148.12px!important;}
+  .loc-kaart>span:nth-of-type(7){left:275.28px!important;top:221.72px!important;}
+  .loc-kaart>span:nth-of-type(8){left:132.68px!important;top:341.32px!important;}
+  .loc-kaart>span:nth-of-type(9){left:492.28px!important;top:626.52px!important;}
+  .loc-kaart>span:nth-of-type(10){left:287.68px!important;top:764.52px!important;}
+  .loc-kaart>span:nth-of-type(11){left:517.08px!important;top:709.32px!important;}
+  .loc-kaart>.pin:nth-of-type(1){left:182.92px!important;top:537.02px!important;}
+  .loc-kaart>.pin:nth-of-type(2){left:318.37px!important;top:150.42px!important;}
+  .loc-kaart>.pin:nth-of-type(3){left:262.57px!important;top:224.02px!important;}
+  .loc-kaart>.pin:nth-of-type(4){left:119.97px!important;top:343.62px!important;}
+  .loc-kaart>.pin:nth-of-type(5){left:479.57px!important;top:628.82px!important;}
+  .loc-kaart>.pin:nth-of-type(6){left:274.97px!important;top:766.82px!important;}
+  .loc-kaart>.pin:nth-of-type(7){left:508.4px!important;top:711.62px!important;}
+  /* connector line from the first pin to the popup (an L-shaped 1.5px stroke) */
+  .loc-kaart .lijn{left:198px!important;top:451px!important;width:52px!important;height:93px!important;border-right:1.5px solid rgba(255,255,255,.45);border-bottom:1.5px solid rgba(255,255,255,.45);}
+  .loc-kaart .lijn img{display:none;}
+  .popup{left:192px;top:250px;width:auto;}
+
+  /* ---------- Bewijs (41:2908) ---------- */
+  .bewijs{height:970px;padding:150px 90px 0;}
+  .bewijs .inner{width:1260px;height:820px;}
+  .bewijs .inner>.gloed{left:380px!important;top:140px!important;width:900px!important;height:760px!important;}
+  .bewijs .inner>img,.bewijs .inner>.hz-mask{left:450px!important;top:40px!important;width:512px!important;height:720px!important;}
+  .bewijs .tekst{top:40px;width:auto;}
+  .bewijs .tekst h2{width:420px;font-size:58px;letter-spacing:-1.16px;}
+  .bewijs .tekst h2 span[style*="letter-spacing"]{letter-spacing:-1.16px!important;}
+  .bewijs .tekst p{width:400px;font-size:17px;}
+  .bewijs .tekst+.glass{left:930px!important;top:60px!important;width:320px!important;}
+  .bewijs .tekst+.glass+.glass{left:200px!important;top:520px!important;width:420px!important;}
+  .bewijs .tekst+.glass+.glass+.glass{left:890px!important;top:440px!important;width:360px!important;}
+  .quote-txt{width:364px;font-size:20px;}
+  .glass h3{line-height:normal;}
+  .vandaag{line-height:normal;}
+
+  /* ---------- Werken bij (41:2959) ---------- */
+  .werk{height:716px;padding:150px 90px 0;}
+  .werk .box{height:566.4px;gap:56px;padding:24px 24px 24px 64px;}
+  .werk h2{font-size:54px;letter-spacing:-1.35px;}
+  .werk p{width:440px;font-size:17px;}
+  .werk .foto{width:619.2px;height:518.4px;}
+  .werk .foto>img{width:619.2px;height:481.83px;}
+  .werk .foto>.hz-mask{top:36.55px!important;width:619.2px!important;height:481.83px!important;}
+
+  /* ---------- Instagram (41:2973) ---------- */
+  .insta{height:715px;padding:150px 90px 0;}
+  .insta .kop{justify-content:flex-start;}
+  .insta h2{width:800px;font-size:68px;letter-spacing:-1.7px;}
+  .post .beeld{height:300px;}
+  .post p{width:auto;}
+}
+
+/* ======================================================================
+   BP1024
+   ====================================================================== */
+@media (min-width:896px) and (max-width:1231.98px){
+
+  /* ---------- Hero (38:1530) ---------- */
+  .hero{height:832px;}
+  .hero>.gloed:nth-child(1){left:573px!important;top:58px!important;width:583.11px!important;height:455.11px!important;}
+  .hero>.gloed:nth-child(2){left:-142.22px!important;top:378.67px!important;width:568.89px!important;height:426.67px!important;}
+  .hero>.gloed:nth-child(3){left:696.89px!important;top:478.22px!important;width:497.78px!important;height:355.56px!important;}
+  .hero h1{top:115.29px;width:100%;font-size:59px;letter-spacing:-1.18px;}
+  .hero .intro{left:170px;top:201px;width:684px;gap:11px;}
+  .hero .intro .merkstreep span{width:15.64px;height:2.84px;}
+  .hero .intro h2{font-size:19px;}
+  .hero .intro p{font-size:17px;}
+  .hero .cta{left:407px;top:381.47px;height:48px;}
+  .hero .cta .blok{font-size:15px;}
+  .hero .cta .snede-pijl{width:54px;}
+  /* cards: dev-build grid in the 896 content width; first fact card top = Figma's (510.2) */
+  .hero .cards{--cvw:10.24px;left:64px;top:500.2px;width:896px;}
+
+  /* ---------- Snelknoppen (38:1587) ---------- */
+  .snel{height:755px;padding:78px 40px 0;}
+  .snel .cols{width:944px;border-radius:12px;}
+  .snel .panel{height:421.09px;padding:43px 31px 46px;gap:17px;}
+  .snel .panel h2{font-size:33px;letter-spacing:-.66px;white-space:normal;}
+  .snel .panel p{width:auto;font-size:16px;}
+  .snel .pills{margin-top:5.69px;gap:9px;}
+  .snel .pill{gap:7px;padding:8px 10px 8px 13px;border-width:1.07px;font-size:14px;}
+  .snel .pill img{width:12.8px;height:12.8px;}
+  .snel .col .photo{height:256px;}
+
+  /* ---------- Opvangsoorten (38:1638) ---------- */
+  .opvang{height:1031px;padding:107px 40px 0;gap:40px;}
+  .opvang h2.kop{width:711.11px;font-size:64px;letter-spacing:-1.92px;}
+  .opvang .row{gap:40px;}
+  .opvang .row .foto{width:450px;height:359px;border-radius:12px;}
+  .opvang .row .tekst{width:450px;gap:20px;}
+  .opvang .label{gap:7px;font-size:14px;line-height:normal;}
+  /* dot svgs are 10x22.5 with a full-width circle: keep the ratio, centre the 7.11 dot on the 21px line */
+  .opvang .label img{width:7.11px;height:16px;margin-top:2.5px;}
+  .opvang .row .tekst h3{font-size:37px;letter-spacing:-.74px;}
+  .opvang .twee{flex-direction:column;gap:14px;font-size:15px;}
+  .opvang .twee p{width:auto;}
+  .opvang .row .tekst .knop{margin-top:5.69px;height:48px;}
+  .opvang .row .tekst .knop .blok{font-size:15px;}
+  .opvang .row .tekst .knop .snede-pijl{width:54px;}
+
+  /* ---------- Locaties (38:1666) ---------- */
+  .locaties{height:995px;padding:107px 40px 0;}
+  .locaties .box{height:888px;gap:28px;padding:24px 24px 24px 40px;border-radius:12px;}
+  .loc-lijst{width:410px;padding:40px 0 28px;}
+  .loc-lijst .label{gap:7px;font-size:14px;line-height:normal;}
+  .loc-lijst .label img{width:7.11px;height:16px;margin-top:2.5px;}
+  .loc-lijst h2{margin-top:14.22px;font-size:48px;letter-spacing:-.96px;}
+  .filters{flex-wrap:wrap;gap:8px 6px;margin-top:22.76px;}
+  .filter{height:34.42px;padding:6px 11px;border-width:.71px;font-size:14px;line-height:normal;}
+  .locs{margin-top:19.91px;}
+  .locs li+li{border-top-width:.71px;}
+  /* rows keep one height so the auto-cycling selection doesn't make the list jump */
+  .loc-row{gap:14px;padding:11px 12px;border-radius:12px;}
+  .num{width:auto;font-size:14px;line-height:normal;}
+  .ico{width:25.6px;height:25.6px;border-radius:7.11px;}
+  .ico img{width:12.8px;height:12.8px;}
+  .naam b{font-size:18px;line-height:1.3;}
+  .naam small{font-size:14px;line-height:normal;}
+  .badge{padding:2px 7px;border-width:.71px;font-size:14px;line-height:normal;}
+  .loc-kaart{border-radius:12px;}
+  .loc-kaart .illu:not(.lijn){width:400.67px;height:533.33px;}
+  .loc-kaart .t,.loc-kaart .t.yy{font-size:14px;line-height:normal;}
+  .loc-kaart .stad{font-size:17px;line-height:normal;}
+  .loc-kaart>span:nth-of-type(1){left:6.62px!important;top:62.81px!important;}
+  .loc-kaart>span:nth-of-type(2){left:6.62px!important;top:350.66px!important;}
+  .loc-kaart>span:nth-of-type(3){left:141.52px!important;top:58.88px!important;}
+  .loc-kaart>span:nth-of-type(4){left:19.43px!important;top:196.27px!important;}
+  .loc-kaart>span:nth-of-type(5){left:222.92px!important;top:341.33px!important;}
+  .loc-kaart>span:nth-of-type(6){left:168.86px!important;top:105.33px!important;}
+  .loc-kaart>span:nth-of-type(7){left:141.76px!important;top:157.67px!important;}
+  .loc-kaart>span:nth-of-type(8){left:72.51px!important;top:242.72px!important;}
+  .loc-kaart>span:nth-of-type(9){left:247.15px!important;top:445.53px!important;}
+  .loc-kaart>span:nth-of-type(10){left:147.79px!important;top:543.66px!important;}
+  .loc-kaart>span:nth-of-type(11){left:261.15px!important;top:504.41px!important;}
+  .loc-kaart>.pin{width:9.24px!important;height:9.24px!important;border-radius:2.13px;}
+  .loc-kaart>.pin:nth-of-type(1){left:89.4px!important;top:381.88px!important;}
+  .loc-kaart>.pin:nth-of-type(2){left:154.62px!important;top:106.97px!important;}
+  .loc-kaart>.pin:nth-of-type(3){left:127.52px!important;top:159.3px!important;}
+  .loc-kaart>.pin:nth-of-type(4){left:58.26px!important;top:244.35px!important;}
+  .loc-kaart>.pin:nth-of-type(5){left:232.91px!important;top:447.16px!important;}
+  .loc-kaart>.pin:nth-of-type(6){left:133.54px!important;top:545.29px!important;}
+  .loc-kaart>.pin:nth-of-type(7){left:246.91px!important;top:506.04px!important;}
+  .loc-kaart .lijn{left:96.16px!important;top:320.71px!important;width:36.98px!important;height:66.13px!important;border-right:1.07px solid rgba(255,255,255,.45);border-bottom:1.07px solid rgba(255,255,255,.45);}
+  .loc-kaart .lijn img{display:none;}
+  .popup{left:24px;top:177.78px;width:394px;padding:24px;gap:14px;border-width:1.07px;border-radius:2.84px;}
+  .popup .kop{gap:9px;}
+  .popup .kop i{width:8.53px;height:8.53px;border-radius:2.13px;}
+  .popup .kop h3{font-size:14px;}
+  /* availability: label/value pairs stacked instead of two columns */
+  .popup .meta{flex-direction:column;gap:0;font-size:14px;letter-spacing:.84px;}
+  .popup .meta div{display:contents;}
+  .popup .meta div:first-child [data-k="kdv"]{order:1;}
+  .popup .meta div:last-child [data-k="kdv"]{order:2;margin-top:2px;}
+  .popup .meta div:first-child [data-k="bso"]{order:3;margin-top:10px;}
+  .popup .meta div:last-child [data-k="bso"]{order:4;margin-top:2px;}
+
+  /* ---------- Bewijs (38:1832) ---------- */
+  .bewijs{height:822px;padding:107px 40px 0;}
+  .bewijs .inner{width:944px;height:715px;}
+  .bewijs .inner>.gloed{left:270.22px!important;top:99.56px!important;width:640px!important;height:540.44px!important;}
+  .bewijs .inner>img,.bewijs .inner>.hz-mask{left:320px!important;top:28.44px!important;width:364.09px!important;height:512px!important;}
+  .bewijs .tekst{top:28.44px;width:auto;gap:20px;}
+  .bewijs .label{gap:7px;font-size:14px;line-height:normal;}
+  .bewijs .label img{width:7.11px;height:16px;margin-top:2.5px;}
+  .bewijs .tekst h2{width:298.67px;font-size:41px;letter-spacing:-.82px;}
+  .bewijs .tekst h2 span[style*="letter-spacing"]{letter-spacing:-.82px!important;}
+  .bewijs .tekst p{width:284.44px;font-size:14px;}
+  .bewijs .tekst .knop{height:48px;}
+  .bewijs .tekst .knop .blok{font-size:15px;}
+  .bewijs .tekst .knop .snede-pijl{width:54px;}
+  .glass{gap:11px;padding:28px;border-width:.71px;border-radius:12px;box-shadow:0 11.38px 28.44px 0 rgba(19,35,122,.1);backdrop-filter:blur(8.53px);-webkit-backdrop-filter:blur(8.53px);}
+  .bewijs .tekst+.glass{left:681.33px!important;top:42.67px!important;width:227.56px!important;padding:24px;}
+  .bewijs .tekst+.glass+.glass{left:142.22px!important;top:399.78px!important;width:298.67px!important;}
+  .bewijs .tekst+.glass+.glass+.glass{left:622.89px!important;top:312.89px!important;width:256px!important;}
+  .glass .pilltag{padding:3px 9px;font-size:14px;}
+  .glass .jaar{font-size:68px;letter-spacing:-2.04px;}
+  .stats{gap:20px;}
+  .stats b{font-size:20px;line-height:1.3;}
+  .quote-by{gap:10px;}
+  .quote-by img{width:36.98px;height:36.98px;}
+  .quote-by b{font-size:14px;line-height:normal;}
+  .quote-by span{font-size:14px;line-height:normal;}
+  .quote-txt{width:258.84px;font-size:14px;}
+  .placeholder{font-size:14px;line-height:normal;letter-spacing:.84px;}
+  .glass h3{font-size:14px;line-height:normal;}
+  .vandaag{gap:9px;font-size:14px;line-height:normal;}
+  .vandaag img{width:8.53px;height:17.07px;margin-top:1.97px;}
+  .meer{font-size:14px;line-height:normal;}
+
+  /* ---------- Werken bij (38:1883) ---------- */
+  .werk{height:546px;padding:107px 40px 0;}
+  .werk .box{height:auto;gap:40px;padding:24px 24px 24px 56px;border-radius:12px;}
+  .werk .tekst{gap:20px;padding:32px 0;}
+  .werk .label{gap:7px;font-size:14px;line-height:normal;}
+  .werk .label img{width:7.11px;height:16px;margin-top:2.5px;}
+  .werk h2{font-size:45px;letter-spacing:-1.125px;}
+  .werk p{width:312.89px;font-size:16px;}
+  .werk .acties{flex-wrap:wrap;gap:12px 20px;}
+  .werk .acties .knop{height:48px;}
+  .werk .acties .knop .blok{font-size:15px;}
+  .werk .acties .knop .snede-pijl{width:54px;}
+  .werk .acties a.open{font-size:15px;}
+  .werk .foto{width:440.32px;height:368.64px;}
+  .werk .foto>img{width:440.32px;height:342.64px;}
+  .werk .foto>.hz-mask{top:25.99px!important;width:440.32px!important;height:342.64px!important;}
+
+  /* ---------- Instagram (38:1897) ---------- */
+  .insta{height:555px;padding:107px 40px 0;gap:31px;}
+  .insta h2{width:568.89px;font-size:54px;letter-spacing:-1.35px;}
+  .insta .volg{gap:7px;font-size:15px;}
+  .insta .volg img{width:14.22px;height:14.22px;}
+  .posts{gap:14px;}
+  .post{gap:10px;}
+  .post .beeld{height:213.33px;border-radius:12px;}
+  .post .beeld .dot{left:14px;bottom:14px;width:9.96px;height:9.96px;}
+  .post p{width:auto;font-size:14px;}
+}
+
+/* ======================================================================
+   BP768
+   ====================================================================== */
+@media (min-width:579px) and (max-width:895.98px){
+
+  /* shorter copy of the 768/390 frames */
+  .page .bp-lang{display:none;}
+  .page .bp-kort{display:block;}
+
+  /* ---------- Hero (38:5092) ---------- */
+  .hero{height:890px;}
+  .hero>.gloed:nth-child(1){left:339px!important;top:20px!important;width:360px!important;height:300px!important;}
+  .hero>.gloed:nth-child(1)>div{inset:-30% -25%!important;}
+  .hero>.gloed:nth-child(2){left:69px!important;top:300px!important;width:320px!important;height:300px!important;}
+  .hero>.gloed:nth-child(2)>div{inset:-30% -28.13%!important;}
+  .hero>.gloed:nth-child(3){left:349px!important;top:620px!important;width:320px!important;height:280px!important;}
+  .hero>.gloed:nth-child(3)>div{inset:-32.14% -28.13%!important;}
+  /* narrow box so "special." drops to its own line */
+  .hero h1{left:219px;top:132px;width:330px;font-size:47px;letter-spacing:-.94px;}
+  .hero .intro{left:104px;top:272px;width:560px;gap:12px;}
+  .hero .intro .merkstreep span{width:18px;}
+  .hero .intro h2{font-size:16px;}
+  .hero .intro p{font-size:15px;}
+  .hero .cta{left:50%;top:424.4px;transform:translateX(-50%);}
+  /* cards: dev-build grid in the 672 content width; first fact card top = Figma's (618.5) */
+  .hero .cards{--cvw:7.68px;left:48px;top:608.5px;width:672px;}
+  /* 159px-wide cards: tighter fact type so the text fits (the dev build clips it here) */
+  .card.fact{padding:14px;}
+  .card.fact .big{font-size:40px;}
+  .card.fact .lbl h3{font-size:16px;padding-bottom:8px;margin-bottom:8px;}
+  .card.fact .lbl p{font-size:12px;line-height:1.35;}
+
+  /* ---------- Snelknoppen (38:5129): three rows, photo beside each panel ---------- */
+  .snel{height:1097px;padding:56px 40px 0;}
+  .snel .cols{flex-direction:column;width:688px;border-radius:12px;}
+  .snel .col{flex:none;flex-direction:row;height:347px;}
+  .snel .col:nth-child(2){flex-direction:row-reverse;}
+  .snel .panel{flex:none;width:344px;height:347px;padding:32px 28px;gap:14px;}
+  .snel .panel h2{font-size:30px;letter-spacing:-.45px;white-space:normal;}
+  .snel .panel p{width:auto;font-size:15px;line-height:1.55;}
+  .snel .pills{flex-direction:column;align-items:flex-start;gap:8px;}
+  .snel .pill{gap:8px;padding:11px 13px 11px 16px;font-size:14px;}
+  .snel .pill img{width:16px;height:16px;}
+  .snel .col .photo{flex:none;width:344px;height:347px;}
+
+  /* ---------- Opvangsoorten (38:5184) ---------- */
+  .opvang{height:771px;padding:80px 40px 0;gap:32px;}
+  .opvang h2.kop{width:auto;font-size:42px;line-height:1.02;letter-spacing:-.63px;}
+  .opvang h2.kop span{letter-spacing:-.24px;}
+  .opvang .row{gap:32px;}
+  .opvang .row.rev{margin-top:24px;}
+  .opvang .row .foto{width:280px;height:280px;border-radius:12px;}
+  .opvang .row .tekst{flex:1;min-width:0;gap:14px;}
+  .opvang .label{gap:8px;font-size:14px;line-height:normal;}
+  .opvang .label img{width:8px;height:18px;margin-top:1.5px;}
+  .opvang .row .tekst h3{font-size:28px;letter-spacing:-.28px;white-space:normal;}
+  .opvang .twee{font-size:15px;line-height:1.6;}
+  .opvang .twee p{width:auto;}
+  .opvang .row .tekst .knop{margin-top:4px;height:48px;}
+  .opvang .row .tekst .knop .blok{font-size:15px;}
+  .opvang .row .tekst .knop .snede-pijl{width:54px;}
+
+  /* ---------- Locaties (38:5209): heading, filters, map, then the list ---------- */
+  .locaties{height:1415px;padding:80px 40px 0;}
+  .locaties .box{height:1335px;flex-direction:column;gap:18px;padding:32px;border-radius:12px;}
+  .loc-lijst{display:contents;}
+  .loc-lijst .label{order:1;gap:8px;font-size:14px;line-height:normal;}
+  .loc-lijst .label img{width:8px;height:18px;margin-top:1.5px;}
+  .loc-lijst h2{order:2;margin-top:0;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
+  .loc-lijst h2 span{letter-spacing:-.24px;}
+  .filters{order:3;flex:none;margin-top:0;gap:6px;overflow-x:auto;scrollbar-width:none;}
+  .filters::-webkit-scrollbar{display:none;}
+  .filter{flex:none;padding:9px 14px;font-size:14px;line-height:normal;}
+  .loc-kaart{order:4;flex:none;height:600px;border-radius:12px;}
+  .locs{order:5;margin-top:0;}
+  .loc-row{gap:12px;padding:13px 0;border-radius:0;}
+  .loc-row:hover,.loc-row[aria-current="true"]{background:none;}
+  .ico{display:none;}
+  .num{width:auto;font-size:14px;line-height:normal;}
+  .naam b{font-size:18px;line-height:1.3;}
+  .naam small{font-size:14px;line-height:normal;}
+  .badges{gap:12px;}
+  .badge{padding:2px 8px;font-size:14px;line-height:normal;}
+  .loc-kaart .illu:not(.lijn){width:804.38px;height:489.75px;}
+  .loc-kaart .t,.loc-kaart .t.yy{font-size:14px;line-height:normal;}
+  .loc-kaart .stad{font-size:18px;line-height:normal;}
+  .loc-kaart>span:nth-of-type(1){left:13px!important;top:58px!important;}
+  .loc-kaart>span:nth-of-type(2){left:13px!important;top:322px!important;}
+  .loc-kaart>span:nth-of-type(3){left:284px!important;top:54px!important;}
+  .loc-kaart>span:nth-of-type(4){left:39px!important;top:180px!important;}
+  .loc-kaart>span:nth-of-type(5){left:448px!important;top:313px!important;}
+  .loc-kaart>span:nth-of-type(6){left:325px!important;top:93px!important;}
+  .loc-kaart>span:nth-of-type(7){left:271px!important;top:141px!important;}
+  .loc-kaart>span:nth-of-type(8){left:132px!important;top:219px!important;}
+  .loc-kaart>span:nth-of-type(9){left:483px!important;top:406px!important;}
+  .loc-kaart>span:nth-of-type(10){left:283px!important;top:496px!important;}
+  .loc-kaart>span:nth-of-type(11){left:511px!important;top:460px!important;}
+  .loc-kaart>.pin{width:10px!important;height:10px!important;border-radius:2px;}
+  .loc-kaart>.pin:nth-of-type(1){left:178px!important;top:351px!important;}
+  .loc-kaart>.pin:nth-of-type(2){left:310px!important;top:98px!important;}
+  .loc-kaart>.pin:nth-of-type(3){left:256px!important;top:146px!important;}
+  .loc-kaart>.pin:nth-of-type(4){left:117px!important;top:224px!important;}
+  .loc-kaart>.pin:nth-of-type(5){left:468px!important;top:411px!important;}
+  .loc-kaart>.pin:nth-of-type(6){left:268px!important;top:501px!important;}
+  .loc-kaart>.pin:nth-of-type(7){left:496px!important;top:465px!important;}
+  .loc-kaart .lijn{display:none;}
+  .popup{left:210px;top:160px;width:394px;padding:21.07px;gap:14px;border-width:1.07px;border-radius:2.84px;}
+  .popup .kop{gap:9px;}
+  .popup .kop i{width:8.53px;height:8.53px;border-radius:2.13px;}
+  .popup .kop h3{font-size:14px;}
+  .popup .meta{flex-direction:column;gap:0;font-size:14px;letter-spacing:.84px;}
+  .popup .meta div{display:contents;}
+  .popup .meta div:first-child [data-k="kdv"]{order:1;}
+  .popup .meta div:last-child [data-k="kdv"]{order:2;margin-top:2px;}
+  .popup .meta div:first-child [data-k="bso"]{order:3;margin-top:10px;}
+  .popup .meta div:last-child [data-k="bso"]{order:4;margin-top:2px;}
+
+  /* ---------- Bewijs (38:5343): text + day card left, photo with two cards right ---------- */
+  .bewijs{height:799px;padding:80px 40px 0;}
+  .bewijs .inner{width:688px;height:719px;}
+  .bewijs .inner>.gloed{display:none;}
+  .bewijs .inner>img,.bewijs .inner>.hz-mask{left:354px!important;top:64px!important;width:334px!important;height:470.07px!important;}
+  .bewijs .tekst{position:relative;left:0;top:0;width:330px;gap:16px;}
+  .bewijs .label{gap:8px;font-size:14px;line-height:normal;}
+  .bewijs .label img{width:8px;height:18px;margin-top:1.5px;}
+  .bewijs .tekst h2{width:auto;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
+  .bewijs .tekst h2 span{letter-spacing:-.24px;}
+  .bewijs .tekst h2 span[style*="letter-spacing"]{letter-spacing:-.6px!important;}
+  .bewijs .tekst p{width:auto;font-size:15px;line-height:1.6;}
+  .bewijs .tekst .knop{height:48px;}
+  .bewijs .tekst .knop .blok{font-size:15px;}
+  .bewijs .tekst .knop .snede-pijl{width:54px;}
+  .glass{gap:14.5px;padding:26.1px;border-width:1.45px;border-radius:12px;box-shadow:0 17.4px 43.5px 0 rgba(19,35,122,.12);backdrop-filter:blur(14.5px);-webkit-backdrop-filter:blur(14.5px);}
+  .glass .pilltag{display:none;}
+  .bewijs .tekst+.glass{left:441px!important;top:0!important;width:246.5px!important;}
+  .glass .jaar{font-size:48px;letter-spacing:-.96px;}
+  .stats{gap:23.2px;}
+  .stats b{font-size:18px;line-height:1.3;}
+  .stats span{line-height:normal;}
+  .bewijs .tekst+.glass+.glass{left:330px!important;top:414.07px!important;width:310px!important;}
+  .quote-by{gap:14.5px;}
+  .quote-by img{width:52.2px;height:52.2px;}
+  .quote-by b{font-size:14px;line-height:normal;}
+  .quote-txt{width:auto;font-size:17px;}
+  .placeholder{font-size:14px;line-height:normal;letter-spacing:.84px;}
+  /* the day card flows under the text column */
+  .bewijs .tekst+.glass+.glass+.glass{position:relative!important;left:0!important;top:0!important;width:330px!important;margin-top:40px;}
+  .glass h3{font-size:16px;line-height:normal;}
+  .vandaag{align-items:center;gap:14.5px;font-size:14px;line-height:normal;}
+  .vandaag img{width:14.5px;height:29px;}
+  .meer{font-size:14px;line-height:normal;}
+
+  /* ---------- Werken bij (38:5387) ---------- */
+  .werk{height:471px;padding:80px 40px 0;}
+  .werk .box{height:auto;gap:32px;padding:40px;border-radius:12px;}
+  .werk .tekst{gap:16px;}
+  .werk .label{display:none;}
+  .werk h2{font-size:34px;line-height:1.06;letter-spacing:-.51px;}
+  .werk p{width:auto;font-size:15px;line-height:1.6;}
+  .werk .acties{flex-direction:column;align-items:flex-start;gap:16px;}
+  .werk .acties .knop{height:48px;}
+  .werk .acties .knop .blok{font-size:15px;}
+  .werk .acties .knop .snede-pijl{width:54px;}
+  .werk .acties a.open{font-size:15px;line-height:normal;}
+  /* the 768/390 frames use a wider wave crop of the same photo (assets/home/werk-9a575.png) */
+  .werk .foto{width:300px;height:235.85px;background:url(../../img/home/werk-9a575.png) 0 15.5px/300px 220.34px no-repeat;}
+  .werk .foto>img,.werk .foto>.hz-mask{opacity:0;}
+
+  /* ---------- Instagram (38:5399) ---------- */
+  .insta{height:390px;padding:80px 40px 0;gap:20px;}
+  /* Figma box is 350; Source Serif 4 runs a little wider, so allow room for "Don't miss a Mirakel" */
+  .insta h2{width:380px;font-size:40px;letter-spacing:-.6px;}
+  .insta .volg{font-size:15px;}
+  .posts{flex-wrap:wrap;gap:24px 16px;}
+  .post{flex:none;width:160px;height:208px;gap:8px;overflow:hidden;}
+  .post .beeld{height:160px;border-radius:12px;}
+  .post .beeld .dot{left:12px;bottom:12px;width:10px;height:10px;}
+  .post p{width:auto;font-size:14px;line-height:1.45;}
+}
+
+/* ======================================================================
+   BP390
+   ====================================================================== */
+@media (max-width:578.98px){
+
+  /* shorter copy of the 768/390 frames */
+  .page .bp-lang{display:none;}
+  .page .bp-kort{display:block;}
+
+  /* ---------- Hero (41:9755) ---------- */
+  .hero{height:890px;}
+  .hero>.gloed:nth-child(1){left:150px!important;top:20px!important;width:360px!important;height:300px!important;}
+  .hero>.gloed:nth-child(1)>div{inset:-30% -25%!important;}
+  .hero>.gloed:nth-child(2){left:-120px!important;top:300px!important;width:320px!important;height:300px!important;}
+  .hero>.gloed:nth-child(2)>div{inset:-30% -28.13%!important;}
+  .hero>.gloed:nth-child(3){left:160px!important;top:620px!important;width:320px!important;height:280px!important;}
+  .hero>.gloed:nth-child(3)>div{inset:-32.14% -28.13%!important;}
+  .hero h1{left:30px;top:132px;width:330px;font-size:47px;letter-spacing:-.94px;}
+  .hero .intro{left:20px;top:272px;width:350px;gap:12px;}
+  .hero .intro .merkstreep span{width:18px;}
+  .hero .intro h2{font-size:16px;}
+  .hero .intro p{font-size:15px;}
+  .hero .cta{left:50%;top:470.8px;transform:translateX(-50%);}
+  /* cards: the dev build's swipe carousel, bleeding to the screen edges (gutter 20) */
+  /* 40px extra top room (and 40px higher) so the raised cards 2 and 4 aren't clipped by the scroller */
+  .hero .cards{--cvw:3.9px;left:0;top:529.6px;width:390px;display:flex;gap:14px;padding:56px 20px 48px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none;}
+  .hero .cards::-webkit-scrollbar{display:none;}
+  .hero .card{flex:0 0 62%;scroll-snap-align:start;}
+
+  /* ---------- Snelknoppen (41:9792): stacked panel / photo ---------- */
+  .snel{height:1470px;padding:56px 20px 0;}
+  .snel .cols{flex-direction:column;width:350px;border-radius:28px;}
+  .snel .col{flex:none;}
+  .snel .panel{height:auto;padding:32px 24px 28px;gap:14px;}
+  .snel .panel h2{font-size:30px;letter-spacing:-.45px;}
+  .snel .panel p{width:302px;font-size:15px;line-height:1.55;}
+  .snel .pills{gap:8px;}
+  .snel .pill{gap:8px;padding:11px 13px 11px 16px;font-size:14px;}
+  .snel .pill img{width:16px;height:16px;}
+  .snel .col .photo{height:190px;}
+
+  /* ---------- Opvangsoorten (41:9837): photo above text ---------- */
+  .opvang{height:1280px;padding:80px 20px 0;gap:44px;}
+  /* Figma box is 350; Source Serif 4 runs a little wider, so allow room for "From first steps to" */
+  .opvang h2.kop{width:368px;font-size:42px;line-height:1.02;letter-spacing:-.63px;}
+  .opvang h2.kop span{letter-spacing:-.24px;}
+  .opvang .row{flex-direction:column;align-items:flex-start;gap:32px;}
+  .opvang .row.rev{flex-direction:column-reverse;}
+  .opvang .row .foto{width:350px;height:250px;border-radius:20px;}
+  .opvang .row .tekst{gap:14px;}
+  .opvang .label{gap:8px;font-size:14px;line-height:normal;}
+  .opvang .label img{width:8px;height:18px;margin-top:1.5px;}
+  .opvang .row .tekst h3{font-size:28px;letter-spacing:-.28px;}
+  .opvang .twee{font-size:15px;line-height:1.6;}
+  .opvang .twee p{width:350px;}
+  .opvang .row .tekst .knop{margin-top:4px;height:48px;}
+  .opvang .row .tekst .knop .blok{font-size:15px;}
+  .opvang .row .tekst .knop .snede-pijl{width:54px;}
+
+  /* ---------- Locaties (41:9861): heading, filters, pin-only map, list ---------- */
+  .locaties{height:1141px;padding:80px 20px 0;}
+  .locaties .box{height:1061px;flex-direction:column;gap:18px;padding:32px 20px 24px;border-radius:24px;}
+  .loc-lijst{display:contents;}
+  .loc-lijst .label{order:1;gap:8px;font-size:14px;line-height:normal;}
+  .loc-lijst .label img{width:8px;height:18px;margin-top:1.5px;}
+  .loc-lijst h2{order:2;margin-top:0;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
+  .loc-lijst h2 span{letter-spacing:-.24px;}
+  .filters{order:3;flex:none;margin-top:0;gap:6px;overflow-x:auto;scrollbar-width:none;}
+  .filters::-webkit-scrollbar{display:none;}
+  .filter{flex:none;padding:9px 14px;font-size:14px;line-height:normal;}
+  .loc-kaart{order:4;flex:none;height:300px;border-radius:18px;}
+  .locs{order:5;margin-top:0;}
+  .loc-row{gap:12px;padding:13px 0;border-radius:0;}
+  .loc-row:hover,.loc-row[aria-current="true"]{background:none;}
+  .ico{display:none;}
+  .num{width:auto;font-size:14px;line-height:normal;}
+  .naam b{font-size:18px;line-height:normal;}
+  .naam small{font-size:14px;line-height:normal;}
+  .badges{gap:12px;}
+  .badge{padding:2px 8px;font-size:14px;line-height:normal;}
+  /* the 390 frame uses its own simplified map drawing (assets/home/loc-06b76.svg), without place names or popup */
+  .loc-kaart .illu:not(.lijn){width:320px;height:300px;background:url(../../svg/home/loc-06b76.svg) 0 0/100% 100% no-repeat;}
+  .loc-kaart .illu:not(.lijn) img{visibility:hidden;}
+  .loc-kaart .t,.loc-kaart .stad,.loc-kaart .lijn,.popup{display:none;}
+  .loc-kaart>.pin{width:9px!important;height:9px!important;border-radius:2px;}
+  .loc-kaart>.pin:nth-of-type(1){left:91.5px!important;top:179.5px!important;}
+  .loc-kaart>.pin:nth-of-type(2){left:156px!important;top:50px!important;}
+  .loc-kaart>.pin:nth-of-type(3){left:128px!important;top:76px!important;}
+  .loc-kaart>.pin:nth-of-type(4){left:60px!important;top:114px!important;}
+  .loc-kaart>.pin:nth-of-type(5){left:234px!important;top:208px!important;}
+  .loc-kaart>.pin:nth-of-type(6){left:134px!important;top:252px!important;}
+  .loc-kaart>.pin:nth-of-type(7){left:262px!important;top:236px!important;}
+
+  /* ---------- Bewijs (41:9965): text, then photo with three cards ---------- */
+  .bewijs{height:1307px;padding:80px 20px 0;}
+  .bewijs .inner{width:350px;height:1226.4px;}
+  .bewijs .inner>.gloed{display:none;}
+  .bewijs .inner>img,.bewijs .inner>.hz-mask{left:40px!important;top:423.4px!important;width:270px!important;height:380px!important;}
+  .bewijs .tekst{left:0;top:0;width:350px;gap:16px;}
+  .bewijs .label{gap:8px;font-size:14px;line-height:normal;}
+  .bewijs .label img{width:8px;height:18px;margin-top:1.5px;}
+  .bewijs .tekst h2{width:350px;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
+  .bewijs .tekst h2 span{letter-spacing:-.24px;}
+  .bewijs .tekst h2 span[style*="letter-spacing"]{letter-spacing:-.6px!important;}
+  .bewijs .tekst p{width:350px;font-size:15px;line-height:1.6;}
+  .bewijs .tekst .knop{height:48px;}
+  .bewijs .tekst .knop .blok{font-size:15px;}
+  .bewijs .tekst .knop .snede-pijl{width:54px;}
+  .glass{gap:10px;padding:18px;border-radius:18px;box-shadow:0 12px 30px 0 rgba(19,35,122,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);}
+  .glass .pilltag{display:none;}
+  /* Figma clips this card's contents (the stats run wider than 170) */
+  .bewijs .tekst+.glass{left:180px!important;top:383.4px!important;width:170px!important;overflow:hidden;}
+  .glass .jaar{font-size:48px;letter-spacing:-.96px;}
+  .stats{gap:16px;}
+  .stats b{font-size:18px;line-height:normal;}
+  .stats span{line-height:normal;}
+  .bewijs .tekst+.glass+.glass{left:0!important;top:713.4px!important;width:300px!important;}
+  .quote-by{gap:10px;}
+  .quote-by img{width:36px;height:36px;}
+  .quote-by b{font-size:14px;line-height:normal;white-space:nowrap;}
+  .quote-txt{width:264px;font-size:17px;}
+  .placeholder{font-size:14px;line-height:normal;letter-spacing:.84px;}
+  .bewijs .tekst+.glass+.glass+.glass{left:100px!important;top:930.4px!important;width:250px!important;}
+  .glass h3{font-size:16px;line-height:normal;}
+  .vandaag{gap:10px;font-size:14px;line-height:normal;}
+  .vandaag img{width:10px;height:20px;margin-top:.5px;}
+  .meer{font-size:14px;line-height:normal;}
+
+  /* ---------- Werken bij (41:10011): stacked, photo at the bottom ---------- */
+  .werk{height:738px;padding:80px 20px 0;}
+  .werk .box{height:auto;flex-direction:column;align-items:flex-start;gap:16px;padding:32px 24px 16px;border-radius:28px;}
+  .werk .tekst{flex:none;width:100%;gap:16px;}
+  .werk .label{gap:8px;font-size:14px;line-height:normal;}
+  .werk .label img{width:8px;height:18px;margin-top:1.5px;}
+  .werk h2{font-size:34px;line-height:1.06;letter-spacing:-.51px;}
+  .werk p{width:302px;font-size:15px;line-height:1.6;}
+  .werk .acties{flex-direction:column;align-items:flex-start;gap:16px;}
+  .werk .acties .knop{height:48px;}
+  .werk .acties .knop .blok{font-size:15px;}
+  .werk .acties .knop .snede-pijl{width:54px;}
+  .werk .acties a.open{font-size:15px;line-height:normal;}
+  .werk .foto{width:318px;height:250px;margin-top:20px;background:url(../../img/home/werk-9a575.png) 0 16.43px/318px 233.56px no-repeat;}
+  .werk .foto>img,.werk .foto>.hz-mask{opacity:0;}
+
+  /* ---------- Instagram (41:10024): 2x2 posts, Instagram link below ---------- */
+  .insta{height:675px;padding:80px 20px 0;gap:20px;}
+  .insta .kop{display:contents;}
+  .insta h2{width:365px;font-size:40px;letter-spacing:-.6px;}
+  .insta .volg{order:2;font-size:15px;}
+  .posts{flex-wrap:wrap;gap:16px 12px;}
+  .post{flex:none;width:169px;gap:8px;}
+  .post .beeld{height:169px;border-radius:18px;}
+  .post .beeld .dot{left:12px;bottom:12px;width:10px;height:10px;}
+  .post p{width:auto;font-size:14px;line-height:1.45;}
+}

@@ -1,0 +1,416 @@
+/* ---- daycare.html: page styles ---- */
+
+  /* Daycare-page-only styles; shared styles live in css/mirakel.css */
+
+  /* Labels on this page use a 21px line box (Figma: 15px / 1.4) */
+  .label{line-height:1.4;}
+  .label img{height:21px;}
+
+  /* Section heading pattern: label, serif heading, content */
+  .blok-sec{padding:150px 120px 0;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
+  .blok-sec h2.kop{font:400 60px/1.02 var(--serif);letter-spacing:-1.8px;color:var(--navy);}
+  .blok-sec h2.kop span{color:var(--soft);letter-spacing:-.48px;}
+
+  /* ---------- Hero ---------- */
+  .hero{background:linear-gradient(to bottom,#fbf8f3 0%,#f7f2ea 60%,#eef2fa 100%);}
+  .hero .inhoud{position:absolute;left:0;top:116px;width:1920px;padding:100px 120px 0;display:flex;gap:80px;align-items:center;}
+  .hero .tekst{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
+  .kruimel{font:400 14px/1.6 var(--sans);color:var(--muted);white-space:pre;}
+  .hero h1{font:400 84px/1 var(--serif);letter-spacing:-2.52px;color:var(--navy);}
+  .hero h1 span{color:var(--soft);letter-spacing:-.48px;}
+  .punten{display:flex;flex-direction:column;gap:10px;width:100%;}
+  .punten li{display:flex;gap:12px;align-items:flex-start;font:400 18px/1.55 var(--sans);color:var(--ink);}
+  .punten li img{width:8px;height:27.9px;flex:none;}
+  .hero .knoppen{display:flex;flex-wrap:wrap;gap:12px;}
+  .hero .beeld{width:773px;height:620px;flex:none;}
+  .hero .beeld img{width:773px;height:619.995px;}
+  /* Two crops of the wave photo: .foto-xl for 1920, .foto-s for the smaller frames (css/pages/daycare.css).
+     mirakel.js wraps each in a hover-zoom mask with inline px sizes; keep the mask filling its box. */
+  .hero .foto{width:100%;height:100%;}
+  .hero .foto .hz-mask{width:100%!important;height:100%!important;}
+  .hero .foto-s{display:none;}
+
+  /* ---------- Groepen ---------- */
+  .groepen .kaarten{display:flex;gap:32px;width:100%;}
+  .groep{width:824px;background:#fff;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;}
+  .groep>img{width:100%;height:360px;object-fit:cover;}
+  .groep .tekst{padding:36px;display:flex;flex-direction:column;gap:14px;}
+  .groep h3{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+  .groep p{font:400 16px/1.6 var(--sans);color:var(--ink);}
+  .chips-rij{display:flex;flex-wrap:wrap;gap:8px;}
+  .chips-rij li{border:1.2px solid var(--navy);border-radius:999px;padding:7px 14px;font:500 14px/1.4 var(--sans);color:var(--navy);white-space:nowrap;}
+
+  /* ---------- Een dag ---------- */
+  .tijdlijn{display:flex;gap:19px;align-items:flex-start;width:100%;}
+  .stap{width:320px;background:#fff;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:14px;}
+  .stap .tijd{display:flex;gap:12px;align-items:center;font:500 15px/1.4 var(--sans);color:var(--muted);white-space:nowrap;}
+  .stap .nr{width:40px;height:40px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:600 16px/1 var(--display);color:#fff;flex:none;}
+  .stap h3{font:600 24px/1.15 var(--display);letter-spacing:-.48px;color:var(--navy);}
+  .stap p{font:400 16px/1.6 var(--sans);color:var(--ink);}
+
+  /* ---------- Activiteiten ---------- */
+  .tegels{display:flex;gap:19px;align-items:flex-start;width:100%;color:var(--navy);}
+  .tegel{width:405px;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px;}
+  .tegel h3{font:600 26px/1.15 var(--display);letter-spacing:-.52px;}
+  .tegel p{font:400 16px/1.6 var(--sans);}
+
+  /* ---------- Locaties ---------- */
+  .loc-kaarten{display:flex;gap:19px;align-items:flex-start;width:100%;}
+  .loc-kaart{width:405px;background:#fff;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;}
+  .loc-kaart>img{width:100%;height:240px;object-fit:cover;}
+  .loc-kaart .tekst{padding:36px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;}
+  .loc-kaart .badge{background:var(--navy);border-radius:999px;padding:4px 12px;font:600 13px/1.4 var(--sans);color:#fff;}
+  .loc-kaart h3{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+  .loc-kaart address{font:400 16px/1.6 var(--sans);font-style:normal;color:var(--ink);}
+
+  /* ---------- Kosten en vragen ---------- */
+  .kosten{padding:150px 120px 0;}
+  .kosten .rij{display:flex;gap:48px;align-items:flex-start;}
+  .kost-kaart{width:672px;flex:none;background:#dce6f5;border-radius:28px;padding:46.8px;display:flex;flex-direction:column;gap:19.2px;align-items:flex-start;}
+  .kost-kaart h2,.faq h2{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+  .kost-kaart p{font:400 16px/1.6 var(--sans);color:var(--ink);}
+  .faq{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:19.2px;align-items:flex-start;}
+  .accordeon{width:100%;}
+  .vraag{border-bottom:1px solid #e3dacb;}
+  .vraag h3{margin:0;}
+  .vraag button{all:unset;box-sizing:border-box;width:100%;padding:22px 0;display:flex;gap:16px;align-items:center;cursor:pointer;color:var(--navy);}
+  .vraag button:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:4px;}
+  .vraag .q{flex:1 0 0;min-width:0;font:600 18px/1.4 var(--sans);}
+  .vraag .teken{font:500 24px/1 var(--sans);white-space:nowrap;}
+  .vraag .antwoord{font:400 16px/1.6 var(--sans);color:var(--ink);margin-top:-12px;padding-bottom:22px;}
+  .vraag .antwoord[hidden]{display:none;}
+  .faq .alle{font:600 16px/1.6 var(--sans);color:var(--navy);text-decoration:underline;white-space:pre;}
+
+
+/* ---- css/pages/daycare.css: breakpoints ---- */
+/* Daycare page (daycare.html) – responsive overrides per Figma breakpoint frame.
+   Base styles (the 1920 frame, Figma 41:6789) live inline in daycare.html. Each block below
+   matches one Figma canvas 1:1 (the canvas is zoomed to the window by js/mirakel.js).
+   Node ids: see docs/figma-frames.md (Daycare). Section heights are set inline for 1920,
+   so the overrides below need !important. Shared parts (ticker, header, Kom kijken, footer)
+   are styled in css/mirakel.css and are not touched here.
+
+   Label dots and bullet dots are SVGs with preserveAspectRatio="none"; to keep the circle
+   round in a shorter line box they keep their natural height and get a negative margin. */
+
+/* FAQ accordion (all widths): the section keeps its Figma height with the first answer open;
+   once another answer is opened it grows with its content instead of clipping it. */
+.kosten:has(.vraag:nth-child(n+2) [aria-expanded="true"]){height:auto!important;}
+
+/* =====================================================================
+   BP1440 – Figma 41:3156 (5545)
+   ===================================================================== */
+@media (min-width:1232px) and (max-width:1679.98px){
+  .label{font-size:14px;}
+  .label img{height:21px;margin:-.7px 0;}               /* 19.6px box */
+  .blok-sec{padding:120px 90px 0;gap:36px;}
+  .blok-sec h2.kop{font-size:48px;letter-spacing:-1.44px;}
+
+  /* Hero 41:3173 (791.81) */
+  .hero{height:791.81px!important;}
+  .hero>.gloed:nth-of-type(1){left:792px!important;top:-72px!important;width:720px!important;height:460.8px!important;}
+  .hero>.gloed:nth-of-type(2){left:-172.8px!important;top:216px!important;width:576px!important;height:403.2px!important;}
+  .hero .inhoud{top:115.81px;width:1440px;padding:80px 90px 0;gap:60px;}
+  .hero .tekst{gap:19px;}
+  .kruimel{font-size:13px;}
+  .hero h1{font-size:66px;letter-spacing:-1.98px;}
+  .punten li{font-size:17px;}
+  .punten li img{margin:-.775px 0;}                      /* 26.35px box */
+  .hero .beeld{width:580px;height:500px;}
+  .hero .beeld img{width:580px;height:500px;}
+  .hero .foto-xl{display:none;}
+  .hero .foto-s{display:block;}
+
+  /* Groepen 41:3227 (767.4) */
+  .groepen{height:767.4px!important;}
+  .groepen .kaarten{gap:24px;}
+  .groep{width:618px;border-radius:24px;}
+  .groep>img{height:288px;}
+  .groep .tekst{padding:30px;gap:11px;}
+  .groep h3{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
+  .groep p{font-size:15px;}
+  .chips-rij li{font-size:13px;}
+
+  /* Een dag bij Mirakel 41:3258 (503) */
+  .dag{height:503px!important;}
+  .tijdlijn{gap:14px;}
+  .stap{width:240px;border-radius:24px;padding:30px;gap:11px;}
+  .stap .tijd{font-size:14px;}
+  .stap h3{font-size:21px;letter-spacing:-.42px;}
+  .stap p{font-size:15px;}
+
+  /* Activiteiten 41:3300 (454) */
+  .activiteiten{height:454px!important;}
+  .tegels{gap:14px;}
+  .tegel{width:304px;border-radius:24px;padding:30px;gap:12px;}
+  .tegel h3{font-size:22px;letter-spacing:-.44px;}
+  .tegel p{font-size:15px;}
+
+  /* Locaties met kinderdagverblijf 41:3319 (697) */
+  .locaties{height:697px!important;}
+  .loc-kaarten{gap:14px;}
+  .loc-kaart{width:304px;border-radius:24px;}
+  .loc-kaart>img{height:192px;}
+  .loc-kaart .tekst{padding:30px;gap:11px;}
+  .loc-kaart .badge{font-size:12px;}
+  .loc-kaart h3{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
+  .loc-kaart address{font-size:15px;}
+
+  /* Kosten en vragen 41:3362 (455.2) */
+  .kosten{height:455.2px!important;padding:120px 90px 0;}
+  .kosten .rij{gap:36px;}
+  .kost-kaart{width:504px;border-radius:24px;padding:39px;gap:14.4px;}
+  .kost-kaart h2,.faq h2{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
+  .kost-kaart p{font-size:15px;}
+  .faq{gap:14.4px;}
+  .vraag button{padding:17px 0;}
+  .vraag .q{font-size:17px;}
+  .vraag .teken{font-size:23px;}
+  .vraag .antwoord{font-size:15px;margin-top:-7px;padding-bottom:17px;}
+  .faq .alle{font-size:15px;}
+}
+
+/* =====================================================================
+   BP1024 – Figma 38:2080 (4919)
+   ===================================================================== */
+@media (min-width:896px) and (max-width:1231.98px){
+  .label{font-size:14px;gap:7px;}
+  .label img{width:7.111px;height:14.933px;margin:2.333px 0;}  /* 7.11px dot in a 19.6px box */
+  .blok-sec{padding:85px 40px 0;gap:26px;}
+  .blok-sec h2.kop{font-size:40px;letter-spacing:-1.2px;}
+  /* Large buttons switch to the M size at this width (same as .knop.m) */
+  .hero .knoppen .knop,.kost-kaart .knop{height:48px;}
+  .hero .knoppen .knop .blok,.kost-kaart .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .snede-pijl,.kost-kaart .knop .snede-pijl{width:54px;}
+
+  /* Hero 38:2097 (551) */
+  .hero{height:551px!important;}
+  .hero>.gloed:nth-of-type(1){left:563.2px!important;top:-51.2px!important;width:512px!important;height:327.68px!important;}
+  .hero>.gloed:nth-of-type(2){left:-122.88px!important;top:153.6px!important;width:409.6px!important;height:286.72px!important;}
+  .hero .inhoud{top:94px;width:1024px;padding:40px 40px 0;gap:40px;}
+  .hero .tekst{gap:14px;}
+  .hero h1{font-size:46px;line-height:1.04;letter-spacing:-1.38px;}
+  .punten{gap:5px;}
+  .punten li{gap:6px;font-size:16px;}
+  .punten li img{width:6px;height:20.925px;margin:1.9375px 0;}  /* 6px dot in a 24.8px box */
+  .hero .knoppen{gap:9px;margin-top:22px;}             /* 8px "Ruimte" spacer + one extra 14px gap */
+  .hero .beeld{width:380px;height:327.586px;}
+  .hero .beeld img{width:380px;height:327.586px;}
+  .hero .foto-xl{display:none;}
+  .hero .foto-s{display:block;}
+
+  /* Groepen 38:2155 (584.51) */
+  .groepen{height:584.51px!important;}
+  .groepen .kaarten{gap:24px;}
+  .groep{width:460px;height:386.507px;border-radius:12px;}
+  .groep>img{height:204.8px;}
+  .groep .tekst{padding:21px;gap:8px;}
+  .groep h3{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .groep p{font-size:14px;}
+  .chips-rij{gap:6px;}
+  .chips-rij li{border-width:.853px;padding:5px 10px;font-size:14px;}
+
+  /* Een dag bij Mirakel 38:2186 (582.89): 3 + 2 cards */
+  .dag{height:582.889px!important;}
+  .tijdlijn{flex-wrap:wrap;gap:22px;}
+  .stap{width:300px;height:170.444px;border-radius:12px;padding:28px;gap:8px;}
+  .stap:nth-child(-n+3){height:192.444px;}
+  .stap .tijd{gap:9px;font-size:14px;}
+  .stap .nr{width:28.444px;height:28.444px;font-size:15px;}
+  .stap h3{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .stap p{font-size:14px;}
+
+  /* Activiteiten 38:2228 (494): 2 x 2 tiles */
+  .activiteiten{height:494px!important;}
+  .tegels{flex-wrap:wrap;gap:24px;}
+  .tegel{width:460px;height:114px;border-radius:12px;padding:28px;gap:9px;}
+  .tegel:nth-child(n+3){height:158px;}
+  .tegel h3{font-size:21px;line-height:1.3;letter-spacing:-.42px;}
+  .tegel p{font-size:14px;}
+
+  /* Locaties met kinderdagverblijf 38:2247 (915.07): 2 x 2 cards */
+  .locaties{height:915.067px!important;}
+  .loc-kaarten{flex-wrap:wrap;gap:24px;}
+  .loc-kaart{width:460px;height:346.533px;border-radius:12px;}
+  .loc-kaart>img{height:136.533px;}
+  .loc-kaart .tekst{padding:21px;gap:8px;}
+  .loc-kaart .badge{padding:3px 9px;font-size:14px;}
+  .loc-kaart h3{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .loc-kaart address{font-size:14px;}
+
+  /* Kosten en vragen 38:2290 (361) */
+  .kosten{height:361px!important;padding:85px 40px 0;}
+  .kosten .rij{gap:26px;}
+  .kost-kaart{width:358.4px;border-radius:12px;padding:28px;gap:10px;}
+  .kost-kaart h2,.faq h2{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .kost-kaart p{font-size:14px;}
+  .faq{gap:10px;}
+  .vraag{border-bottom-width:.711px;}
+  .vraag button{padding:12px 0;gap:11px;}
+  .vraag .q{font-size:16px;}
+  .vraag .teken{font-size:22px;}
+  .vraag .antwoord{font-size:14px;margin-top:-5px;padding-bottom:12px;}
+  .faq .alle{font-size:14px;}
+}
+
+/* =====================================================================
+   BP768 – Figma 38:5582 (5631)
+   ===================================================================== */
+@media (min-width:579px) and (max-width:895.98px){
+  .label{font-size:14px;}
+  .label img{height:21px;margin:-.7px 0;}               /* 19.6px box */
+  .blok-sec{padding:72px 40px 0;gap:24px;}
+  .blok-sec h2.kop{font-size:32px;letter-spacing:-.96px;}
+  /* Large buttons switch to the M size at this width (same as .knop.m) */
+  .hero .knoppen .knop,.kost-kaart .knop{height:48px;}
+  .hero .knoppen .knop .blok,.kost-kaart .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .snede-pijl,.kost-kaart .knop .snede-pijl{width:54px;}
+
+  /* Hero 38:5590 (619.24) */
+  .hero{height:619.24px!important;}
+  .hero>.gloed:nth-of-type(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
+  .hero>.gloed:nth-of-type(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
+  .hero .inhoud{top:74.24px;width:768px;padding:24px 40px 0;gap:32px;align-items:flex-start;}
+  .hero .tekst{gap:13px;}
+  .hero h1{font-size:40px;letter-spacing:-1.2px;}
+  .punten{gap:5px;}
+  .punten li{gap:6px;font-size:16px;}
+  .punten li img{margin:-1.55px 0;}                      /* 8px dot in a 24.8px box */
+  .hero .knoppen{gap:12px;margin-top:23px;}             /* 10px "Ruimte" spacer + one extra 13px gap */
+  .hero .beeld{width:300px;height:257.143px;margin-top:75px;}
+  .hero .beeld img{width:300px;height:257.143px;}
+  .hero .foto-xl{display:none;}
+  .hero .foto-s{display:block;}
+
+  /* Groepen 38:5628 (700.8) */
+  .groepen{height:700.8px!important;}
+  .groepen .kaarten{gap:24px;}
+  .groep{width:332px;height:527.8px;border-radius:12px;}
+  .groep>img{height:240px;}
+  .groep .tekst{padding:22px;gap:7px;}
+  .groep h3{font-size:22px;line-height:1.3;letter-spacing:-.44px;}
+  .groep p{font-size:15px;}
+
+  /* Een dag bij Mirakel 38:5659 (788): 2 + 2 + 1 cards */
+  .dag{height:788px!important;}
+  .tijdlijn{flex-wrap:wrap;gap:24px;}
+  .stap{width:332px;height:181px;border-radius:12px;padding:28px;gap:7px;}
+  .stap:nth-child(3),.stap:nth-child(4){height:205px;}
+  .stap .tijd{font-size:14px;}
+  .stap h3{font-size:18px;line-height:1.3;letter-spacing:-.36px;}
+  .stap p{font-size:15px;}
+
+  /* Activiteiten 38:5701 (519): 2 x 2 tiles */
+  .activiteiten{height:519px!important;}
+  .tegels{flex-wrap:wrap;gap:24px;}
+  .tegel{width:332px;height:137px;border-radius:12px;padding:28px;gap:8px;}
+  .tegel:nth-child(n+3){height:185px;}
+  .tegel h3{font-size:19px;line-height:1.3;letter-spacing:-.38px;}
+  .tegel p{font-size:15px;}
+
+  /* Locaties met kinderdagverblijf 38:5720 (953): 2 x 2 cards */
+  .locaties{height:953px!important;}
+  .loc-kaarten{flex-wrap:wrap;gap:24px;}
+  .loc-kaart{width:332px;height:378px;border-radius:12px;}
+  .loc-kaart>img{height:160px;}
+  .loc-kaart .tekst{padding:22px;gap:7px;}
+  .loc-kaart .badge{font-size:14px;}
+  .loc-kaart h3{font-size:22px;line-height:1.3;letter-spacing:-.44px;}
+  .loc-kaart address{font-size:15px;}
+
+  /* Kosten en vragen 38:5763 (628): card above the FAQ */
+  .kosten{height:628px!important;padding:72px 40px 0;}
+  .kosten .rij{flex-direction:column;gap:24px;}
+  .kost-kaart{width:100%;border-radius:12px;padding:32px;gap:9.6px;}
+  .kost-kaart h2,.faq h2{font-size:22px;line-height:1.3;letter-spacing:-.44px;}
+  .kost-kaart p{font-size:15px;}
+  .faq{flex:none;width:100%;gap:9.6px;}
+  .vraag button{padding:11px 0;}
+  .vraag .q{font-size:16px;}
+  .vraag .teken{font-size:22px;}
+  .vraag .antwoord{font-size:15px;margin-top:-1px;padding-bottom:11px;}
+  .faq .alle{font-size:15px;}
+}
+
+/* =====================================================================
+   BP390 – Figma 41:10194 (8237)
+   ===================================================================== */
+@media (max-width:578.98px){
+  .label{font-size:14px;}
+  .label img{height:21px;margin:-.7px 0;}               /* 19.6px box */
+  .blok-sec{padding:72px 20px 0;gap:24px;}
+  .blok-sec h2.kop{font-size:32px;letter-spacing:-.96px;}
+  /* Figma sets these two on one line (Source Serif Pro is narrower than the web font
+     Source Serif 4): keep them on one line within the 350px column with tighter tracking. */
+  .dag h2.kop,.activiteiten h2.kop{white-space:nowrap;}
+  .dag h2.kop{letter-spacing:-1.6px;}
+  .dag h2.kop span{letter-spacing:-1.1px;}
+  .activiteiten h2.kop{letter-spacing:-2.2px;}
+  .activiteiten h2.kop span{letter-spacing:-1.75px;}
+  /* Large buttons switch to the M size at this width (same as .knop.m) */
+  .hero .knoppen .knop,.kost-kaart .knop{height:48px;}
+  .hero .knoppen .knop .blok,.kost-kaart .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .snede-pijl,.kost-kaart .knop .snede-pijl{width:54px;}
+
+  /* Hero 41:10202 (920.24): text above the photo */
+  .hero{height:920.24px!important;}
+  .hero>.gloed:nth-of-type(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
+  .hero>.gloed:nth-of-type(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
+  .hero .inhoud{top:74.24px;width:390px;padding:24px 20px 0;gap:24px;flex-direction:column;align-items:stretch;}
+  .hero .tekst{flex:none;gap:13px;}
+  .hero h1{font-size:40px;letter-spacing:-1.2px;}
+  .punten{gap:5px;}
+  .punten li{font-size:16px;}
+  .punten li img{margin:-1.55px 0;}                      /* 8px dot in a 24.8px box */
+  .hero .beeld{width:350px;height:300px;}
+  .hero .beeld img{width:350px;height:300px;}
+  .hero .foto-xl{display:none;}
+  .hero .foto-s{display:block;}
+
+  /* Groepen 41:10239 (1245.6): cards stacked */
+  .groepen{height:1245.6px!important;}
+  .groepen .kaarten{flex-direction:column;gap:16px;}
+  .groep{width:350px;border-radius:20px;}
+  .groep>img{height:240px;}
+  .groep .tekst{padding:22px;gap:7px;}
+  .groep h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
+  .groep p{font-size:15px;}
+
+  /* Een dag bij Mirakel 41:10270 (1048): cards stacked */
+  .dag{height:1048px!important;}
+  .tijdlijn{flex-direction:column;gap:10px;}
+  .stap{width:350px;border-radius:20px;padding:22px;gap:7px;}
+  .stap .tijd{font-size:14px;}
+  .stap h3{font-size:18px;letter-spacing:-.36px;}
+  .stap p{font-size:15px;}
+
+  /* Activiteiten 41:10312 (619): 2 x 2 tiles */
+  .activiteiten{height:619px!important;}
+  .tegels{flex-wrap:wrap;gap:10px;}
+  .tegel{width:170px;border-radius:20px;padding:22px;gap:8px;}
+  .tegel h3{font-size:19px;letter-spacing:-.38px;}
+  .tegel p{font-size:15px;}
+
+  /* Locaties met kinderdagverblijf 41:10331 (1699): cards stacked */
+  .locaties{height:1699px!important;}
+  .loc-kaarten{flex-direction:column;gap:10px;}
+  .loc-kaart{width:350px;border-radius:20px;}
+  .loc-kaart>img{height:160px;}
+  .loc-kaart .tekst{padding:22px;gap:7px;}
+  .loc-kaart .badge{font-size:14px;}
+  .loc-kaart h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
+  .loc-kaart address{font-size:15px;}
+
+  /* Kosten en vragen 41:10374 (682.2): card above the FAQ */
+  .kosten{height:682.2px!important;padding:72px 20px 0;}
+  .kosten .rij{flex-direction:column;gap:24px;}
+  .kost-kaart{width:100%;border-radius:20px;padding:28.6px;gap:9.6px;}
+  .kost-kaart h2,.faq h2{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
+  .kost-kaart p{font-size:15px;}
+  .faq{flex:none;width:100%;gap:9.6px;}
+  .vraag button{padding:11px 0;}
+  .vraag .q{font-size:16px;}
+  .vraag .teken{font-size:22px;}
+  .vraag .antwoord{font-size:15px;margin-top:-1px;padding-bottom:11px;}
+  .faq .alle{font-size:15px;}
+}

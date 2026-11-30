@@ -1,0 +1,395 @@
+/* ---- careers.html: page styles ---- */
+
+  /* Careers-only styles; shared styles live in css/mirakel.css */
+
+  /* Label dot on this page is 10x21 with 1.4 line height */
+  .label{line-height:1.4;}
+  .label img{height:21px;}
+
+  /* Shared content-section rhythm: label, heading, row of tiles */
+  .blok-sec{padding:150px 120px 0;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
+  .blok-sec h2.kop{font:400 60px/1.02 var(--serif);letter-spacing:-1.8px;color:var(--navy);}
+  .blok-sec h2.kop span{color:var(--soft);letter-spacing:-.48px;}
+  .rij{display:flex;flex-wrap:wrap;gap:19px;align-items:flex-start;width:100%;}
+  .tegel{border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;overflow:hidden;}
+
+  /* ---------- Hero ---------- */
+  .hero{height:955.81px;background:linear-gradient(to bottom,#fbf8f3 0%,#f7f2ea 60%,#eef2fa 100%);}
+  .hero .inhoud{position:absolute;left:0;top:216px;width:1920px;padding:0 120px;display:flex;gap:80px;align-items:center;}
+  .hero .tekst{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
+  .hero h1{font:400 84px/1 var(--serif);letter-spacing:-2.52px;color:var(--navy);}
+  .hero h1 b{font-weight:inherit;white-space:nowrap;} /* Source Serif 4 runs wider than Figma's Source Serif Pro; keep Figma's line break */
+  .hero h1 span{color:var(--soft);letter-spacing:-.48px;}
+  .hero .tekst p{font:400 18px/1.6 var(--sans);color:var(--ink);}
+  .hero .knoppen{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+  .hero .beeld{width:773px;flex:none;display:flex;justify-content:center;}
+  .hero .beeld img{width:500px;height:620px;}
+
+  /* ---------- Open vacancies ---------- */
+  .vacatures{height:693.8px;}
+  .vac{background:#fff;width:547px;gap:16px;color:var(--navy);transition:box-shadow .2s ease,transform .2s ease;}
+  .vac:hover,.vac:focus-visible{box-shadow:0 16px 40px 0 rgba(19,35,122,.1);transform:translateY(-2px);}
+  .vac .kleur{width:48px;height:6px;border-radius:3px;}
+  .vac h3{font:600 30px/1.08 var(--display);letter-spacing:-.6px;width:100%;}
+  .chips-v{display:flex;flex-wrap:wrap;gap:8px;width:100%;}
+  .chip-v{border:1.2px solid var(--navy);border-radius:999px;padding:7px 14px;font:500 14px/1.4 var(--sans);white-space:nowrap;}
+  .vac .bekijk{font:600 16px/1.6 var(--sans);text-decoration:underline;white-space:pre;}
+  .vacatures .noot{font:400 13px/1.6 var(--sans);color:var(--muted);}
+
+  /* ---------- Why Mirakel ---------- */
+  .waarom{height:498px;}
+  .waarom .tegel{width:405px;color:var(--navy);}
+  .waarom h3{font:600 26px/1.15 var(--display);letter-spacing:-.52px;width:100%;}
+  .waarom .tegel p{font:400 16px/1.6 var(--sans);width:100%;}
+
+  /* ---------- Colleagues ---------- */
+  .collega{height:530px;}
+  .quote{background:#fff;width:547px;}
+  .quote .wie{display:flex;gap:12px;align-items:center;width:100%;}
+  .quote .wie img{width:56px;height:56px;flex:none;border-radius:50%;}
+  .quote .wie div{flex:1 0 0;min-width:0;line-height:1.4;}
+  .quote .wie b{display:block;font:600 16px/1.4 var(--sans);color:var(--navy);}
+  .quote .wie span{display:block;font:400 14px/1.4 var(--sans);color:var(--muted);}
+  .quote blockquote{font:italic 400 21px/1.4 var(--serif);color:var(--navy);width:100%;}
+
+  /* ---------- How applying works ---------- */
+  .solliciteren{height:600px;}
+  .stap{background:#fff;width:405px;gap:14px;}
+  .stap .kop-s{display:flex;gap:12px;align-items:center;width:100%;}
+  .stap .nr{width:40px;height:40px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:600 16px/1 var(--display);color:#fff;flex:none;}
+  .stap .wanneer{font:500 15px/1.4 var(--sans);color:var(--muted);white-space:nowrap;}
+  .stap h3{font:600 24px/1.15 var(--display);letter-spacing:-.48px;color:var(--navy);width:100%;}
+  .stap p{font:400 16px/1.6 var(--sans);color:var(--ink);width:100%;}
+
+  /* ---------- BBL and open application ---------- */
+  .bbl{height:759.4px;padding:150px 120px 0;}
+  .bbl .samen{display:flex;gap:48px;align-items:flex-start;width:1680px;}
+  .bbl .leren{flex:1 0 0;min-width:0;background:var(--navy);border-radius:28px;padding:50.4px;display:flex;flex-direction:column;gap:19px;align-items:flex-start;}
+  .bbl .leren .label{color:#fff;}
+  .bbl .leren h2{font:700 42px/1.1 var(--display);letter-spacing:-.84px;color:#fff;}
+  .bbl .leren p{font:400 18px/1.6 var(--sans);color:#d5dbf3;}
+  .form{background:#fff;border-radius:28px;padding:43.2px;width:773px;flex:none;display:flex;flex-direction:column;gap:19px;}
+  .form h2{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+  .veld{display:flex;flex-direction:column;gap:8px;width:100%;}
+  .veld label{font:500 15px/1.4 var(--sans);color:var(--navy);}
+  .veld input{height:56px;width:100%;border:1.2px solid #e3dacb;border-radius:7px;padding:0 18px;background:#fff;font:400 15px/1.4 var(--sans);color:var(--ink);outline:none;}
+  .veld input::placeholder{color:#9a9db0;opacity:1;}
+  .veld input:focus{border-color:var(--navy);}
+  .cv{position:relative;height:56px;display:flex;align-items:center;padding:0 18px;border:1.2px dashed #e3dacb;border-radius:7px;background:#f7f8fc;font:400 15px/1.4 var(--sans);color:#9a9db0;cursor:pointer;}
+  .cv.vol{color:var(--ink);}
+  .cv.drag,.cv:focus-within{border-color:var(--navy);}
+  .cv input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;}
+  .form .knoprij{display:flex;justify-content:flex-end;width:100%;}
+  .form .status{font:500 15px/1.4 var(--sans);color:var(--navy);text-align:right;}
+  .form .status:empty{display:none;}
+  button.knop{border:0;padding:0;background:none;cursor:pointer;}
+
+
+/* ---- css/pages/careers.css: breakpoints ---- */
+/* Careers – responsive overrides per Figma breakpoint.
+   Base (no media query) = the 1920 frame, styled inline in careers.html.
+   Each block below matches one Figma frame 1:1 (see docs/figma-frames.md, Careers).
+   Ticker, header and footer are shared components and are not touched here. */
+
+/* Section labels: the dot SVG is drawn on a 10x21 box; draw it unscaled so the
+   circle stays round when the label line gets shorter. */
+.label img{object-fit:none;}
+/* The form section has its exact Figma height with no spare room below the form;
+   let the submit status line (added after sending) push into the footer's top
+   padding instead of clipping the Send button. */
+.bbl{overflow:visible;}
+
+
+/* ======================================================================
+   BP1440 – Figma 41:4306 (frame 4617)
+   ====================================================================== */
+@media (min-width:1232px) and (max-width:1679.98px){
+  .label{font-size:14px;}
+  .label img{height:19.6px;}
+
+  .blok-sec{padding:120px 90px 0;gap:36px;}
+  .blok-sec h2.kop{font-size:48px;letter-spacing:-1.44px;}
+  .rij{gap:14px;}
+  .tegel{border-radius:24px;padding:30px;gap:12px;}
+
+  /* Hero 41:4323 */
+  .hero{height:792px;}
+  .hero>.gloed:nth-child(1){left:792px!important;top:-72px!important;width:720px!important;height:460.8px!important;}
+  .hero>.gloed:nth-child(2){left:-172.8px!important;top:216px!important;width:576px!important;height:403.2px!important;}
+  .hero .inhoud{top:195.81px;width:1440px;padding:0 90px;gap:60px;}
+  .hero .tekst{gap:19px;}
+  .hero h1{font-size:66px;letter-spacing:-1.98px;}
+  .hero h1 b{white-space:normal;}
+  .hero .tekst p{font-size:17px;}
+  .hero .beeld{width:580px;}
+  .hero .beeld img,.hero .beeld .hz-mask{width:400px!important;height:500px!important;}
+
+  /* Open vacancies 41:4364 */
+  .vacatures{height:579px;}
+  .vac{width:410px;gap:12px;}
+  .vac h3{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
+  .chip-v{font-size:13px;}
+  .vac .bekijk{font-size:15px;}
+  .vacatures .noot{font-size:12px;}
+
+  /* Why Mirakel 41:4405 */
+  .waarom{height:455px;}
+  .waarom .tegel{width:304px;}
+  .waarom h3{font-size:22px;letter-spacing:-.44px;}
+  .waarom .tegel p{font-size:15px;}
+
+  /* Colleagues 41:4424 */
+  .collega{height:473px;}
+  .quote{width:410px;}
+  .quote .wie b{font-size:15px;}
+  .quote .wie span{font-size:13px;}
+  .quote blockquote{font-size:20px;}
+
+  /* How applying works 41:4452 */
+  .solliciteren{height:527px;}
+  .stap{width:304px;gap:11px;}
+  .stap .wanneer{font-size:14px;}
+  .stap h3{font-size:21px;letter-spacing:-.42px;}
+  .stap p{font-size:15px;}
+
+  /* BBL and open application 41:4487 */
+  .bbl{height:684px;padding:120px 90px 0;}
+  .bbl .samen{width:100%;gap:36px;}
+  .bbl .leren{border-radius:24px;padding:42px;gap:14px;}
+  .bbl .leren h2{font-size:34px;letter-spacing:-.68px;}
+  .bbl .leren p{font-size:17px;}
+  .form{width:580px;border-radius:24px;padding:36px;gap:14px;}
+  .form h2{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
+  .veld label,.veld input,.cv{font-size:14px;}
+}
+
+
+/* ======================================================================
+   BP1024 – Figma 38:3250 (frame 4181)
+   ====================================================================== */
+@media (min-width:896px) and (max-width:1231.98px){
+  .label{font-size:14px;gap:7px;}
+  .label img{width:7.111px;height:19.6px;object-fit:contain;}
+
+  .blok-sec{padding:85px 40px 0;gap:26px;}
+  .blok-sec h2.kop{font-size:40px;letter-spacing:-1.2px;}
+  .rij{gap:24px;}
+  .tegel{border-radius:12px;padding:28px;gap:12px;}
+
+  /* Split buttons in my sections use the M size here */
+  .hero .knoppen .knop,.bbl .knop{height:48px;}
+  .hero .knoppen .knop .blok,.bbl .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .snede-pijl,.bbl .knop .snede-pijl{width:54px;}
+
+  /* Hero 38:3267 */
+  .hero{height:530px;}
+  .hero>.gloed:nth-child(1){left:563.2px!important;top:-51.2px!important;width:512px!important;height:327.68px!important;}
+  .hero>.gloed:nth-child(2){left:-122.88px!important;top:153.6px!important;width:409.6px!important;height:286.72px!important;}
+  .hero .inhoud{top:134px;width:1024px;padding:0 40px;gap:40px;}
+  .hero .tekst{gap:14px;}
+  .hero h1{font-size:46px;line-height:1.04;letter-spacing:-1.38px;}
+  .hero .tekst p{font-size:16px;}
+  .hero .knoppen{gap:9px;margin-top:22px;} /* 8px spacer + one 14px gap */
+  .hero .beeld{width:380px;}
+  .hero .beeld img,.hero .beeld .hz-mask{width:262.069px!important;height:327.586px!important;}
+
+  /* Open vacancies 38:3312 */
+  .vacatures{height:593px;}
+  .vacatures .rij{gap:22px;}
+  .vac{width:300px;height:347.387px;}
+  .vac .kleur{width:34.133px;height:4.267px;border-radius:2.133px;}
+  .vac h3{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .chips-v{margin-top:20px;} /* 8px spacer + one 12px gap */
+  .chip-v{border-width:.853px;padding:5px 10px;font-size:14px;white-space:normal;max-width:100%;}
+  .vac:nth-child(2) .chip-v:first-child{border-radius:16px;}
+  .vac .bekijk{font-size:14px;}
+  .vacatures .noot{font-size:14px;}
+
+  /* Why Mirakel 38:3356 */
+  .waarom{height:472px;}
+  .waarom .tegel{width:460px;height:136px;gap:9px;}
+  .waarom .tegel:nth-child(n+3){height:114px;}
+  .waarom h3{font-size:21px;line-height:1.3;letter-spacing:-.42px;}
+  .waarom .tegel p{font-size:14px;}
+
+  /* Colleagues 38:3375 */
+  .collega{height:600px;}
+  .collega .rij{flex-direction:column;}
+  .quote{width:100%;flex-direction:row;gap:48px;padding:32px 40px;}
+  .quote .wie{width:240px;flex:none;align-self:stretch;}
+  .quote .wie img{width:39.822px;height:39.822px;}
+  .quote .wie b,.quote .wie span{font-size:14px;}
+  .quote blockquote{flex:1 0 0;min-width:0;font-size:19px;}
+
+  /* How applying works 38:3403 */
+  .solliciteren{height:563px;}
+  .stap{width:460px;height:192.444px;gap:8px;}
+  .stap:nth-child(n+3){height:148.444px;}
+  .stap .kop-s{gap:9px;}
+  .stap .nr{width:28.444px;height:28.444px;font-size:15px;}
+  .stap .wanneer{font-size:14px;}
+  .stap h3{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .stap p{font-size:14px;}
+
+  /* BBL and open application 38:3438 */
+  .bbl{height:626px;padding:85px 40px 0;}
+  .bbl .samen{width:100%;gap:26px;}
+  .bbl .leren{border-radius:12px;padding:32px;gap:10px;}
+  .bbl .leren h2{font-size:30px;letter-spacing:-.6px;}
+  .bbl .leren p{font-size:16px;}
+  .form{width:412.444px;border-radius:12px;padding:26px;gap:10px;}
+  .form h2{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .veld{gap:6px;}
+  .veld label,.veld input,.cv{font-size:14px;}
+  .veld input,.cv{height:44px;padding:0 13px;border-width:.853px;}
+  .form .knoprij .knop{width:100%;}
+  .form .knoprij .knop .blok{flex:1 0 0;justify-content:center;}
+}
+
+
+/* ======================================================================
+   BP768 – Figma 38:6649 (frame 4935)
+   ====================================================================== */
+@media (min-width:579px) and (max-width:895.98px){
+  .label{font-size:14px;}
+  .label img{height:19.6px;}
+
+  .blok-sec{padding:72px 40px 0;gap:24px;}
+  .blok-sec h2.kop{font-size:32px;letter-spacing:-.96px;}
+  .rij{gap:24px;}
+  .tegel{border-radius:12px;padding:28px;gap:12px;}
+
+  /* Split buttons in my sections use the M size here */
+  .hero .knoppen .knop,.bbl .knop{height:48px;}
+  .hero .knoppen .knop .blok,.bbl .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .snede-pijl,.bbl .knop .snede-pijl{width:54px;}
+
+  /* Hero 38:6657 */
+  .hero{height:569px;}
+  .hero>.gloed:nth-child(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
+  .hero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
+  .hero .inhoud{top:98.24px;width:768px;padding:0 40px;gap:32px;align-items:flex-start;}
+  .hero .tekst{gap:13px;}
+  .hero h1{font-size:40px;letter-spacing:-1.2px;}
+  .hero h1 b{white-space:normal;}
+  .hero .tekst p{font-size:16px;}
+  .hero .knoppen{flex-direction:column;align-items:flex-start;gap:12px;margin-top:23px;} /* 10px spacer + one 13px gap */
+  .hero .beeld{width:300px;padding-top:40px;}
+  .hero .beeld img,.hero .beeld .hz-mask{width:300px!important;height:375px!important;}
+
+  /* Open vacancies 38:6682 */
+  .vacatures{height:947px;}
+  .vacatures .rij{flex-direction:column;flex-wrap:nowrap;gap:16px;height:728.4px;}
+  .vac{width:100%;gap:12px;}
+  .vac h3{font-size:22px;line-height:1.3;letter-spacing:-.44px;}
+  .chips-v{margin-top:20px;} /* 8px spacer + one 12px gap */
+  .chip-v{font-size:14px;}
+  .vac .bekijk{font-size:15px;}
+  .vacatures .noot{font-size:14px;}
+
+  /* Why Mirakel 38:6726 */
+  .waarom{height:495px;}
+  .waarom .tegel{width:332px;height:161px;gap:8px;}
+  .waarom .tegel:nth-child(n+3){height:137px;}
+  .waarom h3{font-size:19px;line-height:1.3;letter-spacing:-.38px;}
+  .waarom .tegel p{font-size:15px;}
+
+  /* Colleagues 38:6745 */
+  .collega{height:614px;}
+  .collega .rij{flex-direction:column;}
+  .quote{width:100%;flex-direction:row;gap:32px;padding:28px 32px;}
+  .quote .wie{width:200px;flex:none;align-self:stretch;}
+  .quote .wie b{font-size:15px;}
+  .quote .wie span{font-size:14px;}
+  .quote blockquote{flex:1 0 0;min-width:0;font-size:19px;}
+
+  /* How applying works 38:6773 */
+  .solliciteren{height:583px;}
+  .stap{width:332px;height:229px;gap:7px;}
+  .stap:nth-child(n+3){height:157px;}
+  .stap .wanneer{font-size:14px;}
+  .stap h3{font-size:18px;line-height:1.3;letter-spacing:-.36px;}
+  .stap p{font-size:15px;}
+
+  /* BBL and open application 38:6808 */
+  .bbl{height:890px;padding:72px 40px 0;}
+  .bbl .samen{width:100%;flex-direction:column;gap:24px;}
+  .bbl .leren{flex:none;width:100%;border-radius:12px;padding:32px;gap:10px;}
+  .bbl .leren h2{font-size:22px;line-height:1.3;letter-spacing:-.44px;}
+  .bbl .leren p{font-size:16px;}
+  .form{width:100%;border-radius:12px;padding:32px;gap:10px;}
+  .form h2{font-size:22px;line-height:1.3;letter-spacing:-.44px;}
+  .veld label,.veld input,.cv{font-size:14px;}
+  .veld input,.cv{height:44px;}
+}
+
+
+/* ======================================================================
+   BP390 – Figma 41:11231 (frame 6409)
+   ====================================================================== */
+@media (max-width:578.98px){
+  .label{font-size:14px;}
+  .label img{height:19.6px;}
+
+  .blok-sec{padding:72px 20px 0;gap:24px;}
+  .blok-sec h2.kop{font-size:32px;letter-spacing:-.96px;}
+  .rij{gap:10px;}
+  .tegel{border-radius:20px;padding:22px;gap:8px;}
+
+  /* Split buttons in my sections use the M size here */
+  .hero .knoppen .knop,.bbl .knop{height:48px;}
+  .hero .knoppen .knop .blok,.bbl .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .snede-pijl,.bbl .knop .snede-pijl{width:54px;}
+
+  /* Hero 41:11239: text above the photo */
+  .hero{height:905px;}
+  .hero>.gloed:nth-child(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
+  .hero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
+  .hero .inhoud{top:98.24px;width:390px;padding:0 20px;flex-direction:column;gap:24px;}
+  .hero .tekst{flex:none;width:100%;gap:13px;}
+  .hero h1{font-size:40px;letter-spacing:-1.2px;}
+  .hero h1 b{white-space:normal;}
+  .hero .tekst p{font-size:16px;}
+  .hero .beeld{width:100%;}
+  .hero .beeld img,.hero .beeld .hz-mask{width:280px!important;height:350px!important;}
+
+  /* Open vacancies 41:11263 */
+  .vacatures{height:1036px;}
+  .vac{width:350px;}
+  .vac h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
+  .chip-v{font-size:14px;}
+  .vac .bekijk{font-size:15px;}
+  .vacatures .noot{font-size:14px;}
+
+  /* Why Mirakel 41:11304 */
+  .waarom{height:667px;}
+  .waarom .tegel{width:350px;}
+  .waarom h3{font-size:19px;letter-spacing:-.38px;}
+  .waarom .tegel p{font-size:15px;}
+
+  /* Colleagues 41:11323 */
+  .collega{height:760px;}
+  .quote{width:350px;}
+  .quote .wie b{font-size:15px;}
+  .quote .wie span{font-size:14px;}
+  .quote blockquote{font-size:19px;}
+
+  /* How applying works 41:11351 */
+  .solliciteren{height:880px;}
+  .stap{width:350px;gap:7px;}
+  .stap .wanneer{font-size:14px;}
+  .stap h3{font-size:18px;letter-spacing:-.36px;}
+  .stap p{font-size:15px;}
+
+  /* BBL and open application 41:11386 */
+  .bbl{height:945px;padding:72px 20px 0;}
+  .bbl .samen{width:100%;flex-direction:column;gap:24px;}
+  .bbl .leren{flex:none;width:100%;border-radius:20px;padding:30.8px;gap:10px;}
+  .bbl .leren h2{font-size:22px;letter-spacing:-.44px;}
+  .bbl .leren p{font-size:16px;}
+  .form{width:100%;border-radius:20px;padding:26.4px;gap:10px;}
+  .form h2{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
+  .veld label,.veld input,.cv{font-size:14px;}
+  .form .knoprij .knop{width:100%;}
+  .form .knoprij .knop .blok{flex:1 0 0;justify-content:center;}
+}

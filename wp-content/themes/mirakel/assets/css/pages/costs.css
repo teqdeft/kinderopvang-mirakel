@@ -1,0 +1,443 @@
+/* ---- costs.html: page styles ---- */
+
+  /* Costs-page-only styles; shared styles live in css/mirakel.css */
+  .label{line-height:1.4;}
+  .label img{height:21px;}
+  .kop60{font:400 60px/1.02 var(--serif);letter-spacing:-1.8px;color:var(--navy);}
+  .kop60 span{color:var(--soft);letter-spacing:-.48px;}
+  .lees{font:600 16px/1.6 var(--sans);color:var(--navy);text-decoration:underline;white-space:pre;}
+
+  /* ---------- Hero ---------- */
+  .k-hero{height:831.81px;background:linear-gradient(to bottom,#fbf8f3 0%,#f7f2ea 60%,#eef2fa 100%);}
+  .k-hero .inhoud{position:absolute;left:0;top:116px;width:1920px;padding:100px 120px 0;display:flex;gap:80px;align-items:center;}
+  .k-hero .tekst{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
+  .k-hero .kruimel{font:400 14px/1.6 var(--sans);color:var(--muted);}
+  .k-hero h1{font:400 84px/1 var(--serif);letter-spacing:-2.52px;color:var(--navy);}
+  .k-hero h1 span{color:var(--soft);letter-spacing:-.48px;white-space:nowrap;}
+  .k-hero h1 span.r1{color:var(--navy);letter-spacing:-2.52px;}
+  .k-hero .lead{font:400 18px/1.6 var(--sans);color:var(--ink);}
+  .k-hero .knoppen{display:flex;flex-wrap:wrap;gap:12px;}
+  .k-hero .beeld{width:672px;flex:none;display:flex;justify-content:center;}
+  .k-hero .beeld img{width:460px;height:496px;}
+
+  /* ---------- Hourly rates ---------- */
+  .tarieven{height:1015px;padding:150px 120px 0;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
+  .tabel{width:1680px;background:#fff;border-radius:28px;overflow:hidden;border-collapse:collapse;line-height:1.4;}
+  .tabel th,.tabel td{padding:22px 0 22px 0;text-align:left;vertical-align:top;width:33.333%;}
+  .tabel th:first-child,.tabel td:first-child{padding-left:36px;}
+  .tabel th:last-child,.tabel td:last-child{padding-right:36px;}
+  .tabel th:not(:last-child),.tabel td:not(:last-child){padding-right:32px;}
+  .tabel thead tr{background:#dce6f5;}
+  .tabel th{font:600 15px/1.4 var(--sans);color:var(--navy);}
+  .tabel td{font:400 18px/1.4 var(--sans);color:var(--ink);}
+  .tabel td:first-child{color:var(--navy);}
+  .tabel td.tarief{font-weight:600;color:var(--navy);}
+  .tabel tbody tr:hover{background:#f7f8fc;}
+  .tarieven .noot{font:400 14px/1.6 var(--sans);color:var(--muted);}
+
+  /* ---------- Calculator ---------- */
+  .reken{height:865px;padding:150px 120px 0;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
+  .reken .lead{font:400 18px/1.6 var(--sans);color:var(--ink);}
+  .calc{width:1680px;height:460px;background:#dce6f5;border-radius:28px;padding:48px;display:flex;gap:48px;}
+  .calc form{flex:1 0 0;min-width:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 32px;align-content:start;}
+  .veld{display:flex;flex-direction:column;gap:10px;}
+  .veld.breed{grid-column:1 / -1;}
+  .veld>label,.veld>legend,.veld .vlabel{font:600 15px/1.4 var(--sans);color:var(--navy);padding:0;}
+  fieldset.veld{border:0;margin:0;padding:0;min-width:0;}
+  .soort{display:flex;background:#fff;border-radius:999px;padding:4px;gap:4px;width:max-content;}
+  .soort input{position:absolute;opacity:0;pointer-events:none;}
+  .soort label{padding:12px 24px;border-radius:999px;font:500 16px/1 var(--sans);color:var(--navy);cursor:pointer;white-space:nowrap;}
+  .soort input:checked+label{background:var(--navy);color:#fff;font-weight:600;}
+  .soort input:focus-visible+label{outline:2px solid var(--blue);outline-offset:2px;}
+  .invoer{height:56px;background:#fff;border:1.5px solid #b9c8ea;border-radius:12px;padding:0 18px;font:500 17px/1 var(--sans);color:var(--navy);width:100%;}
+  .invoer:focus{outline:none;border-color:var(--navy);}
+  select.invoer{appearance:none;-webkit-appearance:none;background:#fff url("../../svg/shared/chevron.svg") no-repeat right 18px center/16px 16px;padding-right:48px;cursor:pointer;}
+  .euro{position:relative;}
+  .euro span{position:absolute;left:18px;top:50%;transform:translateY(-50%);font:500 17px/1 var(--sans);color:var(--navy);}
+  .euro .invoer{padding-left:40px;}
+  .calc .hint{font:400 13px/1.4 var(--sans);color:var(--muted);}
+
+  .uitkomst{width:720px;flex:none;background:var(--navy);border-radius:24px;padding:28px 36px;color:#fff;display:flex;flex-direction:column;}
+  .uitkomst h3{font:600 15px/1.4 var(--sans);color:#d5dbf3;letter-spacing:.2px;}
+  .uitkomst dl{margin:12px 0 0;display:flex;flex-direction:column;}
+  .uitkomst dl div{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.14);font:400 16px/1.4 var(--sans);}
+  .uitkomst dt{color:#d5dbf3;}
+  .uitkomst dd{margin:0;font-weight:600;color:#fff;white-space:nowrap;}
+  .uitkomst .netto{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;}
+  .uitkomst .netto span{font:600 20px/1.2 var(--display);}
+  .uitkomst .netto output{font:400 52px/1 var(--serif);letter-spacing:-1.4px;color:var(--yellow);}
+  .uitkomst .netto small{font:400 16px/1 var(--sans);color:#d5dbf3;letter-spacing:0;margin-left:6px;}
+  .uitkomst .disclaimer{margin-top:auto;padding-top:14px;font:400 12.5px/1.45 var(--sans);color:#aeb8e6;}
+
+  /* ---------- How it works ---------- */
+  .stappen{height:562px;padding:150px 120px 0;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
+  .stappen ol{display:flex;flex-wrap:wrap;gap:19px;width:1680px;}
+  .stap{width:547px;background:#fff;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;}
+  .stap .nr{width:40px;height:40px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:600 16px/1 var(--display);color:#fff;}
+  .stap h3{font:600 24px/1.15 var(--display);letter-spacing:-.48px;color:var(--navy);}
+  .stap p{font:400 16px/1.6 var(--sans);color:var(--ink);}
+
+  /* ---------- Packages and downloads ---------- */
+  .arr{height:441px;padding:150px 120px 0;}
+  .arr .kolommen{display:flex;gap:32px;align-items:flex-start;width:1680px;}
+  .arr .blok{flex:1 0 0;min-width:0;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;}
+  .arr h2{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+  .arr .blok p{font:400 16px/1.6 var(--sans);color:var(--ink);}
+  .arr .vragen{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:13px;}
+  .vraag{border-bottom:1px solid #e3dacb;}
+  .vraag button{display:flex;gap:16px;align-items:center;width:100%;padding:22px 0;background:none;border:0;cursor:pointer;text-align:left;color:var(--navy);font:600 18px/1.4 var(--sans);}
+  .vraag button span{flex:1 0 0;min-width:0;font:600 18px/1.4 var(--sans);}
+  .vraag button i{font:500 24px/1 var(--sans);font-style:normal;}
+  .vraag .antwoord{font:400 16px/1.6 var(--sans);color:var(--ink);margin:-12px 0 0;padding-bottom:22px;}
+
+
+/* ---- css/pages/costs.css: breakpoints ---- */
+/* Costs page (costs.html) – responsive overrides per Figma breakpoint frame.
+   Base styles (the 1920 frame) live inline in costs.html. Each block below matches one
+   Figma canvas 1:1 (the canvas is zoomed to the window by js/mirakel.js).
+   Node ids: see docs/figma-frames.md (Costs). */
+
+/* Hero arch photo: Figma uses three crops (1920; 1440 + 1024; 768 + 390). All three sit in the
+   markup and each breakpoint shows one. js/mirakel.js wraps a photo in a mask with inline px sizes
+   taken at load, so the sizes below are pinned with !important (keeps window resizing correct). */
+.k-hero .beeld .foto{display:block;flex:none;}
+.k-hero .beeld .foto-1440,.k-hero .beeld .foto-768{display:none;}
+.k-hero .beeld .foto-1920 img,.k-hero .beeld .foto-1920 .hz-mask{width:460px!important;height:496px!important;}
+.k-hero .beeld .foto-1440 img,.k-hero .beeld .foto-1440 .hz-mask{width:380px!important;height:400px!important;}
+.k-hero .beeld .foto-768 img,.k-hero .beeld .foto-768 .hz-mask{width:300px!important;height:364.286px!important;}
+
+/* =====================================================================
+   BP1440 – Figma 41:3978
+   ===================================================================== */
+@media (min-width:1232px) and (max-width:1679.98px){
+  .k-hero .label,.tarieven .label,.reken .label,.stappen .label{font-size:14px;line-height:20px;}
+  .k-hero .label img,.tarieven .label img,.reken .label img,.stappen .label img{height:19.6px;object-fit:cover;}
+  .kop60{font-size:48px;line-height:49px;letter-spacing:-1.44px;}
+  .lees{font-size:15px;}
+
+  /* Hero 41:3995 (692) */
+  .k-hero{height:691.81px;}
+  .k-hero>.gloed:nth-of-type(1){left:792px!important;top:-72px!important;width:720px!important;height:460.8px!important;}
+  .k-hero>.gloed:nth-of-type(2){left:-172.8px!important;top:216px!important;width:576px!important;height:403.2px!important;}
+  .k-hero .inhoud{top:115.81px;width:1440px;padding:80px 90px 0;gap:60px;}
+  .k-hero .tekst{gap:19px;}
+  .k-hero .kruimel{font-size:13px;}
+  .k-hero h1{font-size:66px;letter-spacing:-1.98px;}
+  .k-hero h1 span.r1{letter-spacing:-1.98px;}
+  .k-hero .lead{font-size:17px;}
+  .k-hero .beeld{width:504px;}
+  .k-hero .beeld .foto-1920{display:none;}
+  .k-hero .beeld .foto-1440{display:block;}
+
+  /* Uurtarieven 41:4037 (836) */
+  .tarieven{height:836px;padding:120px 90px 0;gap:36px;}
+  .tabel{width:1260px;border-radius:24px;table-layout:fixed;}
+  .tabel th,.tabel td{padding-top:17px;padding-bottom:17px;}
+  .tabel th:first-child,.tabel td:first-child{padding-left:30px;}
+  .tabel th:last-child,.tabel td:last-child{padding-right:30px;}
+  .tabel th:not(:last-child),.tabel td:not(:last-child){padding-right:24px;}
+  .tabel th:nth-child(1){width:438px;}
+  .tabel th:nth-child(2){width:408px;}
+  .tabel th:nth-child(3){width:414px;}
+  .tabel th{font-size:14px;line-height:20px;}
+  .tabel td{font-size:17px;line-height:24px;}
+  .tarieven .noot{font-size:13px;line-height:21px;}
+
+  /* Rekenmodule 41:4081 (784) – calculator fills the 1260 x 460 embed slot */
+  .reken{height:784px;padding:120px 90px 0;gap:36px;}
+  .reken .lead{font-size:17px;line-height:27px;}
+  .calc{width:1260px;height:460px;border-radius:24px;padding:36px;gap:36px;}
+  .uitkomst{width:540px;}
+
+  /* Zo werkt het 41:4091 (490) */
+  .stappen{height:490px;padding:120px 90px 0;gap:36px;}
+  .stappen ol{width:1260px;gap:14px;align-items:flex-start;}
+  .stap{width:410px;padding:30px;gap:11px;border-radius:24px;}
+  .stap h3{font-size:21px;line-height:24px;letter-spacing:-.42px;}
+  .stap p{font-size:15px;}
+
+  /* Arrangementen en downloads 41:4119 (371) */
+  .arr{height:371px;padding:120px 90px 0;}
+  .arr .kolommen{width:1260px;gap:24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
+  .arr .blok{padding:30px;gap:12px;border-radius:24px;}
+  .arr h2{font-size:26px;line-height:30px;letter-spacing:-.52px;}
+  .arr .blok p{font-size:15px;}
+  .arr .vragen{gap:10px;}
+  .vraag button{padding:17px 0;}
+  .vraag button span{font-size:17px;line-height:24px;}
+  .vraag button i{font-size:23px;}
+  .vraag .antwoord{font-size:15px;line-height:24px;margin-top:-7px;padding-bottom:17px;}
+}
+
+/* =====================================================================
+   BP1024 – Figma 38:2918
+   ===================================================================== */
+@media (min-width:896px) and (max-width:1231.98px){
+  .k-hero .label,.tarieven .label,.reken .label,.stappen .label{gap:7px;font-size:14px;line-height:20px;}
+  .k-hero .label img,.tarieven .label img,.reken .label img,.stappen .label img{width:7.111px;height:19.6px;object-fit:contain;}
+  .kop60{font-size:40px;line-height:41px;letter-spacing:-1.2px;}
+  .lees{font-size:14px;}
+
+  /* Hero 38:2935 (518) */
+  .k-hero{height:518px;}
+  .k-hero>.gloed:nth-of-type(1){left:563.2px!important;top:-51.2px!important;width:512px!important;height:327.68px!important;}
+  .k-hero>.gloed:nth-of-type(2){left:-122.88px!important;top:153.6px!important;width:409.6px!important;height:286.72px!important;}
+  .k-hero .inhoud{top:94px;width:1024px;padding:40px 40px 0;gap:40px;}
+  .k-hero .tekst{gap:14px;}
+  .k-hero .kruimel{font-size:14px;line-height:22px;}
+  .k-hero h1{font-size:46px;line-height:1.04;letter-spacing:-1.38px;}
+  .k-hero h1 span.r1{letter-spacing:-1.38px;}
+  .k-hero h1 br{display:none;}
+  .k-hero h1 span.r1::after{content:" ";}
+  .k-hero h1 span:not(.r1){white-space:normal;}
+  .k-hero .lead{font-size:16px;line-height:26px;}
+  .k-hero .knoppen{gap:9px;margin-top:22px;}
+  .k-hero .knoppen .knop{height:48px;}
+  .k-hero .knoppen .knop .blok{font-size:15px;}
+  .k-hero .knoppen .knop .snede-pijl{width:54px;}
+  .k-hero .beeld{width:358.4px;}
+  .k-hero .beeld .foto-1920{display:none;}
+  .k-hero .beeld .foto-1440{display:block;}
+  .k-hero .beeld .foto-1440 img,.k-hero .beeld .foto-1440 .hz-mask{width:270.222px!important;height:284.444px!important;}
+
+  /* Uurtarieven 38:2981 (700) */
+  .tarieven{height:700px;padding:85px 40px 0;gap:26px;}
+  .tabel{width:944px;border-radius:12px;table-layout:fixed;}
+  .tabel th,.tabel td{padding-top:14px;padding-bottom:14px;}
+  .tabel th:first-child,.tabel td:first-child{padding-left:32px;}
+  .tabel th:last-child,.tabel td:last-child{padding-right:32px;}
+  .tabel th:not(:last-child),.tabel td:not(:last-child){padding-right:24px;}
+  .tabel tbody tr:last-child td{padding-bottom:20px;}
+  .tabel th:nth-child(1){width:333.333px;}
+  .tabel th:nth-child(2){width:301.333px;}
+  .tabel th:nth-child(3){width:309.333px;}
+  .tabel th{font-size:14px;line-height:20px;}
+  .tabel td{font-size:16px;line-height:22px;}
+  .tarieven .noot{font-size:14px;line-height:22px;}
+
+  /* Rekenmodule 38:3025 (603) – calculator fills the 944 x 327 embed slot */
+  .reken{height:603.11px;padding:85px 40px 0;gap:26px;}
+  .reken .lead{font-size:16px;line-height:26px;}
+  .calc{width:944px;height:327.11px;border-radius:12px;padding:20px;gap:20px;}
+  .calc form{gap:14px 16px;grid-template-columns:236px 222px;}
+  .veld{gap:6px;}
+  .veld>label,.veld>legend,.veld .vlabel{font-size:13px;line-height:18px;}
+  .soort label{padding:9px 18px;font-size:15px;}
+  .invoer{height:44px;padding:0 14px;font-size:14px;border-radius:10px;}
+  select.invoer{padding-right:36px;background-position:right 14px center;}
+  .euro span{left:14px;font-size:14px;}
+  .euro .invoer{padding-left:34px;}
+  .uitkomst{width:410px;border-radius:10px;padding:16px 18px;}
+  .uitkomst h3{font-size:13px;}
+  .uitkomst dl{margin-top:6px;}
+  .uitkomst dl div{padding:5px 0;font-size:13px;gap:10px;}
+  .uitkomst .netto{margin-top:10px;gap:10px;}
+  .uitkomst .netto span{font-size:15px;}
+  .uitkomst .netto output{font-size:36px;letter-spacing:-.9px;white-space:nowrap;}
+  .uitkomst .netto small{font-size:13px;}
+  .uitkomst .disclaimer{padding-top:8px;font-size:11px;line-height:1.4;}
+
+  /* Zo werkt het 38:3035 (420) */
+  .stappen{height:420px;padding:85px 40px 0;gap:26px;}
+  .stappen ol{width:944px;gap:22px;align-items:flex-start;}
+  .stap{width:300px;height:222.444px;padding:28px;gap:8px;border-radius:12px;}
+  .stap .nr{width:28.444px;height:28.444px;font-size:15px;}
+  .stap h3{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .stap p{font-size:14px;}
+
+  /* Arrangementen en downloads 38:3063 (510): two cards, questions full width below */
+  .arr{height:510px;padding:85px 40px 0;}
+  .arr .kolommen{width:944px;flex-wrap:wrap;gap:48px 24px;}
+  .arr .blok{flex:none;width:460px;height:175px;padding:28px;gap:9px;border-radius:12px;}
+  .arr h2{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .arr .blok p{font-size:14px;}
+  .arr .vragen{flex:1 0 100%;gap:6px;} /* Figma 7px with 0.71px dividers; 6px keeps the 1px dividers inside the 510 frame */
+  .vraag button{padding:12px 0;gap:11px;}
+  .vraag button span{font-size:16px;line-height:22px;}
+  .vraag button i{font-size:22px;}
+  .vraag .antwoord{font-size:14px;line-height:22px;margin-top:-5px;padding-bottom:12px;}
+}
+
+/* =====================================================================
+   BP768 – Figma 38:6355
+   ===================================================================== */
+@media (min-width:579px) and (max-width:895.98px){
+  .k-hero .label,.tarieven .label,.reken .label,.stappen .label{font-size:14px;line-height:20px;}
+  .k-hero .label img,.tarieven .label img,.reken .label img,.stappen .label img{height:19.6px;object-fit:cover;}
+  .kop60{font-size:32px;line-height:33px;letter-spacing:-.96px;}
+  .lees{font-size:15px;}
+
+  /* Hero 38:6363 (594): photo column to the right, top-aligned */
+  .k-hero{height:593.53px;}
+  .k-hero>.gloed:nth-of-type(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
+  .k-hero>.gloed:nth-of-type(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
+  .k-hero .inhoud{top:74.24px;width:768px;padding:24px 40px 0;gap:32px;align-items:flex-start;}
+  .k-hero .tekst{gap:13px;}
+  .k-hero .kruimel{font-size:14px;line-height:22px;}
+  /* negative margin: Source Serif 4 runs ~1% wider than Figma's Source Serif Pro; keeps Figma's line breaks */
+  .k-hero h1{font-size:40px;line-height:1;letter-spacing:-1.2px;margin-right:-20px;}
+  .k-hero h1 span.r1{letter-spacing:-1.2px;}
+  .k-hero h1 br{display:none;}
+  .k-hero h1 span.r1::after{content:" ";}
+  .k-hero h1 span{white-space:normal;}
+  .k-hero .lead{font-size:16px;}
+  .k-hero .knoppen{gap:12px;margin-top:10px;}
+  .k-hero .knoppen .knop{height:48px;}
+  .k-hero .knoppen .knop .blok{font-size:15px;}
+  .k-hero .knoppen .knop .snede-pijl{width:54px;}
+  .k-hero .beeld{width:300px;padding-top:75px;}
+  .k-hero .beeld .foto-1920{display:none;}
+  .k-hero .beeld .foto-768{display:block;}
+
+  /* Uurtarieven 38:6389 (849): two columns, location under the name */
+  .tarieven{height:849px;padding:72px 40px 0;gap:24px;}
+  .tabel,.tabel thead,.tabel tbody{display:block;}
+  .tabel{width:688px;border-radius:12px;}
+  .tabel tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;padding:14px 24px;}
+  .tabel tbody tr:last-child{padding-bottom:20px;}
+  .tabel th,.tabel td,.tabel th:first-child,.tabel td:first-child,.tabel th:last-child,.tabel td:last-child,
+  .tabel th:not(:last-child),.tabel td:not(:last-child){display:block;width:auto;padding:0;}
+  .tabel th:nth-child(3){display:none;}
+  .tabel td:nth-child(1){grid-column:1;grid-row:1;}
+  .tabel td:nth-child(2){grid-column:2;grid-row:1 / span 2;}
+  .tabel td:nth-child(3){grid-column:1;grid-row:2;color:var(--navy);}
+  .tabel th{font-size:14px;line-height:20px;}
+  .tabel td{font-size:16px;line-height:22px;}
+  .tarieven .noot{font-size:14px;line-height:22px;}
+
+  /* Rekenmodule 38:6424 (569) – calculator fills the 688 x 320 embed slot:
+     fields in two rows on top, the estimate as a band below */
+  .reken{height:569px;padding:72px 40px 0;gap:24px;}
+  .reken .lead{font-size:16px;line-height:26px;}
+  .calc{width:688px;height:320px;border-radius:12px;padding:16px;gap:12px;flex-direction:column;}
+  .calc form{flex:none;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 12px;}
+  .veld{gap:4px;grid-column:span 2;}
+  .veld.breed,.calc form>.veld:nth-child(2){grid-column:span 3;}
+  .veld>label,.veld>legend,.veld .vlabel{font-size:12px;line-height:16px;}
+  .soort{padding:3px;gap:3px;}
+  .soort label{padding:10px 16px;font-size:14px;}
+  .invoer{height:40px;padding:0 12px;font-size:14px;border-radius:10px;}
+  select.invoer{padding-right:34px;background-position:right 12px center;}
+  .euro span{left:12px;font-size:14px;}
+  .euro .invoer{padding-left:30px;}
+  .uitkomst{width:auto;flex:1 0 0;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 236px;grid-template-rows:auto auto 1fr;column-gap:24px;padding:12px 16px;border-radius:10px;}
+  .uitkomst h3{grid-column:1;grid-row:1;font-size:12.5px;}
+  .uitkomst dl{grid-column:1;grid-row:2 / span 2;margin-top:4px;}
+  .uitkomst dl div{padding:3px 0;font-size:13px;gap:10px;}
+  .uitkomst .netto{grid-column:2;grid-row:1 / span 2;margin-top:0;flex-direction:column;align-items:flex-start;gap:2px;}
+  .uitkomst .netto span{font-size:14px;}
+  .uitkomst .netto output{font-size:34px;letter-spacing:-.8px;white-space:nowrap;}
+  .uitkomst .netto small{font-size:12px;}
+  .uitkomst .disclaimer{grid-column:2;grid-row:3;margin-top:0;padding-top:6px;font-size:10.5px;line-height:1.4;}
+
+  /* Zo werkt het 38:6434 (769): cards stacked full width */
+  .stappen{height:769px;padding:72px 40px 0;gap:24px;}
+  .stappen ol{width:688px;flex-direction:column;flex-wrap:nowrap;gap:16px;}
+  .stap{width:688px;padding:28px;gap:7px;border-radius:12px;}
+  .stap h3{font-size:18px;line-height:23px;letter-spacing:-.36px;}
+  .stap p{font-size:15px;line-height:24px;}
+
+  /* Arrangementen en downloads 38:6462 (505): two cards, questions full width below */
+  .arr{height:505px;padding:72px 40px 0;}
+  .arr .kolommen{width:688px;flex-wrap:wrap;gap:40px 24px;}
+  .arr .blok{flex:none;width:332px;height:189px;padding:32px;gap:8px;border-radius:12px;}
+  .arr h2{font-size:22px;line-height:29px;letter-spacing:-.44px;}
+  .arr .blok p{font-size:15px;}
+  .arr .vragen{flex:none;width:688px;gap:6px;}
+  .vraag button{padding:11px 0;gap:16px;}
+  .vraag button span{font-size:16px;line-height:22px;}
+  .vraag button i{font-size:22px;}
+  .vraag .antwoord{font-size:15px;line-height:24px;margin-top:-1px;padding-bottom:11px;}
+}
+
+/* =====================================================================
+   BP390 – Figma 41:10950
+   ===================================================================== */
+@media (max-width:578.98px){
+  .k-hero .label,.tarieven .label,.reken .label,.stappen .label{font-size:14px;line-height:20px;}
+  .k-hero .label img,.tarieven .label img,.reken .label img,.stappen .label img{height:19.6px;object-fit:cover;}
+  .kop60{font-size:32px;line-height:33px;letter-spacing:-.96px;}
+  .lees{font-size:15px;}
+
+  /* Hero 41:10958 (878): text, then the photo centred below */
+  .k-hero{height:878.24px;}
+  .k-hero>.gloed:nth-of-type(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
+  .k-hero>.gloed:nth-of-type(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
+  .k-hero .inhoud{top:74.24px;width:390px;padding:24px 20px 0;gap:24px;flex-direction:column;align-items:center;}
+  .k-hero .tekst{flex:none;width:350px;gap:13px;}
+  .k-hero .kruimel{font-size:14px;line-height:22px;}
+  /* negative margin: Source Serif 4 runs ~1% wider than Figma's Source Serif Pro; keeps Figma's line breaks */
+  .k-hero h1{font-size:40px;line-height:1;letter-spacing:-1.2px;margin-right:-16px;}
+  .k-hero h1 span.r1{letter-spacing:-1.2px;}
+  .k-hero h1 br{display:none;}
+  .k-hero h1 span.r1::after{content:" ";}
+  .k-hero h1 span{white-space:normal;}
+  .k-hero .lead{font-size:16px;line-height:26px;}
+  .k-hero .knoppen{gap:12px;}
+  .k-hero .knoppen .knop{height:48px;}
+  .k-hero .knoppen .knop .blok{font-size:15px;}
+  .k-hero .knoppen .knop .snede-pijl{width:54px;}
+  .k-hero .beeld{width:350px;}
+  .k-hero .beeld .foto-1920{display:none;}
+  .k-hero .beeld .foto-768{display:block;}
+  .k-hero .beeld .foto-768 img,.k-hero .beeld .foto-768 .hz-mask{width:280px!important;height:340px!important;}
+
+  /* Uurtarieven 41:10983 (965): two columns, location under the name */
+  .tarieven{height:965px;padding:72px 20px 0;gap:24px;}
+  .tabel,.tabel thead,.tabel tbody{display:block;}
+  .tabel{width:350px;border-radius:20px;}
+  .tabel tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;padding:11px 22px;}
+  .tabel th,.tabel td,.tabel th:first-child,.tabel td:first-child,.tabel th:last-child,.tabel td:last-child,
+  .tabel th:not(:last-child),.tabel td:not(:last-child){display:block;width:auto;padding:0;}
+  .tabel th:nth-child(3){display:none;}
+  .tabel td:nth-child(1){grid-column:1;grid-row:1;}
+  .tabel td:nth-child(2){grid-column:2;grid-row:1 / span 2;}
+  .tabel td:nth-child(3){grid-column:1;grid-row:2;color:var(--navy);}
+  .tabel th{font-size:14px;line-height:20px;}
+  .tabel td{font-size:16px;line-height:22px;}
+  .tarieven .noot{font-size:14px;line-height:22px;}
+
+  /* Rekenmodule 41:11018 (628) – calculator in the 350 x 320 embed slot. Everything cannot fit
+     that slot legibly, so the panel scrolls inside: fields first, the estimate below them. */
+  .reken{height:628px;padding:72px 20px 0;gap:24px;}
+  .reken .lead{font-size:16px;line-height:26px;}
+  .calc{width:350px;height:320px;border-radius:20px;padding:14px;gap:12px;flex-direction:column;overflow-y:auto;}
+  .calc form{flex:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+  .calc form>.veld:nth-child(2),.calc form>.veld:nth-child(3){grid-column:1 / -1;}
+  .veld{gap:4px;}
+  .veld>label,.veld>legend,.veld .vlabel{font-size:12px;line-height:16px;}
+  .soort{position:relative;width:100%;padding:3px;gap:3px;}
+  .soort label{flex:1 1 0;text-align:center;padding:10px 8px;font-size:14px;}
+  .invoer{height:40px;padding:0 12px;font-size:14px;border-radius:10px;}
+  select.invoer{padding-right:34px;background-position:right 12px center;}
+  .euro span{left:12px;font-size:14px;}
+  .euro .invoer{padding-left:30px;}
+  .uitkomst{width:auto;flex:none;padding:14px 16px;border-radius:14px;}
+  .uitkomst h3{font-size:12.5px;}
+  .uitkomst dl{margin-top:6px;}
+  .uitkomst dl div{padding:4px 0;font-size:13px;gap:10px;}
+  .uitkomst .netto{margin-top:10px;flex-direction:column;align-items:flex-start;gap:2px;}
+  .uitkomst .netto span{font-size:14px;}
+  .uitkomst .netto output{font-size:34px;letter-spacing:-.8px;white-space:nowrap;}
+  .uitkomst .netto small{font-size:12px;}
+  .uitkomst .disclaimer{padding-top:10px;font-size:11px;line-height:1.4;}
+
+  /* Zo werkt het 41:11028 (763): cards stacked */
+  .stappen{height:763px;padding:72px 20px 0;gap:24px;}
+  .stappen ol{width:350px;flex-direction:column;flex-wrap:nowrap;gap:10px;}
+  .stap{width:350px;padding:22px;gap:7px;border-radius:20px;}
+  .stap h3{font-size:18px;line-height:21px;letter-spacing:-.36px;}
+  .stap p{font-size:15px;line-height:24px;}
+
+  /* Arrangementen en downloads 41:11056 (626): everything stacked */
+  .arr{height:626px;padding:72px 20px 0;}
+  .arr .kolommen{width:350px;flex-direction:column;gap:16px;}
+  .arr .blok{flex:none;width:350px;padding:22px;gap:8px;border-radius:20px;}
+  .arr h2{font-size:22px;line-height:25px;letter-spacing:-.44px;}
+  .arr .blok p{font-size:15px;}
+  .arr .vragen{flex:none;width:350px;gap:6px;}
+  .vraag button{padding:11px 0;gap:16px;}
+  .vraag button span{font-size:16px;line-height:22px;}
+  .vraag button i{font-size:22px;}
+  .vraag .antwoord{font-size:15px;line-height:24px;margin-top:-1px;padding-bottom:11px;}
+}

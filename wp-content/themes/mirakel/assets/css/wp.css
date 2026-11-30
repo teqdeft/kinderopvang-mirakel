@@ -1,0 +1,20 @@
+/* WordPress-only rules. The design's styles are assets/css/mirakel.css and assets/css/pages/*.css. */
+
+/* Skip link (keyboard users) */
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:200;padding:12px 18px;border-radius:12px;background:#fff;color:var(--navy);font:600 15px/1 var(--sans);box-shadow:0 8px 24px rgba(19,35,123,.18);}
+.skip-link:focus{left:16px;}
+
+/* Logged-in admin bar: keep the fixed site header below it. On phones WordPress makes the bar scroll
+   with the page, where it would sit over the vacancy ticker, so pin it to the top instead. */
+.admin-bar .header{margin-top:32px;}
+@media (max-width:782px){ .admin-bar .header{margin-top:46px;} }
+@media (max-width:600px){ #wpadminbar{position:fixed !important;top:0;} }
+
+/* Fallback pages (index.php, 404.php) */
+.wp-fallback{padding:220px 120px 160px;min-height:70vh;}
+.wp-fallback__title{font:400 72px/1.05 var(--serif);letter-spacing:-1.44px;color:var(--navy);max-width:1100px;margin-bottom:32px;}
+.wp-fallback__content{max-width:860px;font:400 18px/1.65 var(--sans);color:var(--ink);}
+.wp-fallback__content > * + *{margin-top:16px;}
+.wp-fallback__content a:not(.knop){color:var(--navy);text-decoration:underline;}
+@media (max-width:1231.98px){ .wp-fallback{padding:160px 64px 120px;} .wp-fallback__title{font-size:52px;} }
+@media (max-width:578.98px){ .wp-fallback{padding:130px 20px 96px;} .wp-fallback__title{font-size:38px;letter-spacing:-.6px;} .wp-fallback__content{font-size:16px;} }

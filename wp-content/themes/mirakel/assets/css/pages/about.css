@@ -1,0 +1,295 @@
+/* ---- about.html: page styles ---- */
+
+  /* About-page-only styles; shared styles live in css/mirakel.css */
+
+  /* Shared bits for this page */
+  .label.l14{line-height:1.4;}
+  .label.l14 img{height:21px;}
+  .kop60{font:400 60px/1.02 var(--serif);letter-spacing:-1.8px;color:var(--navy);}
+  .kop60 span{color:var(--soft);letter-spacing:-.48px;}
+
+  /* ---------- Hero ---------- */
+  .over-hero{height:955.81px;background:linear-gradient(to bottom,#fbf8f3 0%,#f7f2ea 60%,#eef2fa 100%);}
+  .over-hero .inhoud{position:absolute;left:0;top:116px;width:1920px;padding:100px 120px 0;display:flex;gap:80px;align-items:center;}
+  .over-hero .tekst{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
+  .over-hero .kruimel{font:400 14px/1.6 var(--sans);color:var(--muted);}
+  .over-hero h1{font:400 84px/1 var(--serif);letter-spacing:-2.52px;color:var(--navy);}
+  .over-hero h1 span{color:var(--soft);letter-spacing:-.48px;}
+  .over-hero .verhaal{font:400 18px/1.6 var(--sans);color:var(--ink);}
+  .over-hero .noot{font:400 14px/1.6 var(--sans);color:var(--muted);}
+  .over-hero .beeld{width:773px;height:620px;flex:none;}
+  .over-hero .beeld img{width:773px;height:619.995px;}
+  /* Wave photo: crop differs per breakpoint (<picture>), so the shape mask is set here instead of by js/mirakel.js */
+  .over-hero .beeld .hz-mask{position:relative;display:block;width:100%;height:100%;-webkit-mask:url("../../img/about/hero-c95da.png") 0 0/100% 100% no-repeat;mask:url("../../img/about/hero-c95da.png") 0 0/100% 100% no-repeat;}
+  .over-hero .beeld picture{display:block;width:100%;height:100%;}
+  .over-hero .beeld .hz-mask img{position:absolute;left:0;top:0;width:100%;height:100%;}
+
+  /* ---------- Cijfers ---------- */
+  .cijfers{height:314px;padding:120px 120px 0;}
+  .cijfers .rij{display:flex;flex-wrap:wrap;gap:19px;align-items:flex-start;}
+  .feit{width:405px;padding:36px;border-radius:28px;display:flex;flex-direction:column;gap:6px;color:var(--navy);}
+  .feit b{font:600 72px/1 var(--display);letter-spacing:-2.88px;}
+  .feit span{font:500 16px/1.4 var(--sans);}
+
+  /* ---------- Team op kantoor ---------- */
+  .team{height:984px;padding:150px 120px 0;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
+  .team .lijst{display:flex;flex-wrap:wrap;gap:26px;justify-content:center;align-items:flex-start;width:100%;}
+  .persoon{width:315px;display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center;}
+  .persoon img{width:230px;height:230px;}
+  .persoon h3{font:600 18px/1.3 var(--display);color:var(--navy);width:100%;}
+  .persoon p{font:400 15px/1.4 var(--sans);color:var(--muted);width:100%;}
+
+  /* ---------- Technische dienst ---------- */
+  .tech{height:957.8px;padding:150px 120px 0;display:flex;flex-direction:column;gap:38.4px;align-items:flex-start;}
+  .tech .kop{display:flex;flex-direction:column;gap:19px;width:100%;}
+  .tech .kop p{font:400 18px/1.6 var(--sans);color:var(--muted);}
+  .tech .lijst{display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start;width:100%;}
+  .medewerker{width:542px;background:#fff;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;}
+  .medewerker img{width:100%;height:461px;object-fit:cover;}
+  .medewerker .tekst{padding:36px;display:flex;flex-direction:column;gap:10px;}
+  .medewerker h3{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+  .medewerker p{font:400 16px/1.6 var(--sans);color:var(--muted);}
+
+  /* ---------- Meer over Mirakel ---------- */
+  .meer-over{height:838px;padding:150px 120px 0;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
+  .teasers{display:flex;flex-wrap:wrap;gap:19px;align-items:flex-start;width:100%;}
+  .teaser{width:547px;background:#fff;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;}
+  .teaser>img{width:100%;height:300px;object-fit:cover;}
+  .teaser .tekst{padding:36px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;}
+  .teaser h3{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+  .teaser p{font:400 16px/1.6 var(--sans);color:var(--ink);}
+  .teaser a{font:600 16px/1.6 var(--sans);color:var(--navy);text-decoration:underline;white-space:pre;}
+
+
+/* ---- css/pages/about.css: breakpoints ---- */
+/* About Mirakel – responsive overrides per Figma breakpoint frame.
+   Base (1920) styles live inline in about.html; each block below matches one Figma frame 1:1.
+   The hero photo is a wave-shaped PNG with a different crop per breakpoint: <picture> swaps the
+   file and its .hz-mask wrapper gets the matching mask image here. */
+
+/* ================= BP1440 (Figma frame 41:4645) ================= */
+@media (min-width:1232px) and (max-width:1679.98px){
+  .label.l14{font-size:14px;}
+  .label.l14 img{height:21px;margin:-.7px 0;}
+  .kop60{font-size:48px;letter-spacing:-1.44px;}
+
+  /* Hero – 792 */
+  .over-hero{height:792px;}
+  .over-hero>.gloed:nth-child(1){left:792px !important;top:-72px !important;width:720px !important;height:460.8px !important;}
+  .over-hero>.gloed:nth-child(1)>div{inset:-34.94% -22.36% !important;}
+  .over-hero>.gloed:nth-child(2){left:-172.8px !important;top:216px !important;width:576px !important;height:403.2px !important;}
+  .over-hero .inhoud{top:115.81px;width:1440px;padding:80px 90px 0;gap:60px;}
+  .over-hero .tekst{gap:19px;}
+  .over-hero .kruimel{font-size:13px;}
+  .over-hero h1{font-size:66px;letter-spacing:-1.98px;}
+  .over-hero .verhaal{font-size:17px;}
+  .over-hero .noot{font-size:13px;}
+  .over-hero .beeld{width:580px;height:500px;}
+  .over-hero .beeld .hz-mask{-webkit-mask-image:url("../../img/about/hero-d0ba5.png");mask-image:url("../../img/about/hero-d0ba5.png");}
+
+  /* Cijfers – 264 */
+  .cijfers{height:264px;padding:96px 90px 0;}
+  .cijfers .rij{gap:14px;}
+  .feit{width:304px;padding:30px;border-radius:24px;}
+  .feit b{font-size:60px;letter-spacing:-2.4px;}
+  .feit span{font-size:15px;}
+
+  /* Team op kantoor – 812 */
+  .team{height:812px;padding:120px 90px 0;gap:36px;}
+  .team .lijst{gap:19px;}
+  .persoon{width:236px;}
+  .persoon img{width:184px;height:184px;}
+  .persoon h3{font-size:17px;}
+  .persoon p{font-size:14px;}
+
+  /* Technische dienst – 755 */
+  .tech{height:755px;padding:120px 90px 0;gap:28.8px;}
+  .tech .kop{gap:14px;}
+  .tech .kop p{font-size:17px;}
+  .tech .lijst{gap:19px;}
+  .medewerker{width:407px;border-radius:24px;}
+  .medewerker img{height:346px;}
+  .medewerker .tekst{padding:30px;gap:7px;}
+  .medewerker h3{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
+  .medewerker p{font-size:15px;}
+
+  /* Meer over Mirakel – 715 */
+  .meer-over{height:715px;padding:120px 90px 0;gap:36px;}
+  .teasers{gap:14px;}
+  .teaser{width:410px;border-radius:24px;}
+  .teaser>img{height:240px;}
+  .teaser .tekst{padding:30px;gap:11px;}
+  .teaser h3{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
+  .teaser p,.teaser a{font-size:15px;}
+}
+
+/* ================= BP1024 (Figma frame 38:3604) ================= */
+@media (min-width:896px) and (max-width:1231.98px){
+  .label.l14{font-size:14px;gap:7px;}
+  .label.l14 img{width:7.111px;height:14.933px;margin:2.333px 0;}
+  .kop60{font-size:40px;letter-spacing:-1.2px;}
+
+  /* Hero – 548 */
+  .over-hero{height:548px;}
+  .over-hero>.gloed:nth-child(1){left:563.2px !important;top:-51.2px !important;width:512px !important;height:327.68px !important;}
+  .over-hero>.gloed:nth-child(1)>div{inset:-34.94% -22.36% !important;}
+  .over-hero>.gloed:nth-child(2){left:-122.88px !important;top:153.6px !important;width:409.6px !important;height:286.72px !important;}
+  .over-hero .inhoud{top:94px;width:1024px;padding:40px 40px 0;gap:40px;}
+  .over-hero .tekst{gap:14px;}
+  .over-hero .kruimel{font-size:14px;}
+  .over-hero h1{font-size:46px;line-height:1.04;letter-spacing:-1.38px;}
+  .over-hero .verhaal{font-size:16px;}
+  .over-hero .noot{font-size:14px;}
+  .over-hero .beeld{width:380px;height:327.586px;}
+  .over-hero .beeld .hz-mask{-webkit-mask-image:url("../../img/about/hero-eb337.png");mask-image:url("../../img/about/hero-eb337.png");}
+
+  /* Cijfers – 208 */
+  .cijfers{height:208px;padding:68px 40px 0;}
+  .cijfers .rij{gap:24px;}
+  .feit{width:218px;padding:24px;border-radius:12px;gap:4px;}
+  .feit b{font-size:48px;letter-spacing:-1.92px;}
+  .feit span{font-size:14px;}
+
+  /* Team op kantoor – 662 */
+  .team{height:662px;padding:85px 40px 0;gap:26px;}
+  .team .lijst{gap:32px 16px;}
+  .persoon{width:176px;gap:7px;}
+  .persoon img{width:130.844px;height:130.844px;}
+  .persoon h3{font-size:16px;}
+  .persoon p{font-size:14px;}
+
+  /* Technische dienst – 563 */
+  .tech{height:563px;padding:85px 40px 0;gap:20px;}
+  .tech .kop{gap:10px;}
+  .tech .kop p{font-size:16px;}
+  .tech .lijst{gap:22px;}
+  .medewerker{width:300px;height:341.044px;border-radius:12px;}
+  .medewerker img{height:246.044px;}
+  .medewerker .tekst{padding:21px;gap:5px;}
+  .medewerker h3{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .medewerker p{font-size:14px;}
+
+  /* Meer over Mirakel – 541 (cards have a fixed height in Figma; the middle one clips its link) */
+  .meer-over{height:541px;padding:85px 40px 0;gap:26px;}
+  .teasers{gap:22px;}
+  .teaser{width:300px;height:342.667px;border-radius:12px;}
+  .teaser>img{height:170.667px;}
+  .teaser .tekst{padding:21px;gap:8px;}
+  .teaser h3{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .teaser p,.teaser a{font-size:14px;}
+}
+
+/* ================= BP768 (Figma frame 38:6966) ================= */
+@media (min-width:579px) and (max-width:895.98px){
+  .label.l14{font-size:14px;}
+  .label.l14 img{height:21px;margin:-.7px 0;}
+  .kop60{font-size:32px;letter-spacing:-.96px;}
+
+  /* Hero – 532 */
+  .over-hero{height:532px;}
+  .over-hero>.gloed:nth-child(1){left:214.5px !important;top:-19.5px !important;width:195px !important;height:124.8px !important;}
+  .over-hero>.gloed:nth-child(1)>div{inset:-35.26% -22.56% !important;}
+  .over-hero>.gloed:nth-child(2){left:-46.8px !important;top:58.5px !important;width:156px !important;height:109.2px !important;}
+  .over-hero>.gloed:nth-child(2)>div{inset:-34.8% -24.36% !important;}
+  .over-hero .inhoud{top:74.24px;width:768px;padding:24px 40px 0;gap:32px;align-items:flex-start;}
+  .over-hero .tekst{gap:13px;}
+  .over-hero .kruimel{font-size:14px;}
+  .over-hero h1{font-size:40px;letter-spacing:-1.2px;}
+  .over-hero .verhaal{font-size:16px;}
+  .over-hero .noot{font-size:14px;}
+  .over-hero .beeld{width:300px;height:257.143px;margin-top:75px;}
+  .over-hero .beeld .hz-mask{-webkit-mask-image:url("../../img/about/hero-4308c.png");mask-image:url("../../img/about/hero-4308c.png");}
+
+  /* Cijfers – 357 (2 x 2) */
+  .cijfers{height:357px;padding:58px 40px 0;}
+  .cijfers .rij{gap:24px;}
+  .feit{width:332px;padding:28px;border-radius:12px;}
+  .feit b{font-size:44px;letter-spacing:-1.76px;}
+  .feit span{font-size:15px;}
+
+  /* Team op kantoor – 631 */
+  .team{height:631px;padding:72px 40px 0;gap:24px;}
+  .team .lijst{gap:32px 12px;}
+  .persoon{width:128px;}
+  .persoon img{width:104px;height:104px;}
+  .persoon h3{font-size:15px;}
+  .persoon p{font-size:14px;}
+
+  /* Technische dienst – 407 (small horizontal cards; Figma breaks the words in the narrow text column) */
+  .tech{height:407px;padding:72px 40px 0;gap:19.2px;}
+  .tech .kop{gap:10px;}
+  .tech .kop p{font-size:16px;}
+  .tech .lijst{gap:16px;}
+  .medewerker{width:218.667px;height:208px;flex-direction:row;align-items:center;gap:16px;padding:28px;border-radius:12px;}
+  .medewerker img{width:96px;height:96px;flex:none;border-radius:12px;}
+  .medewerker .tekst{flex:1 0 0;min-width:1px;padding:0;gap:2px;overflow-wrap:anywhere;}
+  .medewerker h3{font-size:19px;line-height:1.3;letter-spacing:-.38px;}
+  .medewerker p{font-size:14px;line-height:1.4;}
+
+  /* Meer over Mirakel – 907 (stacked horizontal cards) */
+  .meer-over{height:907px;padding:72px 40px 0;gap:24px;}
+  .teasers{flex-direction:column;flex-wrap:nowrap;gap:16px;}
+  .teaser{width:100%;flex-direction:row;align-items:center;border-radius:12px;}
+  .teaser>img{width:240px;height:180px;flex:none;}
+  .teaser .tekst{flex:1 0 0;min-width:1px;padding:22px;gap:7px;}
+  .teaser h3{font-size:22px;line-height:1.3;letter-spacing:-.44px;}
+  .teaser p,.teaser a{font-size:15px;}
+}
+
+/* ================= BP390 (Figma frame 41:11541) ================= */
+@media (max-width:578.98px){
+  .label.l14{font-size:14px;}
+  .label.l14 img{height:21px;margin:-.7px 0;}
+  .kop60{font-size:32px;letter-spacing:-.96px;}
+
+  /* Hero – 856 (text above the photo) */
+  .over-hero{height:856px;}
+  .over-hero>.gloed:nth-child(1){left:214.5px !important;top:-19.5px !important;width:195px !important;height:124.8px !important;}
+  .over-hero>.gloed:nth-child(1)>div{inset:-35.26% -22.56% !important;}
+  .over-hero>.gloed:nth-child(2){left:-46.8px !important;top:58.5px !important;width:156px !important;height:109.2px !important;}
+  .over-hero>.gloed:nth-child(2)>div{inset:-34.8% -24.36% !important;}
+  .over-hero .inhoud{top:74.24px;width:390px;padding:24px 20px 0;gap:24px;flex-direction:column;}
+  .over-hero .tekst{flex:none;width:100%;gap:13px;}
+  .over-hero .kruimel{font-size:14px;}
+  /* Source Serif 4 runs ~5px wider than Figma's Source Serif Pro: give the h1 a little room so it wraps after "family" like the frame */
+  .over-hero h1{font-size:40px;letter-spacing:-1.2px;margin-right:-6px;}
+  .over-hero .verhaal{font-size:16px;}
+  .over-hero .noot{font-size:14px;}
+  .over-hero .beeld{width:350px;height:300px;}
+  .over-hero .beeld .hz-mask{-webkit-mask-image:url("../../img/about/hero-5e7be.png");mask-image:url("../../img/about/hero-5e7be.png");}
+
+  /* Cijfers – 361 (2 x 2) */
+  .cijfers{height:361px;padding:58px 20px 0;}
+  .cijfers .rij{gap:10px;}
+  .feit{width:170px;padding:22px;border-radius:20px;}
+  .feit b{font-size:44px;letter-spacing:-1.76px;}
+  .feit span{font-size:15px;}
+
+  /* Team op kantoor – 1084 (3 per row; Figma breaks long words) */
+  .team{height:1084px;padding:72px 20px 0;gap:24px;}
+  .team .lijst{gap:13px 6px;}
+  .persoon{width:112px;}
+  .persoon img{width:104px;height:104px;}
+  .persoon h3{font-size:15px;}
+  .persoon p{font-size:14px;overflow-wrap:anywhere;}
+
+  /* Technische dienst – 611 (full-width horizontal cards) */
+  .tech{height:611px;padding:72px 20px 0;gap:19.2px;}
+  .tech .kop{gap:10px;}
+  .tech .kop p{font-size:16px;}
+  .tech .lijst{gap:13px;}
+  .medewerker{width:350px;flex-direction:row;align-items:center;gap:16px;padding:12px;border-radius:20px;}
+  .medewerker img{width:96px;height:96px;flex:none;border-radius:14px;}
+  .medewerker .tekst{flex:1 0 0;min-width:1px;padding:0;gap:2px;}
+  .medewerker h3{font-size:19px;line-height:1.15;letter-spacing:-.38px;}
+  .medewerker p{font-size:14px;line-height:1.4;}
+
+  /* Meer over Mirakel – 1283 (stacked cards) */
+  .meer-over{height:1283px;padding:72px 20px 0;gap:24px;}
+  .teasers{gap:10px;}
+  .teaser{width:350px;border-radius:20px;}
+  .teaser>img{height:200px;}
+  .teaser .tekst{padding:22px;gap:7px;}
+  .teaser h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
+  .teaser p,.teaser a{font-size:15px;}
+}

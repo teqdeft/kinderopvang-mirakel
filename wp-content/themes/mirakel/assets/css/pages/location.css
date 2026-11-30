@@ -1,0 +1,519 @@
+/* ---- location-bovenkerkerweg.html: page styles ---- */
+
+  /* Location page (Bovenkerkerweg) only; shared styles live in css/mirakel.css */
+
+  /* ---------- Shared bits on this page ---------- */
+  .loc .label{line-height:1.4;}
+  .loc .label img{height:21px;}
+  .kop60{font:400 60px/1.02 var(--serif);letter-spacing:-1.8px;color:var(--navy);}
+  .kop60 span{color:var(--soft);letter-spacing:-.48px;}
+  .tag{display:inline-flex;padding:4px 12px;border-radius:999px;background:var(--navy);color:#fff;font:600 13px/1.4 var(--sans);white-space:nowrap;}
+  .tag.blauw{background:var(--blue);}
+  .tags{display:flex;gap:8px;}
+  .kaart{background:#fff;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;}
+  .kaart>img{width:100%;object-fit:cover;flex:none;}
+  .kaart .tekst{padding:36px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;}
+  .kaart h3{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+  .kaart .tekst>p{font:400 16px/1.6 var(--sans);color:var(--ink);}
+
+  /* ---------- Hero ---------- */
+  .lhero{height:1068.81px;background:linear-gradient(to bottom,#fbf8f3 0%,#f7f2ea 60%,#eef2fa 100%);padding:215.81px 120px 0;}
+  .lhero .inhoud{position:relative;display:flex;gap:80px;align-items:center;}
+  .lhero .tekst{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
+  .kruimel{font:400 14px/1.6 var(--sans);color:var(--muted);white-space:pre-wrap;}
+  .kruimel a:hover{text-decoration:underline;}
+  .lhero h1{font:400 84px/1 var(--serif);letter-spacing:-2.52px;color:var(--navy);width:100%;}
+  .lhero h1 span{color:var(--soft);}
+  .contact-blok{width:100%;display:flex;flex-direction:column;gap:6px;font-style:normal;}
+  .contact-blok .adres{font:500 18px/1.5 var(--sans);color:var(--navy);}
+  .punten{display:flex;flex-direction:column;gap:6px;}
+  .punten li{display:flex;gap:10px;align-items:flex-start;font:400 18px/1.5 var(--sans);color:var(--ink);white-space:pre-wrap;}
+  .punten li img{width:7px;height:27px;flex:none;}
+  .punten a:hover{text-decoration:underline;}
+  .beschikbaar{width:100%;background:rgba(255,255,255,.7);border-radius:19.6px;padding:29px;display:flex;flex-direction:column;gap:6px;font-size:15px;}
+  .beschikbaar h2{font:600 15px/1.4 var(--sans);color:var(--navy);}
+  .beschikbaar p{font:400 15px/1.6 var(--sans);color:var(--ink);}
+  .beeld{width:773px;flex:none;display:flex;flex-direction:column;gap:19.2px;}
+  .beeld .groot{width:773px;height:384px;border-radius:33.6px;object-fit:cover;}
+  .galerij{display:flex;gap:19px;}
+  .galerij img{flex:1 0 0;min-width:0;height:186px;border-radius:22.4px;object-fit:cover;}
+
+  /* ---------- Section rhythm (label, heading, content) ---------- */
+  .ritme{padding:150px 120px 0;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
+
+  /* ---------- Opvang op deze locatie ---------- */
+  .opvang-loc{height:957.4px;}
+  .ankers{display:flex;gap:32px;width:1680px;}
+  .ankers .kaart{width:824px;}
+  .ankers .kaart>img{height:300px;}
+  .chips2{display:flex;flex-wrap:wrap;gap:8px;}
+  .chips2 li{border:1.2px solid var(--navy);border-radius:999px;padding:7px 14px;font:500 14px/1.4 var(--sans);color:var(--navy);white-space:nowrap;}
+  .noot{font:400 13px/1.6 var(--sans);color:var(--muted);}
+
+  /* ---------- Team ---------- */
+  .team{height:888px;}
+  .leiding{width:1680px;display:flex;gap:96px;align-items:center;justify-content:center;}
+  .leiding .boog{width:440px;height:560px;flex:none;}
+  .quotes{width:820px;display:flex;flex-direction:column;gap:40px;}
+  .quotes figure{display:flex;flex-direction:column;gap:12px;}
+  .quotes blockquote{font:italic 400 27px/1.3 var(--serif);letter-spacing:-.27px;color:var(--navy);}
+  .quotes figcaption{display:flex;flex-direction:column;gap:2px;}
+  .quotes figcaption b{font:600 20px/1.3 var(--display);color:var(--navy);}
+  .quotes figcaption span{font:400 15px/1.4 var(--sans);color:var(--muted);}
+  .quotes hr{border:0;height:1px;background:#e3dacb;margin:0;}
+  .quotes .assistent{font:400 16px/1.5 var(--sans);color:var(--ink);}
+
+  /* ---------- Praktisch ---------- */
+  .praktisch{height:740px;}
+  .info{display:flex;gap:19px;align-items:flex-start;width:1680px;}
+  .info .kaart{width:547px;padding:36px;gap:16px;}
+  .info h3{font:600 26px/1.15 var(--display);letter-spacing:-.52px;color:var(--navy);white-space:nowrap;}
+  .info .kopje{display:flex;gap:10px;align-items:center;}
+  .info ul{display:flex;flex-direction:column;gap:10px;}
+  .info li{display:flex;gap:12px;align-items:flex-start;font:400 18px/1.55 var(--sans);color:var(--ink);}
+  .info li img{width:8px;height:27.9px;flex:none;}
+
+  /* ---------- Kaart en rondleiding ---------- */
+  .route{height:908.4px;padding:150px 120px 0;}
+  .route .rij{display:flex;gap:48px;align-items:flex-start;width:1680px;}
+  .route .links{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:19.2px;align-items:flex-start;}
+  .plattegrond{position:relative;width:100%;height:520px;background:var(--navy-deep);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;}
+  .plattegrond .lijn{position:absolute;top:0;width:2px;height:520px;background:rgba(255,255,255,.05);}
+  .plattegrond .speld{width:18px;height:18px;border-radius:4px;background:var(--yellow);}
+  .plattegrond b{font:600 24px/1.1 var(--display);color:#fff;white-space:nowrap;}
+  .plattegrond span{font:400 15px/1.6 var(--sans);color:#8e9ad6;white-space:nowrap;}
+  .aanvraag{width:706px;flex:none;background:#fff;border-radius:28px;padding:43.2px;min-height:758.4px;}
+  .aanvraag form{display:flex;flex-direction:column;gap:19px;}
+  .aanvraag h2{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+  .aanvraag .uitleg{font:400 16px/1.6 var(--sans);color:var(--ink);}
+  .veld{display:flex;flex-direction:column;gap:8px;}
+  .aanvraag form[hidden]{display:none;}
+  .veld .regel{display:flex;justify-content:space-between;align-items:center;gap:16px;height:21px;}
+  .veld label{font:500 15px/1.4 var(--sans);color:var(--navy);}
+  .veld .fout{font:500 13px/1.4 var(--sans);color:#d62f39;}
+  .veld input{height:56px;width:100%;padding:0 18px;border:1.2px solid #e3dacb;border-radius:7px;background:#fff;font:400 15px/1.4 var(--sans);color:var(--ink);outline:none;}
+  .veld input::placeholder{color:#9a9db0;opacity:1;}
+  .veld input:focus{border-color:var(--navy);box-shadow:0 0 0 3px rgba(19,35,123,.12);}
+  .veld input[readonly]{background:#dce6f5;font-weight:500;color:var(--navy);}
+  .veld input[aria-invalid="true"]{border-color:#d62f39;}
+  .knoprij{display:flex;justify-content:flex-end;}
+  button.knop{border:0;padding:0;background:none;cursor:pointer;}
+  .gelukt{display:flex;flex-direction:column;gap:16px;align-items:flex-start;}
+  .gelukt[hidden]{display:none;}
+  .gelukt .vink{width:56px;height:56px;border-radius:16px;background:var(--yellow);display:flex;align-items:center;justify-content:center;}
+  .gelukt p{font:400 16px/1.6 var(--sans);color:var(--ink);}
+
+  /* ---------- Andere locaties ---------- */
+  .andere{height:964px;}
+  .andere .rij{display:flex;gap:19px;width:1680px;}
+  .andere .kaart{width:547px;}
+  .andere .kaart>img{height:240px;}
+
+
+/* ---- css/pages/location.css: breakpoints ---- */
+/* Location page (Bovenkerkerweg): responsive overrides per Figma breakpoint frame.
+   Base (1920) styles live in the page's inline <style>; each block below matches one Figma frame 1:1.
+   Shared parts (ticker, header, footer) are styled in css/mirakel.css and are not touched here. */
+
+/* All canvases: js/mirakel.js wraps the arch photo in a mask span with an inline size taken at load;
+   keep that wrapper the size of the photo when the canvas changes after load. */
+.leiding .hz-mask{width:440px!important;height:560px!important;}
+/* Hero contact heading only exists in the 768 and 390 frames (contact block becomes a card there). */
+.contact-kop{display:none;}
+
+/* =====================================================================
+   BP1440 – Figma frame 41:3549
+   ===================================================================== */
+@media (min-width:1232px) and (max-width:1679.98px){
+  /* Shared bits */
+  .loc .label{font-size:14px;}
+  .loc .label img{height:19.6px;object-fit:cover;}
+  .kop60{font-size:48px;letter-spacing:-1.44px;}
+  .tag{font-size:12px;}
+  .kaart{border-radius:24px;}
+  .kaart .tekst{padding:30px;gap:11px;}
+  .kaart h3{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
+  .kaart .tekst>p{font-size:15px;}
+
+  /* Hero */
+  .lhero{height:931px;padding:195.81px 90px 0;}
+  .lhero>.gloed:nth-child(1){left:792px!important;top:-72px!important;width:720px!important;height:460.8px!important;}
+  .lhero>.gloed:nth-child(1)>div{inset:-34.94% -22.36%!important;}
+  .lhero>.gloed:nth-child(2){left:-172.8px!important;top:216px!important;width:576px!important;height:403.2px!important;}
+  .lhero .inhoud{gap:60px;}
+  .lhero .tekst{gap:19px;}
+  .kruimel{font-size:13px;}
+  .lhero h1{font-size:66px;letter-spacing:-1.98px;}
+  .contact-blok .adres{font-size:17px;}
+  .punten li{font-size:17px;}
+  .punten li img{height:25.5px;object-fit:cover;}
+  .beschikbaar{border-radius:16.8px;padding:24px;}
+  .beschikbaar h2,.beschikbaar p{font-size:14px;}
+  .beeld{width:580px;gap:14.4px;}
+  .beeld .groot{width:580px;height:310px;border-radius:28.8px;}
+  .galerij{gap:14px;}
+  .galerij img{height:150px;border-radius:19.2px;}
+
+  /* Section rhythm */
+  .ritme{padding:120px 90px 0;gap:36px;}
+
+  /* Opvang op deze locatie */
+  .opvang-loc{height:810px;}
+  .ankers{width:1260px;gap:24px;}
+  .ankers .kaart{width:618px;}
+  .ankers .kaart>img{height:240px;}
+  .chips2 li{font-size:13px;}
+  .noot{font-size:12px;}
+
+  /* Team */
+  .team{height:721px;}
+  .leiding{width:1260px;gap:72px;}
+  .leiding .boog{width:360px;height:460px;}
+  .leiding .hz-mask{width:360px!important;height:460px!important;}
+  .quotes{width:640px;gap:32px;}
+  .quotes blockquote{font-size:23px;letter-spacing:-.23px;}
+  .quotes figcaption b{font-size:19px;}
+  .quotes figcaption span{font-size:14px;}
+  .quotes .assistent{font-size:15px;}
+
+  /* Praktisch */
+  .praktisch{height:638px;}
+  .info{width:1260px;gap:14px;}
+  .info .kaart{width:410px;padding:30px;gap:12px;}
+  .info h3{font-size:22px;letter-spacing:-.44px;}
+  .info li{font-size:17px;}
+  .info li img{height:26.3px;object-fit:cover;}
+
+  /* Kaart en rondleiding */
+  .route{height:auto;min-height:844px;padding:120px 90px 0;}
+  .route .rij{width:1260px;gap:36px;}
+  .route .links{gap:14.4px;}
+  .plattegrond{border-radius:24px;}
+  .plattegrond .lijn:nth-child(1){left:157.5px!important;}
+  .plattegrond .lijn:nth-child(2){left:315px!important;}
+  .plattegrond .lijn:nth-child(3){left:472.5px!important;}
+  .plattegrond .lijn:nth-child(4){left:630px!important;}
+  .plattegrond b{font-size:20.8px;}
+  .plattegrond span{font-size:14px;}
+  .aanvraag{width:529px;padding:36px;border-radius:24px;min-height:724px;}
+  .aanvraag form{gap:14px;}
+  .aanvraag h2{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
+  .aanvraag .uitleg{font-size:15px;}
+  .veld .regel{height:auto;min-height:19.6px;flex-wrap:wrap;row-gap:2px;} /* long error messages wrap under the label instead of overlapping the input */
+  .veld label{font-size:14px;}
+  .veld input{font-size:14px;}
+  .gelukt p{font-size:15px;}
+
+  /* Andere locaties */
+  .andere{height:793px;padding-bottom:120px;}
+  .andere .rij{width:1260px;gap:14px;}
+  .andere .kaart{width:410px;}
+  .andere .kaart>img{height:192px;}
+}
+
+/* =====================================================================
+   BP1024 – Figma frame 38:2477
+   ===================================================================== */
+@media (min-width:896px) and (max-width:1231.98px){
+  /* Shared bits */
+  .loc .label{font-size:14px;gap:7px;}
+  .loc .label img{width:7.111px;height:19.6px;object-fit:contain;}
+  .kop60{font-size:40px;letter-spacing:-1.2px;}
+  .tag{font-size:14px;padding:3px 9px;}
+  .tags{gap:6px;}
+  .kaart{border-radius:12px;}
+  .kaart .tekst{padding:21px;gap:8px;}
+  .kaart h3{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .kaart .tekst>p{font-size:14px;}
+
+  /* Hero */
+  .lhero{height:790px;padding:134px 40px 0;}
+  .lhero>.gloed:nth-child(1){left:563.2px!important;top:-51.2px!important;width:512px!important;height:327.68px!important;}
+  .lhero>.gloed:nth-child(2){left:-122.88px!important;top:153.6px!important;width:409.6px!important;height:286.72px!important;}
+  .lhero .inhoud{gap:40px;align-items:flex-start;}
+  .lhero .tekst{gap:14px;}
+  .kruimel{font-size:14px;}
+  .lhero h1{font-size:46px;line-height:1.04;letter-spacing:-1.38px;}
+  .contact-blok{gap:4px;}
+  .contact-blok .adres{font-size:16px;}
+  .punten{gap:5px;}
+  .punten li{gap:8px;font-size:16px;}
+  .punten li img{width:6px;height:24px;object-fit:contain;}
+  .beschikbaar{border-radius:12px;padding:32px;gap:4px;}
+  .beschikbaar h2,.beschikbaar p{font-size:14px;}
+  .lhero .tekst>.knop{height:48px;margin-top:22px;} /* 14px gap + 8px "Ruimte" spacer */
+  .lhero .tekst>.knop .blok{font-size:15px;}
+  .lhero .tekst>.knop .snede-pijl{width:54px;}
+  .beeld{width:380px;gap:10px;padding-top:84px;}
+  .beeld .groot{width:380px;height:253px;border-radius:12px;}
+  .galerij{gap:9.213px;}
+  .galerij img{height:98.276px;border-radius:12px;}
+
+  /* Section rhythm */
+  .ritme{padding:85px 40px 0;gap:26px;}
+
+  /* Opvang op deze locatie */
+  .opvang-loc{height:632px;}
+  .ankers{width:944px;gap:24px;}
+  .ankers .kaart{width:460px;height:386.373px;}
+  .ankers .kaart>img{height:170.667px;}
+  .chips2{gap:6px;}
+  .chips2 li{border-width:.853px;padding:5px 10px;font-size:14px;}
+  .noot{font-size:14px;}
+
+  /* Team */
+  .team{height:680px;}
+  .leiding{width:944px;gap:51px;}
+  .leiding .boog{width:358.4px;height:457.956px;}
+  .leiding .hz-mask{width:358.4px!important;height:457.956px!important;}
+  .quotes{width:455.111px;gap:35px;}
+  .quotes figure{gap:9px;}
+  .quotes blockquote{font-size:22px;letter-spacing:-.22px;}
+  .quotes figcaption{gap:1px;}
+  .quotes figcaption b{font-size:18px;}
+  .quotes figcaption span{font-size:14px;}
+  .quotes hr{height:.711px;}
+  .quotes .assistent{font-size:14px;}
+
+  /* Praktisch: two cards side by side, schools card full width with a three-column list */
+  .praktisch{height:648px;}
+  .info{width:944px;gap:24px;flex-wrap:wrap;}
+  .info .kaart{width:460px;height:238px;padding:32px;gap:12px;border-radius:12px;}
+  .info .kaart:nth-child(3){width:944px;height:auto;}
+  .info h3{font-size:21px;line-height:1.3;letter-spacing:-.42px;}
+  .info .kopje{gap:7px;}
+  .info ul{gap:5px;}
+  .info .kaart:nth-child(3) ul{flex-direction:row;flex-wrap:wrap;gap:5px 24px;}
+  .info .kaart:nth-child(3) li{width:277.333px;}
+  .info li{gap:6px;font-size:16px;}
+  .info li img{width:6px;height:24.8px;object-fit:contain;}
+
+  /* Kaart en rondleiding */
+  .route{height:auto;min-height:693px;padding:85px 40px 0;}
+  .route .rij{width:944px;gap:26px;}
+  .route .links{gap:10px;}
+  .plattegrond{height:369.778px;border-radius:12px;gap:7px;}
+  .plattegrond .lijn{width:1.422px;height:369.778px;}
+  .plattegrond .lijn:nth-child(1){left:112px!important;}
+  .plattegrond .lijn:nth-child(2){left:224px!important;}
+  .plattegrond .lijn:nth-child(3){left:336px!important;}
+  .plattegrond .lijn:nth-child(4){left:448px!important;}
+  .plattegrond .speld{width:12.8px;height:12.8px;border-radius:2.844px;}
+  .plattegrond b{font-size:20px;line-height:1.3;}
+  .plattegrond span{font-size:14px;}
+  .aanvraag{width:376.178px;padding:26px;border-radius:12px;min-height:608px;}
+  .aanvraag form{gap:10px;}
+  .aanvraag h2{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
+  .aanvraag .uitleg{font-size:14px;}
+  .veld{gap:6px;}
+  .veld .regel{height:auto;min-height:19.6px;flex-wrap:wrap;row-gap:2px;} /* long error messages wrap under the label instead of overlapping the input */
+  .veld label{font-size:14px;}
+  .veld input{height:44px;padding:0 13px;border-width:.853px;font-size:14px;}
+  .veld:nth-last-child(2) input{height:61.707px;padding:10px 13px 32.107px;}
+  .knoprij .knop{width:100%;height:48px;}
+  .knoprij .knop .blok{flex:1;justify-content:center;font-size:15px;}
+  .knoprij .knop .snede-pijl{width:54px;}
+  .gelukt p{font-size:14px;}
+
+  /* Andere locaties: three columns */
+  .andere{height:608px;padding-bottom:85px;}
+  .andere .rij{width:944px;gap:22px;}
+  .andere .kaart{width:300px;height:324.533px;}
+  .andere .kaart>img{height:136.533px;}
+}
+
+/* =====================================================================
+   BP768 – Figma frame 38:5950
+   ===================================================================== */
+@media (min-width:579px) and (max-width:895.98px){
+  /* Shared bits */
+  .loc .label{font-size:14px;}
+  .loc .label img{height:19.6px;object-fit:cover;}
+  .kop60{font-size:32px;letter-spacing:-.96px;}
+  .tag{font-size:14px;}
+  .kaart{border-radius:12px;}
+  .kaart .tekst{padding:22px;gap:7px;}
+  .kaart h3{font-size:22px;line-height:1.3;letter-spacing:-.44px;}
+  .kaart .tekst>p{font-size:15px;}
+
+  /* Hero: contact becomes a card, availability moves under the photos (right column) */
+  .lhero{height:817.24px;padding:98.24px 40px 0;}
+  .lhero>.gloed:nth-child(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
+  .lhero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
+  .lhero .inhoud{gap:32px;align-items:flex-start;}
+  .lhero .tekst{gap:13px;height:663px;}
+  .kruimel{font-size:14px;}
+  .lhero h1{font-size:40px;letter-spacing:-1.2px;}
+  .contact-blok{background:#fff;border-radius:12px;padding:32px;gap:6px;}
+  .contact-kop{display:block;font:600 17px/1.3 var(--display);color:var(--navy);}
+  .contact-blok .adres{font-size:16px;}
+  .punten{gap:5px;}
+  .punten li{gap:8px;font-size:16px;}
+  .punten li img{width:6px;height:24px;object-fit:contain;}
+  .lhero .tekst>.knop{height:48px;margin-top:auto;}
+  .lhero .tekst>.knop .blok{font-size:15px;}
+  .lhero .tekst>.knop .snede-pijl{width:54px;}
+  .beschikbaar{position:absolute;left:388px;top:479px;width:300px;border-radius:12px;padding:32px;gap:6px;}
+  .beschikbaar h2,.beschikbaar p{font-size:14px;}
+  .beeld{width:300px;gap:16px;padding-top:83px;}
+  .beeld .groot{width:300px;height:300px;border-radius:12px;}
+  .galerij{gap:10px;}
+  .galerij img{height:64px;border-radius:12px;}
+
+  /* Section rhythm */
+  .ritme{padding:72px 40px 0;gap:24px;}
+
+  /* Opvang op deze locatie */
+  .opvang-loc{height:742px;}
+  .ankers{width:688px;gap:24px;}
+  .ankers .kaart{width:332px;height:522.8px;}
+  .ankers .kaart>img{height:200px;}
+  .chips2 li{font-size:14px;}
+  .noot{font-size:14px;}
+
+  /* Team */
+  .team{height:617px;}
+  .leiding{width:688px;gap:40px;justify-content:flex-start;}
+  .leiding .boog{width:280px;height:355.385px;}
+  .leiding .hz-mask{width:280px!important;height:355.385px!important;}
+  .quotes{width:auto;flex:1 0 0;min-width:0;gap:24px;}
+  .quotes blockquote{font-size:20px;letter-spacing:-.2px;}
+  .quotes figcaption b{font-size:18px;}
+  .quotes figcaption span{font-size:14px;}
+  .quotes .assistent{font-size:15px;}
+
+  /* Praktisch: two cards side by side, schools card full width with a two-column list */
+  .praktisch{height:686px;}
+  .info{width:688px;gap:24px;flex-wrap:wrap;}
+  .info .kaart{width:332px;height:278px;padding:28px;gap:12px;border-radius:12px;}
+  .info .kaart:nth-child(3){width:688px;height:auto;}
+  .info h3{font-size:19px;line-height:1.3;letter-spacing:-.38px;}
+  .info ul{gap:5px;}
+  .info .kaart:nth-child(3) ul{flex-direction:row;flex-wrap:wrap;gap:5px 24px;}
+  .info .kaart:nth-child(3) li{width:304px;}
+  .info li{gap:6px;font-size:16px;}
+  .info li img{height:24.8px;object-fit:cover;}
+
+  /* Kaart en rondleiding: map above the form */
+  .route{height:auto;min-height:1043px;padding:72px 40px 0;}
+  .route .rij{width:688px;flex-direction:column;gap:24px;}
+  .route .links{flex:none;width:100%;gap:9.6px;}
+  .plattegrond{height:280px;border-radius:12px;background:repeating-linear-gradient(90deg,transparent 0 41.75px,rgba(255,255,255,.05) 41.75px 43.75px) 2px 0/306.25px 100% no-repeat var(--navy-deep);}
+  .plattegrond .lijn{display:none;}
+  .plattegrond b{font-size:17.6px;}
+  .plattegrond span{font-size:14px;}
+  .aanvraag{width:100%;padding:32px;border-radius:12px;min-height:595px;}
+  .aanvraag form{gap:10px;}
+  .aanvraag h2{font-size:22px;line-height:1.3;letter-spacing:-.44px;}
+  .aanvraag .uitleg{font-size:15px;}
+  .veld .regel{height:auto;min-height:19.6px;flex-wrap:wrap;row-gap:2px;} /* long error messages wrap under the label instead of overlapping the input */
+  .veld label{font-size:14px;}
+  .veld input{height:44px;font-size:14px;}
+  .knoprij .knop{height:48px;}
+  .knoprij .knop .blok{font-size:15px;}
+  .knoprij .knop .snede-pijl{width:54px;}
+  .gelukt p{font-size:15px;}
+
+  /* Andere locaties: stacked horizontal cards (as in the 768 frame) */
+  .andere{height:969px;padding-bottom:72px;}
+  .andere .rij{width:688px;flex-direction:column;gap:16px;}
+  .andere .kaart{width:688px;flex-direction:row;align-items:center;}
+  .andere .kaart>img{width:240px;height:180px;}
+  .andere .kaart .tekst{flex:1 0 0;min-width:0;}
+}
+
+/* =====================================================================
+   BP390 – Figma frame 41:10549
+   ===================================================================== */
+@media (max-width:578.98px){
+  /* Shared bits */
+  .loc .label{font-size:14px;}
+  .loc .label img{height:19.6px;object-fit:cover;}
+  .kop60{font-size:32px;letter-spacing:-.96px;}
+  .tag{font-size:14px;}
+  .kaart{border-radius:20px;}
+  .kaart .tekst{padding:22px;gap:7px;}
+  .kaart h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
+  .kaart .tekst>p{font-size:15px;}
+
+  /* Hero: one column; order text, availability, button, photo, contact card, gallery */
+  .lhero{height:1081.44px;padding:98.24px 20px 0;}
+  .lhero>.gloed:nth-child(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
+  .lhero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
+  .lhero .inhoud{flex-direction:column;align-items:flex-start;gap:13px;}
+  .lhero .tekst,.beeld{display:contents;}
+  .kruimel{order:1;font-size:14px;}
+  .lhero .tags{order:2;}
+  .lhero h1{order:3;font-size:40px;letter-spacing:-1.2px;}
+  .beschikbaar{order:4;border-radius:14px;padding:18px;}
+  .beschikbaar h2,.beschikbaar p{font-size:14px;}
+  .lhero .tekst>.knop{order:5;height:48px;}
+  .lhero .tekst>.knop .blok{font-size:15px;}
+  .lhero .tekst>.knop .snede-pijl{width:54px;}
+  .beeld .groot{order:6;width:100%;height:186px;border-radius:24px;margin-top:11px;}
+  .contact-blok{order:7;background:#fff;border-radius:20px;padding:22px;gap:6px;margin-top:-3.4px;}
+  .contact-kop{display:block;font:600 17px/1.3 var(--display);color:var(--navy);}
+  .contact-blok .adres{font-size:16px;}
+  .punten{gap:5px;}
+  .punten li{gap:8px;font-size:16px;}
+  .punten li img{width:6px;height:24px;object-fit:contain;}
+  .galerij{order:8;width:100%;gap:10px;margin-top:-3.4px;}
+  .galerij img{height:90px;border-radius:16px;}
+
+  /* Section rhythm */
+  .ritme{padding:72px 20px 0;gap:24px;}
+
+  /* Opvang op deze locatie: stacked cards */
+  .opvang-loc{height:1295px;}
+  .ankers{width:350px;flex-direction:column;gap:16px;}
+  .ankers .kaart{width:350px;}
+  .ankers .kaart>img{height:200px;}
+  .chips2 li{font-size:14px;}
+  .noot{font-size:14px;}
+
+  /* Team: photo above the quotes */
+  .team{height:1004px;}
+  .leiding{width:350px;flex-direction:column;gap:24px;}
+  .leiding .boog{width:260px;height:330px;}
+  .leiding .hz-mask{width:260px!important;height:330px!important;}
+  .quotes{width:100%;gap:24px;}
+  .quotes blockquote{font-size:20px;letter-spacing:-.2px;}
+  .quotes figcaption b{font-size:18px;}
+  .quotes figcaption span{font-size:14px;}
+  .quotes .assistent{font-size:15px;}
+
+  /* Praktisch: stacked cards */
+  .praktisch{height:984px;}
+  .info{width:350px;flex-direction:column;gap:10px;}
+  .info .kaart{width:350px;padding:22px;gap:8px;border-radius:20px;}
+  .info h3{font-size:19px;letter-spacing:-.38px;}
+  .info ul{gap:5px;}
+  .info li{font-size:16px;}
+  .info li img{height:24.8px;object-fit:cover;}
+
+  /* Kaart en rondleiding: map above the form, full-width submit */
+  .route{height:auto;min-height:1112px;padding:72px 20px 0;}
+  .route .rij{width:350px;flex-direction:column;gap:24px;}
+  .route .links{flex:none;width:100%;gap:9.6px;}
+  .plattegrond{height:280px;border-radius:20px;background:repeating-linear-gradient(90deg,transparent 0 41.75px,rgba(255,255,255,.05) 41.75px 43.75px) 2px 0/306.25px 100% no-repeat var(--navy-deep);}
+  .plattegrond .lijn{display:none;}
+  .plattegrond b{font-size:17.6px;}
+  .plattegrond span{font-size:14px;}
+  .aanvraag{width:100%;padding:26.4px;border-radius:20px;min-height:663.8px;}
+  .aanvraag form{gap:10px;}
+  .aanvraag h2{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
+  .aanvraag .uitleg{font-size:15px;}
+  .veld .regel{height:auto;min-height:19.6px;flex-wrap:wrap;row-gap:2px;} /* long error messages wrap under the label instead of overlapping the input */
+  .veld label{font-size:14px;}
+  .veld input{font-size:14px;}
+  .knoprij .knop{width:100%;height:48px;}
+  .knoprij .knop .blok{flex:1;justify-content:center;font-size:15px;}
+  .knoprij .knop .snede-pijl{width:54px;}
+  .gelukt p{font-size:15px;}
+
+  /* Andere locaties: stacked cards */
+  .andere{height:1263px;padding-bottom:20px;}
+  .andere .rij{width:350px;flex-direction:column;gap:10px;}
+  .andere .kaart{width:350px;height:350px;}
+  .andere .kaart>img{height:160px;}
+}

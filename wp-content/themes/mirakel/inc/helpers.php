@@ -1,0 +1,107 @@
+<?php
+/**
+ * Helpers used by the templates: page lookup, links between pages, asset URLs, rendering.
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+/**
+ * Key of the Mirakel page being shown ("home", "daycare", ...), or '' for anything else.
+ */
+function mirakel_current_key() {
+	if ( is_front_page() ) {
+		return 'home';
+	}
+	if ( is_page() ) {
+		$template = get_page_template_slug();
+		foreach ( mirakel_templates() as $key => $page ) {
+			if ( $page['template'] && $template === $page['template'] ) {
+				return $key;
+			}
+		}
+	}
+	return '';
+}
+
+/**
+ * The WordPress page that uses a Mirakel template, or null.
+ */
+function mirakel_find_page( $key ) {
+	if ( 'home' === $key ) {
+		$id = (int) get_option( 'page_on_front' );
+		return $id ? get_post( $id ) : null;
+	}
+	$pages = mirakel_templates();
+	if ( empty( $pages[ $key ]['template'] ) ) {
+		return null;
+	}
+	$found = get_pages(
+		array(
+			'meta_key'    => '_wp_page_template',
+			'meta_value'  => $pages[ $key ]['template'],
+			'number'      => 1,
+			'post_status' => 'publish,draft,private',
+		)
+	);
+	return $found ? $found[0] : null;
+}
+
+/**
+ * URL of a Mirakel page by key, optionally with a #fragment. Follows the page, not its slug.
+ */
+function mirakel_url( $key, $fragment = '' ) {
+	$url = home_url( '/' );
+	if ( 'home' !== $key ) {
+		$page  = mirakel_find_page( $key );
+		$pages = mirakel_templates();
+		if ( $page ) {
+			$url = get_permalink( $page );
+		} elseif ( isset( $pages[ $key ] ) ) {
+			$url = home_url( '/' . $pages[ $key ]['slug'] . '/' );
+		}
+	}
+	return $fragment ? $url . '#' . $fragment : $url;
+}
+
+/**
+ * Prints aria-current="page" when one of $keys is the page being shown (header nav).
+ */
+function mirakel_current( $keys ) {
+	if ( in_array( mirakel_current_key(), (array) $keys, true ) ) {
+		echo ' aria-current="page"';
+	}
+}
+
+/**
+ * URL of a file in the theme's assets folder, e.g. mirakel_asset( 'img/home/hero.jpg' ).
+ */
+function mirakel_asset( $path ) {
+	return MIRAKEL_URI . '/assets/' . ltrim( $path, '/' );
+}
+
+/**
+ * Class attribute of the .page wrapper (some pages add their own class, e.g. "page loc").
+ */
+function mirakel_page_class() {
+	$key   = mirakel_current_key();
+	$pages = mirakel_templates();
+	$extra = ( $key && ! empty( $pages[ $key ]['page_class'] ) ) ? ' ' . $pages[ $key ]['page_class'] : '';
+	return 'page' . $extra;
+}
+
+/**
+ * Prints the content of a page: templates/<key>.php.
+ */
+function mirakel_render( $key ) {
+	$file = MIRAKEL_DIR . '/templates/' . sanitize_file_name( $key ) . '.php';
+	if ( file_exists( $file ) ) {
+		include $file;
+	}
+}
+
+/**
+ * Prints a site-wide part: templates/site-header.php, templates/site-footer.php.
+ */
+function mirakel_render_site_part( $name ) {
+	mirakel_render( $name );
+}

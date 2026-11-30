@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="54" height="48" viewBox="0 0 54 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Pijltegel" clip-path="url(#clip0_0_64)">
+<path id="Vector" d="M12 0H47C51.667 0 54 2.333 54 7V41C54 45.667 51.667 48 47 48H0L12 0Z" fill="#FFEB67"/>
+<g id="Icoon">
+<path id="Vector_2" d="M26.75 24H37.25M32.75 28.5L37.25 24L32.75 19.5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#13237B"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_64">
+<rect width="54" height="48" fill="white"/>
+</clipPath>
+</defs>
+</svg>
