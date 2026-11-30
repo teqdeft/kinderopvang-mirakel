@@ -11,7 +11,7 @@ get_header();
         single_post_title();
     } elseif ( is_search() ) {
         /* translators: %s: search query */
-        printf( esc_html__( 'Search: %s', 'mirakel' ), esc_html( get_search_query() ) );
+        printf( esc_html__( 'Zoeken: %s', 'mirakel' ), esc_html( get_search_query() ) );
     } else {
         the_archive_title();
     }
@@ -30,7 +30,7 @@ get_header();
         }
         the_posts_pagination();
     } else {
-        echo '<p>' . esc_html__( 'Nothing found.', 'mirakel' ) . '</p>';
+        echo '<p>' . esc_html__( 'Niets gevonden.', 'mirakel' ) . '</p>';
     }
     ?>
   </div>

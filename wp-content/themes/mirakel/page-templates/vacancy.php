@@ -1,6 +1,6 @@
 <?php
 /**
- * Template Name: Mirakel – Vacancy
+ * Template Name: Mirakel – Vacature
  *
  * Page content: templates/vacancy.php.
  */

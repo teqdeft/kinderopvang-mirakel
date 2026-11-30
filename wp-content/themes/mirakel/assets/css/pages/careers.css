@@ -9,7 +9,7 @@
   /* Shared content-section rhythm: label, heading, row of tiles */
   .blok-sec{padding:150px 120px 0;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
   .blok-sec h2.kop{font:400 60px/1.02 var(--serif);letter-spacing:-1.8px;color:var(--navy);}
-  .blok-sec h2.kop span{color:var(--soft);letter-spacing:-.48px;}
+  .blok-sec h2.kop span{color:var(--soft);}
   .rij{display:flex;flex-wrap:wrap;gap:19px;align-items:flex-start;width:100%;}
   .tegel{border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;overflow:hidden;}
 
@@ -19,7 +19,7 @@
   .hero .tekst{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
   .hero h1{font:400 84px/1 var(--serif);letter-spacing:-2.52px;color:var(--navy);}
   .hero h1 b{font-weight:inherit;white-space:nowrap;} /* Source Serif 4 runs wider than Figma's Source Serif Pro; keep Figma's line break */
-  .hero h1 span{color:var(--soft);letter-spacing:-.48px;}
+  .hero h1 span{color:var(--soft);}
   .hero .tekst p{font:400 18px/1.6 var(--sans);color:var(--ink);}
   .hero .knoppen{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
   .hero .beeld{width:773px;flex:none;display:flex;justify-content:center;}
@@ -125,7 +125,7 @@
   .hero .beeld img,.hero .beeld .hz-mask{width:400px!important;height:500px!important;}
 
   /* Open vacancies 41:4364 */
-  .vacatures{height:579px;}
+  .vacatures{height:621.2px;}
   .vac{width:410px;gap:12px;}
   .vac h3{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
   .chip-v{font-size:13px;}
@@ -146,7 +146,7 @@
   .quote blockquote{font-size:20px;}
 
   /* How applying works 41:4452 */
-  .solliciteren{height:527px;}
+  .solliciteren{height:503px;}
   .stap{width:304px;gap:11px;}
   .stap .wanneer{font-size:14px;}
   .stap h3{font-size:21px;letter-spacing:-.42px;}
@@ -295,7 +295,7 @@
   .waarom .tegel p{font-size:15px;}
 
   /* Colleagues 38:6745 */
-  .collega{height:614px;}
+  .collega{height:562px;}
   .collega .rij{flex-direction:column;}
   .quote{width:100%;flex-direction:row;gap:32px;padding:28px 32px;}
   .quote .wie{width:200px;flex:none;align-self:stretch;}
@@ -375,7 +375,7 @@
   .quote blockquote{font-size:19px;}
 
   /* How applying works 41:11351 */
-  .solliciteren{height:880px;}
+  .solliciteren{height:847px;}
   .stap{width:350px;gap:7px;}
   .stap .wanneer{font-size:14px;}
   .stap h3{font-size:18px;letter-spacing:-.36px;}

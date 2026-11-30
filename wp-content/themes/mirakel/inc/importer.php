@@ -18,7 +18,7 @@ function mirakel_run_setup() {
 			$existing = $found ? $found : null;
 		}
 		if ( $existing ) {
-			$report[] = array( $key, $page['title'], __( 'already there', 'mirakel' ) );
+			$report[] = array( $key, $page['title'], __( 'bestond al', 'mirakel' ) );
 			$id       = $existing->ID;
 		} else {
 			$id = wp_insert_post(
@@ -30,13 +30,13 @@ function mirakel_run_setup() {
 				)
 			);
 			if ( is_wp_error( $id ) || ! $id ) {
-				$report[] = array( $key, $page['title'], __( 'could not be created', 'mirakel' ) );
+				$report[] = array( $key, $page['title'], __( 'kon niet worden aangemaakt', 'mirakel' ) );
 				continue;
 			}
 			if ( $page['template'] ) {
 				update_post_meta( $id, '_wp_page_template', $page['template'] );
 			}
-			$report[] = array( $key, $page['title'], __( 'created', 'mirakel' ) );
+			$report[] = array( $key, $page['title'], __( 'aangemaakt', 'mirakel' ) );
 		}
 		if ( 'home' === $key ) {
 			update_option( 'show_on_front', 'page' );
@@ -65,7 +65,7 @@ add_action( 'after_switch_theme', 'mirakel_setup_on_activation' );
  * Admin page.
  */
 function mirakel_setup_menu() {
-	add_theme_page( __( 'Mirakel setup', 'mirakel' ), __( 'Mirakel setup', 'mirakel' ), 'manage_options', 'mirakel-setup', 'mirakel_setup_page' );
+	add_theme_page( __( 'Mirakel instellen', 'mirakel' ), __( 'Mirakel instellen', 'mirakel' ), 'manage_options', 'mirakel-setup', 'mirakel_setup_page' );
 }
 add_action( 'admin_menu', 'mirakel_setup_menu' );
 
@@ -79,26 +79,26 @@ function mirakel_setup_page() {
 	}
 	?>
 	<div class="wrap">
-		<h1><?php esc_html_e( 'Mirakel setup', 'mirakel' ); ?></h1>
-		<p><?php esc_html_e( 'Creates the seven Mirakel pages with their templates, sets Home as the front page and switches to pretty permalinks. Pages that already exist are left alone.', 'mirakel' ); ?></p>
+		<h1><?php esc_html_e( 'Mirakel instellen', 'mirakel' ); ?></h1>
+		<p><?php esc_html_e( "Maakt de zeven Mirakel-pagina's aan met hun sjablonen, zet Home als voorpagina en zet nette permalinks aan. Pagina's die al bestaan blijven ongemoeid.", 'mirakel' ); ?></p>
 		<?php if ( $report ) : ?>
-			<div class="notice notice-success"><p><?php esc_html_e( 'Setup finished.', 'mirakel' ); ?></p></div>
+			<div class="notice notice-success"><p><?php esc_html_e( 'Instellen voltooid.', 'mirakel' ); ?></p></div>
 		<?php endif; ?>
 		<table class="widefat striped" style="max-width:760px">
-			<thead><tr><th><?php esc_html_e( 'Page', 'mirakel' ); ?></th><th><?php esc_html_e( 'Template', 'mirakel' ); ?></th><th><?php esc_html_e( 'Status', 'mirakel' ); ?></th></tr></thead>
+			<thead><tr><th><?php esc_html_e( 'Pagina', 'mirakel' ); ?></th><th><?php esc_html_e( 'Sjabloon', 'mirakel' ); ?></th><th><?php esc_html_e( 'Status', 'mirakel' ); ?></th></tr></thead>
 			<tbody>
 			<?php foreach ( mirakel_templates() as $key => $page ) : $p = mirakel_find_page( $key ); ?>
 				<tr>
 					<td><?php echo $p ? '<a href="' . esc_url( get_permalink( $p ) ) . '">' . esc_html( get_the_title( $p ) ) . '</a>' : esc_html( $page['title'] ); ?></td>
 					<td><code><?php echo esc_html( $page['template'] ? $page['template'] : 'front-page.php' ); ?></code></td>
-					<td><?php echo $p ? esc_html__( 'OK', 'mirakel' ) : esc_html__( 'missing', 'mirakel' ); ?></td>
+					<td><?php echo $p ? esc_html__( 'OK', 'mirakel' ) : esc_html__( 'ontbreekt', 'mirakel' ); ?></td>
 				</tr>
 			<?php endforeach; ?>
 			</tbody>
 		</table>
 		<form method="post" style="margin-top:16px">
 			<?php wp_nonce_field( 'mirakel_setup' ); ?>
-			<button class="button button-primary" name="mirakel_run_setup" value="1"><?php esc_html_e( 'Run setup', 'mirakel' ); ?></button>
+			<button class="button button-primary" name="mirakel_run_setup" value="1"><?php esc_html_e( 'Instellen uitvoeren', 'mirakel' ); ?></button>
 		</form>
 	</div>
 	<?php

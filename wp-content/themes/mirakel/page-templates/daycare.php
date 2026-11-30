@@ -1,6 +1,6 @@
 <?php
 /**
- * Template Name: Mirakel – Daycare
+ * Template Name: Mirakel – Kinderdagverblijf
  *
  * Page content: templates/daycare.php.
  */

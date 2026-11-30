@@ -8,7 +8,7 @@
   :focus-visible{outline:2px solid var(--navy);outline-offset:3px;}
 
   /* ---------- Hero ---------- */
-  .hero{height:877.81px;padding-top:115.81px;background:linear-gradient(to bottom,#fbf8f3 0%,#f7f2ea 60%,#eef2fa 100%);}
+  .hero{height:793.8px;padding-top:115.81px;background:linear-gradient(to bottom,#fbf8f3 0%,#f7f2ea 60%,#eef2fa 100%);}
   .hero .inhoud{position:relative;display:flex;gap:80px;align-items:center;padding:100px 120px 0;}
   .hero .tekst{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
   .kruimel{font:400 14px/1.6 var(--sans);color:var(--muted);white-space:pre;}
@@ -16,7 +16,7 @@
   .kruimel a:hover{text-decoration:underline;}
   /* Source Serif 4 runs ~60px wider than Figma's Source Serif Pro here, so the Figma line breaks are fixed explicitly. */
   .hero h1{font:400 84px/1 var(--serif);letter-spacing:-2.52px;color:var(--navy);width:894px;white-space:nowrap;}
-  .hero h1 span{color:var(--soft);letter-spacing:-.48px;}
+  .hero h1 span{color:var(--soft);}
   .hero .intro{font:400 18px/1.6 var(--sans);color:var(--ink);width:894px;}
   .hero .knoppen{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
   .hero .beeld{width:706px;flex:none;display:flex;flex-direction:column;gap:19.2px;}
@@ -27,7 +27,7 @@
   .hero .check{font:400 15px/1.5 var(--sans);color:var(--muted);}
 
   /* ---------- Over de functie ---------- */
-  .functie{height:704px;padding:150px 120px 0;}
+  .functie{height:732px;padding:150px 120px 0;}
   .functie .kolommen{display:flex;gap:19px;align-items:flex-start;}
   .lijstkaart{width:547px;background:#fff;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px;}
   .lijstkaart h2{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
@@ -57,7 +57,7 @@
   .formvak{flex:1 0 0;min-width:0;align-self:stretch;display:flex;}
   .formkaart{flex:1;background:#fff;border-radius:28px;padding:43px;display:flex;flex-direction:column;gap:19px;}
   .formkaart h2{font:400 48px/1.02 var(--serif);letter-spacing:-1.44px;color:var(--navy);}
-  .formkaart h2 span{color:var(--soft);letter-spacing:-.48px;}
+  .formkaart h2 span{color:var(--soft);}
   .veld{display:flex;flex-direction:column;gap:8px;}
   .veld>label,.veld>.veldlabel{font:500 15px/1.4 var(--sans);color:var(--navy);}
   .veldrij{display:flex;gap:19px;}
@@ -105,7 +105,7 @@
   /* ---------- Andere vacatures ---------- */
   .andere{height:750.4px;padding:150px 120px;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
   .andere h2{font:400 60px/1.02 var(--serif);letter-spacing:-1.8px;color:var(--navy);}
-  .andere h2 span{color:var(--soft);letter-spacing:-.48px;}
+  .andere h2 span{color:var(--soft);}
   .vacatures{display:flex;gap:19px;width:1680px;}
   .vacature{width:830px;background:#fff;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;}
   .vacature h3{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
@@ -135,7 +135,7 @@
   .label img{height:21px;margin:-.7px 0;}
 
   /* Hero (glows carry inline 1920 geometry) */
-  .hero{height:809.81px;}
+  .hero{height:770.8px;}
   .hero>.gloed:nth-child(1){left:792px!important;top:-72px!important;width:720px!important;height:460.8px!important;}
   .hero>.gloed:nth-child(2){left:-172.8px!important;top:216px!important;width:576px!important;height:403.2px!important;}
   .hero .inhoud{gap:60px;padding:80px 90px 0;}
@@ -151,7 +151,7 @@
   .feit dd{font-size:20px;}
 
   /* Over de functie */
-  .functie{height:734.3px;padding:120px 90px 0;}
+  .functie{height:786.3px;padding:120px 90px 0;}
   .functie .kolommen{gap:14px;}
   .lijstkaart{width:410px;padding:30px;border-radius:24px;gap:12px;}
   .lijstkaart h2{font-size:26px;line-height:1.15;letter-spacing:-.52px;}
@@ -186,7 +186,7 @@
   .stap p{font-size:15px;}
 
   /* Andere vacatures */
-  .andere{height:613.4px;padding:120px 90px;gap:36px;}
+  .andere{height:643.4px;padding:120px 90px;gap:36px;}
   .andere h2{font-size:48px;letter-spacing:-1.44px;}
   .vacatures{width:1260px;gap:14px;}
   .vacature{width:623px;padding:30px;gap:12px;border-radius:24px;}
@@ -203,7 +203,7 @@
   .feit__tablet{display:inline;}
 
   /* Hero (the 1920 <br>s give exactly the Figma line breaks here) */
-  .hero{height:618px;padding-top:94px;}
+  .hero{height:570px;padding-top:94px;}
   .hero>.gloed:nth-child(1){left:563.2px!important;top:-51.2px!important;width:512px!important;height:327.68px!important;}
   .hero>.gloed:nth-child(2){left:-122.88px!important;top:153.6px!important;width:409.6px!important;height:286.72px!important;}
   .hero .inhoud{gap:40px;padding:40px 40px 0;}
@@ -385,7 +385,7 @@
   .label img{height:21px;margin:-.7px 0;}
 
   /* Hero: text on top, fact cards stacked below */
-  .hero{height:1095.84px;padding-top:74.24px;}
+  .hero{height:1055.8px;padding-top:74.24px;}
   .hero>.gloed:nth-child(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
   .hero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
   .hero .inhoud{flex-direction:column;gap:24px;padding:24px 20px 0;}
@@ -406,7 +406,7 @@
   .hero .check{font-size:14px;line-height:21px;}
 
   /* Over de functie: stacked cards */
-  .functie{height:1478px;padding:72px 20px 0;}
+  .functie{height:1528px;padding:72px 20px 0;}
   .functie .kolommen{flex-direction:column;gap:10px;}
   .lijstkaart{width:350px;padding:22px;gap:8px;border-radius:20px;}
   .lijstkaart h2{font-size:22px;line-height:25px;letter-spacing:-.44px;}
@@ -427,7 +427,7 @@
   .contactkaart .klein{font-size:14px;line-height:22px;}
 
   /* Sollicitatieformulier: stacked, full-width send button; confirmation hugs its content */
-  .sollicitatie{min-height:1508px;padding:72px 20px 0;}
+  .sollicitatie{min-height:1511px;padding:72px 20px 0;}
   .sollicitatie:has(.bevestiging:not([hidden])){min-height:0;}
   .sollicitatie .rij{flex-direction:column;gap:24px;min-height:0!important;}
   .formvak{flex:none;width:100%;align-self:stretch!important;}

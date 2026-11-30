@@ -1,6 +1,6 @@
 <?php
 /**
- * Template Name: Mirakel – Location Bovenkerkerweg
+ * Template Name: Mirakel – Locatie Bovenkerkerweg
  *
  * Page content: templates/location.php.
  */

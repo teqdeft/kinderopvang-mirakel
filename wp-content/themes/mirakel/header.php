@@ -7,7 +7,7 @@
 </head>
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
-<a class="skip-link" href="#main"><?php esc_html_e( 'Skip to content', 'mirakel' ); ?></a>
+<a class="skip-link" href="#main"><?php esc_html_e( 'Naar de inhoud', 'mirakel' ); ?></a>
 <div class="<?php echo esc_attr( mirakel_page_class() ); ?>" id="page">
 <?php mirakel_render_site_part( 'site-header' ); ?>
 

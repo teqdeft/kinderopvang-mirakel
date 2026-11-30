@@ -65,16 +65,16 @@
       return true;
     });
   }
-  document.querySelectorAll('.ticker p').forEach(function (p) { shorten(p, 'Work at Mirakel? '); });
+  document.querySelectorAll('.ticker p').forEach(function (p) { shorten(p, 'Werken bij Mirakel? '); });
   // The 390 footer statement drops its first forced break (CSS); keep a word space there.
   document.querySelectorAll('.footer .afsluiter h2 br').forEach(function (br) { br.parentNode.insertBefore(document.createTextNode(' '), br); });
-  document.querySelectorAll('.kom .intro').forEach(function (p) { shorten(p, 'our head office on '); });
+  document.querySelectorAll('.kom .intro').forEach(function (p) { shorten(p, 'het hoofdkantoor op '); });
   document.querySelectorAll('.kom .kaart-wit .knop .blok').forEach(function (b) {
-    if (b.textContent.trim() !== 'Call 020 661 30 35') return;
+    if (b.textContent.trim() !== 'Bel 020 661 30 35') return;
     var w = document.createElement('span'); // one inline box, so the flex label keeps its word space
     while (b.firstChild) w.appendChild(b.firstChild);
     b.appendChild(w);
-    shorten(w, '020 661 30 35', 'us');
+    shorten(w, '020 661 30 35', 'ons');
   });
 
   // 2d. Burger + mobile menu (1024/768/390 canvases; CSS shows the burger there).
@@ -87,7 +87,7 @@
     var burger = document.createElement('button');
     burger.type = 'button';
     burger.className = 'burger';
-    burger.setAttribute('aria-label', 'Open menu');
+    burger.setAttribute('aria-label', 'Menu openen');
     burger.setAttribute('aria-expanded', 'false');
     burger.setAttribute('aria-controls', 'mnav');
     burger.innerHTML = '<img src="' + BASE + 'assets/svg/shared/menu-icon.svg" alt="">';
@@ -106,7 +106,7 @@
     var mClose = document.createElement('button');
     mClose.type = 'button';
     mClose.className = 'burger mnav__close';
-    mClose.setAttribute('aria-label', 'Close menu');
+    mClose.setAttribute('aria-label', 'Menu sluiten');
     mClose.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
     mTop.appendChild(mClose);
     mnav.appendChild(mTop);
@@ -180,9 +180,9 @@
       return found;
     };
     var cols = [
-      ['Childcare', [['Daycare'], ['After-school care', 'BSO'], ['Locations'], ['What it costs']]],
-      ['Practical', [['Practical information', 'Practical'], ['Register'], ['Parent app'], ['Frequently asked questions'], ['Parent council and complaints']]],
-      ['About Mirakel', [['About Mirakel'], ['Our approach'], ['Careers'], ['Contact']]],
+      ['Opvang', [['Kinderdagverblijf'], ['Buitenschoolse opvang', 'BSO'], ['Locaties'], ['Wat kost het']]],
+      ['Praktisch', [['Praktische informatie', 'Praktisch'], ['Inschrijven'], ['Ouderapp'], ['Veelgestelde vragen'], ['Inspraak en klachten']]],
+      ['Over Mirakel', [['Over Mirakel'], ['Onze werkwijze'], ['Werken bij'], ['Contact']]],
       ['Contact', [].slice.call(fVlak.querySelectorAll('.contact span')).map(function (s) { return [s.textContent.trim(), null]; })]
     ];
     var kol = document.createElement('div');

@@ -4,7 +4,7 @@
   .label{line-height:1.4;}
   .label img{height:21px;}
   .kop60{font:400 60px/1.02 var(--serif);letter-spacing:-1.8px;color:var(--navy);}
-  .kop60 span{color:var(--soft);letter-spacing:-.48px;}
+  .kop60 span{color:var(--soft);}
   .lees{font:600 16px/1.6 var(--sans);color:var(--navy);text-decoration:underline;white-space:pre;}
 
   /* ---------- Hero ---------- */
@@ -13,8 +13,8 @@
   .k-hero .tekst{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
   .k-hero .kruimel{font:400 14px/1.6 var(--sans);color:var(--muted);}
   .k-hero h1{font:400 84px/1 var(--serif);letter-spacing:-2.52px;color:var(--navy);}
-  .k-hero h1 span{color:var(--soft);letter-spacing:-.48px;white-space:nowrap;}
-  .k-hero h1 span.r1{color:var(--navy);letter-spacing:-2.52px;}
+  .k-hero h1 span{color:var(--soft);white-space:nowrap;}
+  .k-hero h1 span.r1{color:var(--navy);}
   .k-hero .lead{font:400 18px/1.6 var(--sans);color:var(--ink);}
   .k-hero .knoppen{display:flex;flex-wrap:wrap;gap:12px;}
   .k-hero .beeld{width:672px;flex:none;display:flex;justify-content:center;}
@@ -123,7 +123,6 @@
   .k-hero .tekst{gap:19px;}
   .k-hero .kruimel{font-size:13px;}
   .k-hero h1{font-size:66px;letter-spacing:-1.98px;}
-  .k-hero h1 span.r1{letter-spacing:-1.98px;}
   .k-hero .lead{font-size:17px;}
   .k-hero .beeld{width:504px;}
   .k-hero .beeld .foto-1920{display:none;}
@@ -176,7 +175,7 @@
   .k-hero .label,.tarieven .label,.reken .label,.stappen .label{gap:7px;font-size:14px;line-height:20px;}
   .k-hero .label img,.tarieven .label img,.reken .label img,.stappen .label img{width:7.111px;height:19.6px;object-fit:contain;}
   .kop60{font-size:40px;line-height:41px;letter-spacing:-1.2px;}
-  .lees{font-size:14px;}
+  .lees{font-size:14px;white-space:normal;}
 
   /* Hero 38:2935 (518) */
   .k-hero{height:518px;}
@@ -186,7 +185,6 @@
   .k-hero .tekst{gap:14px;}
   .k-hero .kruimel{font-size:14px;line-height:22px;}
   .k-hero h1{font-size:46px;line-height:1.04;letter-spacing:-1.38px;}
-  .k-hero h1 span.r1{letter-spacing:-1.38px;}
   .k-hero h1 br{display:none;}
   .k-hero h1 span.r1::after{content:" ";}
   .k-hero h1 span:not(.r1){white-space:normal;}
@@ -216,7 +214,7 @@
   .tarieven .noot{font-size:14px;line-height:22px;}
 
   /* Rekenmodule 38:3025 (603) – calculator fills the 944 x 327 embed slot */
-  .reken{height:603.11px;padding:85px 40px 0;gap:26px;}
+  .reken{height:577.1px;padding:85px 40px 0;gap:26px;}
   .reken .lead{font-size:16px;line-height:26px;}
   .calc{width:944px;height:327.11px;border-radius:12px;padding:20px;gap:20px;}
   .calc form{gap:14px 16px;grid-template-columns:236px 222px;}
@@ -276,7 +274,6 @@
   .k-hero .kruimel{font-size:14px;line-height:22px;}
   /* negative margin: Source Serif 4 runs ~1% wider than Figma's Source Serif Pro; keeps Figma's line breaks */
   .k-hero h1{font-size:40px;line-height:1;letter-spacing:-1.2px;margin-right:-20px;}
-  .k-hero h1 span.r1{letter-spacing:-1.2px;}
   .k-hero h1 br{display:none;}
   .k-hero h1 span.r1::after{content:" ";}
   .k-hero h1 span{white-space:normal;}
@@ -290,7 +287,7 @@
   .k-hero .beeld .foto-768{display:block;}
 
   /* Uurtarieven 38:6389 (849): two columns, location under the name */
-  .tarieven{height:849px;padding:72px 40px 0;gap:24px;}
+  .tarieven{height:871px;padding:72px 40px 0;gap:24px;}
   .tabel,.tabel thead,.tabel tbody{display:block;}
   .tabel{width:688px;border-radius:12px;}
   .tabel tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;padding:14px 24px;}
@@ -360,7 +357,7 @@
   .lees{font-size:15px;}
 
   /* Hero 41:10958 (878): text, then the photo centred below */
-  .k-hero{height:878.24px;}
+  .k-hero{height:918.24px;}
   .k-hero>.gloed:nth-of-type(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
   .k-hero>.gloed:nth-of-type(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
   .k-hero .inhoud{top:74.24px;width:390px;padding:24px 20px 0;gap:24px;flex-direction:column;align-items:center;}
@@ -368,7 +365,6 @@
   .k-hero .kruimel{font-size:14px;line-height:22px;}
   /* negative margin: Source Serif 4 runs ~1% wider than Figma's Source Serif Pro; keeps Figma's line breaks */
   .k-hero h1{font-size:40px;line-height:1;letter-spacing:-1.2px;margin-right:-16px;}
-  .k-hero h1 span.r1{letter-spacing:-1.2px;}
   .k-hero h1 br{display:none;}
   .k-hero h1 span.r1::after{content:" ";}
   .k-hero h1 span{white-space:normal;}
@@ -383,7 +379,7 @@
   .k-hero .beeld .foto-768 img,.k-hero .beeld .foto-768 .hz-mask{width:280px!important;height:340px!important;}
 
   /* Uurtarieven 41:10983 (965): two columns, location under the name */
-  .tarieven{height:965px;padding:72px 20px 0;gap:24px;}
+  .tarieven{height:943px;padding:72px 20px 0;gap:24px;}
   .tabel,.tabel thead,.tabel tbody{display:block;}
   .tabel{width:350px;border-radius:20px;}
   .tabel tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;padding:11px 22px;}

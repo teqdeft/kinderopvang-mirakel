@@ -14,10 +14,10 @@ defined( 'ABSPATH' ) || exit;
       <div class="diag"><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/footer-diagonal.svg' ) ); ?>" alt=""></div>
 
       <div class="afsluiter">
-        <h2>Childcare in Amsterdam,<br>Amstelveen and De Ronde Venen.<br><em>Since 1992.</em></h2>
+        <h2>Kinderopvang in Amsterdam,<br>Amstelveen en De Ronde Venen.<br><em>Sinds 1992.</em></h2>
         <div class="acties">
-          <a class="knop light" href="<?php echo esc_url( mirakel_url( 'location', 'tour' ) ); ?>"><span class="blok">Book a tour</span><span class="snede-pijl" aria-hidden="true"></span></a>
-          <a class="knop ghost" href="tel:+31206613035"><span class="blok">Call 020 661 30 35</span><span class="snede-pijl" aria-hidden="true"></span></a>
+          <a class="knop light" href="<?php echo esc_url( mirakel_url( 'location', 'tour' ) ); ?>"><span class="blok">Plan een rondleiding</span><span class="snede-pijl" aria-hidden="true"></span></a>
+          <a class="knop ghost" href="tel:+31206613035"><span class="blok">Bel 020 661 30 35</span><span class="snede-pijl" aria-hidden="true"></span></a>
         </div>
       </div>
 
@@ -37,27 +37,27 @@ defined( 'ABSPATH' ) || exit;
 
       <div class="menu-blok">
         <div class="chips">
-          <a class="chip" href="<?php echo esc_url( mirakel_url( 'daycare' ) ); ?>">Daycare</a>
+          <a class="chip" href="<?php echo esc_url( mirakel_url( 'daycare' ) ); ?>">Kinderdagverblijf</a>
           <a class="chip" href="<?php echo esc_url( mirakel_url( 'home', 'opvang' ) ); ?>">BSO</a>
-          <a class="chip" href="<?php echo esc_url( mirakel_url( 'location' ) ); ?>">Locations</a>
-          <a class="chip" href="<?php echo esc_url( mirakel_url( 'costs' ) ); ?>">What it costs</a>
-          <a class="chip" href="<?php echo esc_url( mirakel_url( 'location', 'praktisch' ) ); ?>">Practical</a>
-          <span class="chip">Frequently asked questions</span>
-          <span class="chip">Parent council and complaints</span>
-          <a class="chip" href="<?php echo esc_url( mirakel_url( 'about' ) ); ?>">About Mirakel</a>
-          <a class="chip" href="<?php echo esc_url( mirakel_url( 'careers' ) ); ?>">Careers</a>
+          <a class="chip" href="<?php echo esc_url( mirakel_url( 'location' ) ); ?>">Locaties</a>
+          <a class="chip" href="<?php echo esc_url( mirakel_url( 'costs' ) ); ?>">Wat kost het</a>
+          <a class="chip" href="<?php echo esc_url( mirakel_url( 'location', 'praktisch' ) ); ?>">Praktisch</a>
+          <span class="chip">Veelgestelde vragen</span>
+          <span class="chip">Inspraak en klachten</span>
+          <a class="chip" href="<?php echo esc_url( mirakel_url( 'about' ) ); ?>">Over Mirakel</a>
+          <a class="chip" href="<?php echo esc_url( mirakel_url( 'careers' ) ); ?>">Werken bij</a>
           <a class="chip" href="#contact">Contact</a>
         </div>
         <div class="volg-ons">
-          <span>Follow us</span>
-          <a class="soc" href="#" aria-label="Social channel"><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/social-instagram.svg' ) ); ?>" alt=""></a>
-          <a class="soc" href="#" aria-label="Social channel"><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/social-facebook.svg' ) ); ?>" alt=""></a>
-          <a class="soc" href="#" aria-label="Social channel"><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/social-linkedin.svg' ) ); ?>" alt=""></a>
+          <span>Volg ons</span>
+          <a class="soc" href="#" aria-label="Sociale media"><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/social-instagram.svg' ) ); ?>" alt=""></a>
+          <a class="soc" href="#" aria-label="Sociale media"><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/social-facebook.svg' ) ); ?>" alt=""></a>
+          <a class="soc" href="#" aria-label="Sociale media"><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/social-linkedin.svg' ) ); ?>" alt=""></a>
         </div>
       </div>
 
       <address class="contact">
-        <b>Head office</b>
+        <b>Hoofdkantoor</b>
         <span>Aalsmeerderweg 351</span>
         <span>1432 EA Aalsmeer</span>
         <span>020 661 30 35</span>
@@ -70,7 +70,7 @@ defined( 'ABSPATH' ) || exit;
         <span class="word small">KINDEROPVANG</span>
       </div>
 
-      <p class="copy">© 2026 KINDEROPVANG MIRAKEL     <a href="#">PRIVACY AND COOKIES</a></p>
-      <div class="credit"><span>Made with</span><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/heart.svg' ) ); ?>" alt=""><span>by <a href="https://www.studioubique.com" target="_blank" rel="noopener">Studio Ubique</a></span></div>
+      <p class="copy">© 2026 KINDEROPVANG MIRAKEL     <a href="#">PRIVACY EN COOKIES</a></p>
+      <div class="credit"><span>Gemaakt met</span><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/heart.svg' ) ); ?>" alt=""><span>door <a href="https://www.studioubique.com" target="_blank" rel="noopener">Studio Ubique</a></span></div>
     </div>
   </footer>

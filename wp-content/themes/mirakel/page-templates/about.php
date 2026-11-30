@@ -1,6 +1,6 @@
 <?php
 /**
- * Template Name: Mirakel – About Mirakel
+ * Template Name: Mirakel – Over Mirakel
  *
  * Page content: templates/about.php.
  */

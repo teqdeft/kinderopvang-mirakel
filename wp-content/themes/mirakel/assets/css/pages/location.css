@@ -6,7 +6,7 @@
   .loc .label{line-height:1.4;}
   .loc .label img{height:21px;}
   .kop60{font:400 60px/1.02 var(--serif);letter-spacing:-1.8px;color:var(--navy);}
-  .kop60 span{color:var(--soft);letter-spacing:-.48px;}
+  .kop60 span{color:var(--soft);}
   .tag{display:inline-flex;padding:4px 12px;border-radius:999px;background:var(--navy);color:#fff;font:600 13px/1.4 var(--sans);white-space:nowrap;}
   .tag.blauw{background:var(--blue);}
   .tags{display:flex;gap:8px;}
@@ -372,12 +372,12 @@
   .noot{font-size:14px;}
 
   /* Team */
-  .team{height:617px;}
+  .team{height:591px;}
   .leiding{width:688px;gap:40px;justify-content:flex-start;}
   .leiding .boog{width:280px;height:355.385px;}
   .leiding .hz-mask{width:280px!important;height:355.385px!important;}
   .quotes{width:auto;flex:1 0 0;min-width:0;gap:24px;}
-  .quotes blockquote{font-size:20px;letter-spacing:-.2px;}
+  .quotes blockquote{font-size:20px;letter-spacing:-.53px;}
   .quotes figcaption b{font-size:18px;}
   .quotes figcaption span{font-size:14px;}
   .quotes .assistent{font-size:15px;}
@@ -437,7 +437,7 @@
   .kaart .tekst>p{font-size:15px;}
 
   /* Hero: one column; order text, availability, button, photo, contact card, gallery */
-  .lhero{height:1081.44px;padding:98.24px 20px 0;}
+  .lhero{height:1103.4px;padding:98.24px 20px 0;}
   .lhero>.gloed:nth-child(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
   .lhero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
   .lhero .inhoud{flex-direction:column;align-items:flex-start;gap:13px;}
@@ -477,7 +477,7 @@
   .leiding .boog{width:260px;height:330px;}
   .leiding .hz-mask{width:260px!important;height:330px!important;}
   .quotes{width:100%;gap:24px;}
-  .quotes blockquote{font-size:20px;letter-spacing:-.2px;}
+  .quotes blockquote{font-size:20px;letter-spacing:-.36px;}
   .quotes figcaption b{font-size:18px;}
   .quotes figcaption span{font-size:14px;}
   .quotes .assistent{font-size:15px;}
@@ -492,7 +492,7 @@
   .info li img{height:24.8px;object-fit:cover;}
 
   /* Kaart en rondleiding: map above the form, full-width submit */
-  .route{height:auto;min-height:1112px;padding:72px 20px 0;}
+  .route{height:auto;min-height:1136px;padding:72px 20px 0;}
   .route .rij{width:350px;flex-direction:column;gap:24px;}
   .route .links{flex:none;width:100%;gap:9.6px;}
   .plattegrond{height:280px;border-radius:20px;background:repeating-linear-gradient(90deg,transparent 0 41.75px,rgba(255,255,255,.05) 41.75px 43.75px) 2px 0/306.25px 100% no-repeat var(--navy-deep);}
@@ -512,7 +512,7 @@
   .gelukt p{font-size:15px;}
 
   /* Andere locaties: stacked cards */
-  .andere{height:1263px;padding-bottom:20px;}
+  .andere{height:1296px;padding-bottom:20px;}
   .andere .rij{width:350px;flex-direction:column;gap:10px;}
   .andere .kaart{width:350px;height:350px;}
   .andere .kaart>img{height:160px;}

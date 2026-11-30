@@ -22,8 +22,8 @@
     form.addEventListener('submit',function(e){
       e.preventDefault();
       var fout=Array.prototype.find.call(form.querySelectorAll('input[required]'),function(i){return !i.checkValidity();});
-      if(fout){fout.focus();status.textContent='Please fill in your name and a valid email address.';return;}
-      status.textContent='Thank you, we have received your application.';
+      if(fout){fout.focus();status.textContent='Vul je naam en een geldig e-mailadres in.';return;}
+      status.textContent='Bedankt, we hebben je sollicitatie ontvangen.';
       form.reset();toon();
     });
   })();

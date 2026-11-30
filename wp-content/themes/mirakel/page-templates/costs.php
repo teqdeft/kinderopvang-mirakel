@@ -1,6 +1,6 @@
 <?php
 /**
- * Template Name: Mirakel – What does it cost
+ * Template Name: Mirakel – Wat kost het
  *
  * Page content: templates/costs.php.
  */

@@ -6,7 +6,7 @@
   .label.l14{line-height:1.4;}
   .label.l14 img{height:21px;}
   .kop60{font:400 60px/1.02 var(--serif);letter-spacing:-1.8px;color:var(--navy);}
-  .kop60 span{color:var(--soft);letter-spacing:-.48px;}
+  .kop60 span{color:var(--soft);}
 
   /* ---------- Hero ---------- */
   .over-hero{height:955.81px;background:linear-gradient(to bottom,#fbf8f3 0%,#f7f2ea 60%,#eef2fa 100%);}
@@ -14,7 +14,7 @@
   .over-hero .tekst{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
   .over-hero .kruimel{font:400 14px/1.6 var(--sans);color:var(--muted);}
   .over-hero h1{font:400 84px/1 var(--serif);letter-spacing:-2.52px;color:var(--navy);}
-  .over-hero h1 span{color:var(--soft);letter-spacing:-.48px;}
+  .over-hero h1 span{color:var(--soft);}
   .over-hero .verhaal{font:400 18px/1.6 var(--sans);color:var(--ink);}
   .over-hero .noot{font:400 14px/1.6 var(--sans);color:var(--muted);}
   .over-hero .beeld{width:773px;height:620px;flex:none;}
@@ -25,7 +25,7 @@
   .over-hero .beeld .hz-mask img{position:absolute;left:0;top:0;width:100%;height:100%;}
 
   /* ---------- Cijfers ---------- */
-  .cijfers{height:314px;padding:120px 120px 0;}
+  .cijfers{height:292px;padding:120px 120px 0;}
   .cijfers .rij{display:flex;flex-wrap:wrap;gap:19px;align-items:flex-start;}
   .feit{width:405px;padding:36px;border-radius:28px;display:flex;flex-direction:column;gap:6px;color:var(--navy);}
   .feit b{font:600 72px/1 var(--display);letter-spacing:-2.88px;}
@@ -88,7 +88,7 @@
   .over-hero .beeld .hz-mask{-webkit-mask-image:url("../../img/about/hero-d0ba5.png");mask-image:url("../../img/about/hero-d0ba5.png");}
 
   /* Cijfers – 264 */
-  .cijfers{height:264px;padding:96px 90px 0;}
+  .cijfers{height:243px;padding:96px 90px 0;}
   .cijfers .rij{gap:14px;}
   .feit{width:304px;padding:30px;border-radius:24px;}
   .feit b{font-size:60px;letter-spacing:-2.4px;}
@@ -114,7 +114,7 @@
   .medewerker p{font-size:15px;}
 
   /* Meer over Mirakel – 715 */
-  .meer-over{height:715px;padding:120px 90px 0;gap:36px;}
+  .meer-over{height:709px;padding:120px 90px 0;gap:36px;}
   .teasers{gap:14px;}
   .teaser{width:410px;border-radius:24px;}
   .teaser>img{height:240px;}
@@ -151,7 +151,7 @@
   .feit span{font-size:14px;}
 
   /* Team op kantoor – 662 */
-  .team{height:662px;padding:85px 40px 0;gap:26px;}
+  .team{height:681.7px;padding:85px 40px 0;gap:26px;}
   .team .lijst{gap:32px 16px;}
   .persoon{width:176px;gap:7px;}
   .persoon img{width:130.844px;height:130.844px;}
@@ -186,7 +186,7 @@
   .kop60{font-size:32px;letter-spacing:-.96px;}
 
   /* Hero – 532 */
-  .over-hero{height:532px;}
+  .over-hero{height:554px;}
   .over-hero>.gloed:nth-child(1){left:214.5px !important;top:-19.5px !important;width:195px !important;height:124.8px !important;}
   .over-hero>.gloed:nth-child(1)>div{inset:-35.26% -22.56% !important;}
   .over-hero>.gloed:nth-child(2){left:-46.8px !important;top:58.5px !important;width:156px !important;height:109.2px !important;}
@@ -201,7 +201,7 @@
   .over-hero .beeld .hz-mask{-webkit-mask-image:url("../../img/about/hero-4308c.png");mask-image:url("../../img/about/hero-4308c.png");}
 
   /* Cijfers – 357 (2 x 2) */
-  .cijfers{height:357px;padding:58px 40px 0;}
+  .cijfers{height:336px;padding:58px 40px 0;}
   .cijfers .rij{gap:24px;}
   .feit{width:332px;padding:28px;border-radius:12px;}
   .feit b{font-size:44px;letter-spacing:-1.76px;}
@@ -243,7 +243,7 @@
   .kop60{font-size:32px;letter-spacing:-.96px;}
 
   /* Hero – 856 (text above the photo) */
-  .over-hero{height:856px;}
+  .over-hero{height:878px;}
   .over-hero>.gloed:nth-child(1){left:214.5px !important;top:-19.5px !important;width:195px !important;height:124.8px !important;}
   .over-hero>.gloed:nth-child(1)>div{inset:-35.26% -22.56% !important;}
   .over-hero>.gloed:nth-child(2){left:-46.8px !important;top:58.5px !important;width:156px !important;height:109.2px !important;}
@@ -259,7 +259,7 @@
   .over-hero .beeld .hz-mask{-webkit-mask-image:url("../../img/about/hero-5e7be.png");mask-image:url("../../img/about/hero-5e7be.png");}
 
   /* Cijfers – 361 (2 x 2) */
-  .cijfers{height:361px;padding:58px 20px 0;}
+  .cijfers{height:340px;padding:58px 20px 0;}
   .cijfers .rij{gap:10px;}
   .feit{width:170px;padding:22px;border-radius:20px;}
   .feit b{font-size:44px;letter-spacing:-1.76px;}
@@ -285,7 +285,7 @@
   .medewerker p{font-size:14px;line-height:1.4;}
 
   /* Meer over Mirakel – 1283 (stacked cards) */
-  .meer-over{height:1283px;padding:72px 20px 0;gap:24px;}
+  .meer-over{height:1258px;padding:72px 20px 0;gap:24px;}
   .teasers{gap:10px;}
   .teaser{width:350px;border-radius:20px;}
   .teaser>img{height:200px;}

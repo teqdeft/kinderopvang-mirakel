@@ -15,25 +15,25 @@
 
     var velden = {
       naam: { el: document.getElementById('f-naam'), msg: function (el) {
-        if (el.validity.valueMissing || !el.value.trim()) return 'Please enter your first and last name.';
-        if (el.validity.tooShort) return 'Your name looks too short.';
+        if (el.validity.valueMissing || !el.value.trim()) return 'Vul je voor- en achternaam in.';
+        if (el.validity.tooShort) return 'Je naam lijkt te kort.';
       }},
       telefoon: { el: document.getElementById('f-telefoon'), msg: function (el) {
-        if (el.validity.valueMissing) return 'Please enter your phone number.';
-        if (el.validity.patternMismatch || !/^\+?[0-9][0-9 ()\-]{8,17}$/.test(el.value.trim())) return 'Please enter a valid phone number, for example 06 12345678.';
+        if (el.validity.valueMissing) return 'Vul je telefoonnummer in.';
+        if (el.validity.patternMismatch || !/^\+?[0-9][0-9 ()\-]{8,17}$/.test(el.value.trim())) return 'Vul een geldig telefoonnummer in, bijvoorbeeld 06 12345678.';
       }},
       email: { el: document.getElementById('f-email'), msg: function (el) {
-        if (el.validity.valueMissing) return 'Please enter your email address.';
-        if (el.validity.typeMismatch || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value)) return 'Please enter a valid email address, for example name@example.com.';
+        if (el.validity.valueMissing) return 'Vul je e-mailadres in.';
+        if (el.validity.typeMismatch || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value)) return 'Vul een geldig e-mailadres in, bijvoorbeeld naam@voorbeeld.nl.';
       }},
       cv: { el: cv, msg: function (el) {
         var f = el.files && el.files[0];
         if (!f) return;
-        if (!/\.(pdf|docx?)$/i.test(f.name)) return 'Please upload your CV as a PDF or Word file.';
-        if (f.size > MAX_MB * 1024 * 1024) return 'Your CV is too large. The maximum is ' + MAX_MB + ' MB.';
+        if (!/\.(pdf|docx?)$/i.test(f.name)) return 'Upload je cv als pdf- of Word-bestand.';
+        if (f.size > MAX_MB * 1024 * 1024) return 'Je cv is te groot. Het maximum is ' + MAX_MB + ' MB.';
       }},
       akkoord: { el: document.getElementById('f-akkoord'), msg: function (el) {
-        if (!el.checked) return 'Please agree to how long your details are kept.';
+        if (!el.checked) return 'Ga akkoord met hoe lang we je gegevens bewaren.';
       }}
     };
 
@@ -82,6 +82,6 @@
       form.style.display = 'none';
       bevestiging.hidden = false;
       kop.focus();
-      status.textContent = 'Application sent. Thanks for applying! We\'ll contact you as soon as possible.';
+      status.textContent = 'Sollicitatie verstuurd. Bedankt voor je sollicitatie! We nemen zo snel mogelijk contact met je op.';
     });
   })();

@@ -44,7 +44,7 @@
   /* ---------- Opvangsoorten ---------- */
   .opvang{height:1776px;padding:180px 120px 0;display:flex;flex-direction:column;gap:96px;}
   .opvang h2.kop{font:400 104px/.98 var(--serif);letter-spacing:-3.12px;color:var(--navy);width:1300px;}
-  .opvang h2.kop span{color:#a7aecf;letter-spacing:-.48px;}
+  .opvang h2.kop span{color:#a7aecf;}
   .row{display:flex;align-items:center;gap:120px;}
   .row .foto{width:780px;height:600px;border-radius:28px;overflow:hidden;flex:none;}
   .row .foto img{width:100%;height:100%;object-fit:cover;}
@@ -60,7 +60,7 @@
   .loc-lijst .label{color:#fff;}
   .loc-lijst .label img{width:10px;height:22.5px;}
   .loc-lijst h2{font:400 72px/1 var(--serif);letter-spacing:-1.44px;color:#fff;margin-top:20px;}
-  .loc-lijst h2 span{color:#8e9ad6;letter-spacing:-.32px;}
+  .loc-lijst h2 span{color:#8e9ad6;}
   .filters{display:flex;gap:8px;margin-top:32px;}
   .filter{padding:9px 16px;border-radius:999px;font:500 14px/1 var(--sans);color:#fff;border:1px solid rgba(255,255,255,.35);background:transparent;cursor:pointer;transition:.2s;}
   .filter:hover{border-color:#fff;}
@@ -100,6 +100,7 @@
   .popup .kop h3{font:600 20px/1.2 var(--display);color:#fff;white-space:nowrap;}
   .popup .meta{display:flex;gap:48px;font:500 12px/1.4 var(--sans);letter-spacing:.72px;color:#c9d0ee;}
   .popup .meta div{display:flex;flex-direction:column;gap:6px;}
+  .popup .meta span{white-space:nowrap;}
   .popup .knop{margin-top:4px;}
 
   /* ---------- Bewijs ---------- */
@@ -107,7 +108,7 @@
   .bewijs .inner{position:relative;height:980px;width:1680px;}
   .bewijs .tekst{position:absolute;left:0;top:60px;width:560px;display:flex;flex-direction:column;gap:28px;align-items:flex-start;}
   .bewijs .tekst h2{font:400 76px/1 var(--serif);letter-spacing:-1.52px;color:var(--navy);}
-  .bewijs .tekst h2 span{color:#a7aecf;letter-spacing:-.32px;}
+  .bewijs .tekst h2 span{color:#a7aecf;}
   .bewijs .tekst p{font:400 18px/1.65 var(--sans);color:var(--ink);width:520px;}
   .glass{position:absolute;background:rgba(255,255,255,.62);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,.85);border-radius:24px;box-shadow:0 16px 40px 0 rgba(19,35,122,.1);padding:28px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;color:var(--navy);}
   .glass .pilltag{background:#f1e6cb;border-radius:999px;padding:4px 12px;font:500 13px/normal var(--sans);color:var(--navy);white-space:nowrap;}
@@ -280,8 +281,7 @@
   .bewijs .inner>.gloed{left:380px!important;top:140px!important;width:900px!important;height:760px!important;}
   .bewijs .inner>img,.bewijs .inner>.hz-mask{left:450px!important;top:40px!important;width:512px!important;height:720px!important;}
   .bewijs .tekst{top:40px;width:auto;}
-  .bewijs .tekst h2{width:420px;font-size:58px;letter-spacing:-1.16px;}
-  .bewijs .tekst h2 span[style*="letter-spacing"]{letter-spacing:-1.16px!important;}
+  .bewijs .tekst h2{width:424px;font-size:58px;letter-spacing:-1.16px;}
   .bewijs .tekst p{width:400px;font-size:17px;}
   .bewijs .tekst+.glass{left:930px!important;top:60px!important;width:320px!important;}
   .bewijs .tekst+.glass+.glass{left:200px!important;top:520px!important;width:420px!important;}
@@ -293,16 +293,16 @@
   /* ---------- Werken bij (41:2959) ---------- */
   .werk{height:716px;padding:150px 90px 0;}
   .werk .box{height:566.4px;gap:56px;padding:24px 24px 24px 64px;}
-  .werk h2{font-size:54px;letter-spacing:-1.35px;}
+  .werk h2{width:460px;font-size:54px;letter-spacing:-1.35px;}
   .werk p{width:440px;font-size:17px;}
   .werk .foto{width:619.2px;height:518.4px;}
   .werk .foto>img{width:619.2px;height:481.83px;}
   .werk .foto>.hz-mask{top:36.55px!important;width:619.2px!important;height:481.83px!important;}
 
   /* ---------- Instagram (41:2973) ---------- */
-  .insta{height:715px;padding:150px 90px 0;}
+  .insta{height:646px;padding:150px 90px 0;}
   .insta .kop{justify-content:flex-start;}
-  .insta h2{width:800px;font-size:68px;letter-spacing:-1.7px;}
+  .insta h2{width:800px;font-size:68px;letter-spacing:-2.85px;}
   .post .beeld{height:300px;}
   .post p{width:auto;}
 }
@@ -332,7 +332,7 @@
   .snel{height:755px;padding:78px 40px 0;}
   .snel .cols{width:944px;border-radius:12px;}
   .snel .panel{height:421.09px;padding:43px 31px 46px;gap:17px;}
-  .snel .panel h2{font-size:33px;letter-spacing:-.66px;white-space:normal;}
+  .snel .panel h2{font-size:33px;letter-spacing:-.66px;white-space:nowrap;}
   .snel .panel p{width:auto;font-size:16px;}
   .snel .pills{margin-top:5.69px;gap:9px;}
   .snel .pill{gap:7px;padding:8px 10px 8px 13px;border-width:1.07px;font-size:14px;}
@@ -356,8 +356,8 @@
   .opvang .row .tekst .knop .snede-pijl{width:54px;}
 
   /* ---------- Locaties (38:1666) ---------- */
-  .locaties{height:995px;padding:107px 40px 0;}
-  .locaties .box{height:888px;gap:28px;padding:24px 24px 24px 40px;border-radius:12px;}
+  .locaties{height:974px;padding:107px 40px 0;}
+  .locaties .box{height:867px;gap:28px;padding:24px 24px 24px 40px;border-radius:12px;}
   .loc-lijst{width:410px;padding:40px 0 28px;}
   .loc-lijst .label{gap:7px;font-size:14px;line-height:normal;}
   .loc-lijst .label img{width:7.11px;height:16px;margin-top:2.5px;}
@@ -419,8 +419,7 @@
   .bewijs .tekst{top:28.44px;width:auto;gap:20px;}
   .bewijs .label{gap:7px;font-size:14px;line-height:normal;}
   .bewijs .label img{width:7.11px;height:16px;margin-top:2.5px;}
-  .bewijs .tekst h2{width:298.67px;font-size:41px;letter-spacing:-.82px;}
-  .bewijs .tekst h2 span[style*="letter-spacing"]{letter-spacing:-.82px!important;}
+  .bewijs .tekst h2{width:300px;font-size:41px;letter-spacing:-.82px;}
   .bewijs .tekst p{width:284.44px;font-size:14px;}
   .bewijs .tekst .knop{height:48px;}
   .bewijs .tekst .knop .blok{font-size:15px;}
@@ -445,7 +444,7 @@
   .meer{font-size:14px;line-height:normal;}
 
   /* ---------- Werken bij (38:1883) ---------- */
-  .werk{height:546px;padding:107px 40px 0;}
+  .werk{height:593px;padding:107px 40px 0;}
   .werk .box{height:auto;gap:40px;padding:24px 24px 24px 56px;border-radius:12px;}
   .werk .tekst{gap:20px;padding:32px 0;}
   .werk .label{gap:7px;font-size:14px;line-height:normal;}
@@ -521,7 +520,6 @@
   /* ---------- Opvangsoorten (38:5184) ---------- */
   .opvang{height:771px;padding:80px 40px 0;gap:32px;}
   .opvang h2.kop{width:auto;font-size:42px;line-height:1.02;letter-spacing:-.63px;}
-  .opvang h2.kop span{letter-spacing:-.24px;}
   .opvang .row{gap:32px;}
   .opvang .row.rev{margin-top:24px;}
   .opvang .row .foto{width:280px;height:280px;border-radius:12px;}
@@ -536,13 +534,12 @@
   .opvang .row .tekst .knop .snede-pijl{width:54px;}
 
   /* ---------- Locaties (38:5209): heading, filters, map, then the list ---------- */
-  .locaties{height:1415px;padding:80px 40px 0;}
-  .locaties .box{height:1335px;flex-direction:column;gap:18px;padding:32px;border-radius:12px;}
+  .locaties{height:1456px;padding:80px 40px 0;}
+  .locaties .box{height:1376px;flex-direction:column;gap:18px;padding:32px;border-radius:12px;}
   .loc-lijst{display:contents;}
   .loc-lijst .label{order:1;gap:8px;font-size:14px;line-height:normal;}
   .loc-lijst .label img{width:8px;height:18px;margin-top:1.5px;}
-  .loc-lijst h2{order:2;margin-top:0;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
-  .loc-lijst h2 span{letter-spacing:-.24px;}
+  .loc-lijst h2{order:2;width:300px;margin-top:0;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
   .filters{order:3;flex:none;margin-top:0;gap:6px;overflow-x:auto;scrollbar-width:none;}
   .filters::-webkit-scrollbar{display:none;}
   .filter{flex:none;padding:9px 14px;font-size:14px;line-height:normal;}
@@ -591,16 +588,14 @@
   .popup .meta div:last-child [data-k="bso"]{order:4;margin-top:2px;}
 
   /* ---------- Bewijs (38:5343): text + day card left, photo with two cards right ---------- */
-  .bewijs{height:799px;padding:80px 40px 0;}
-  .bewijs .inner{width:688px;height:719px;}
+  .bewijs{height:775px;padding:80px 40px 0;}
+  .bewijs .inner{width:688px;height:695px;}
   .bewijs .inner>.gloed{display:none;}
   .bewijs .inner>img,.bewijs .inner>.hz-mask{left:354px!important;top:64px!important;width:334px!important;height:470.07px!important;}
   .bewijs .tekst{position:relative;left:0;top:0;width:330px;gap:16px;}
   .bewijs .label{gap:8px;font-size:14px;line-height:normal;}
   .bewijs .label img{width:8px;height:18px;margin-top:1.5px;}
   .bewijs .tekst h2{width:auto;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
-  .bewijs .tekst h2 span{letter-spacing:-.24px;}
-  .bewijs .tekst h2 span[style*="letter-spacing"]{letter-spacing:-.6px!important;}
   .bewijs .tekst p{width:auto;font-size:15px;line-height:1.6;}
   .bewijs .tekst .knop{height:48px;}
   .bewijs .tekst .knop .blok{font-size:15px;}
@@ -616,7 +611,7 @@
   .quote-by{gap:14.5px;}
   .quote-by img{width:52.2px;height:52.2px;}
   .quote-by b{font-size:14px;line-height:normal;}
-  .quote-txt{width:auto;font-size:17px;}
+  .quote-txt{width:auto;font-size:17px;letter-spacing:-.1px;}
   .placeholder{font-size:14px;line-height:normal;letter-spacing:.84px;}
   /* the day card flows under the text column */
   .bewijs .tekst+.glass+.glass+.glass{position:relative!important;left:0!important;top:0!important;width:330px!important;margin-top:40px;}
@@ -626,7 +621,7 @@
   .meer{font-size:14px;line-height:normal;}
 
   /* ---------- Werken bij (38:5387) ---------- */
-  .werk{height:471px;padding:80px 40px 0;}
+  .werk{height:483px;padding:80px 40px 0;}
   .werk .box{height:auto;gap:32px;padding:40px;border-radius:12px;}
   .werk .tekst{gap:16px;}
   .werk .label{display:none;}
@@ -683,7 +678,7 @@
   .hero .card{flex:0 0 62%;scroll-snap-align:start;}
 
   /* ---------- Snelknoppen (41:9792): stacked panel / photo ---------- */
-  .snel{height:1470px;padding:56px 20px 0;}
+  .snel{height:1493px;padding:56px 20px 0;}
   .snel .cols{flex-direction:column;width:350px;border-radius:28px;}
   .snel .col{flex:none;}
   .snel .panel{height:auto;padding:32px 24px 28px;gap:14px;}
@@ -698,7 +693,6 @@
   .opvang{height:1280px;padding:80px 20px 0;gap:44px;}
   /* Figma box is 350; Source Serif 4 runs a little wider, so allow room for "From first steps to" */
   .opvang h2.kop{width:368px;font-size:42px;line-height:1.02;letter-spacing:-.63px;}
-  .opvang h2.kop span{letter-spacing:-.24px;}
   .opvang .row{flex-direction:column;align-items:flex-start;gap:32px;}
   .opvang .row.rev{flex-direction:column-reverse;}
   .opvang .row .foto{width:350px;height:250px;border-radius:20px;}
@@ -719,7 +713,6 @@
   .loc-lijst .label{order:1;gap:8px;font-size:14px;line-height:normal;}
   .loc-lijst .label img{width:8px;height:18px;margin-top:1.5px;}
   .loc-lijst h2{order:2;margin-top:0;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
-  .loc-lijst h2 span{letter-spacing:-.24px;}
   .filters{order:3;flex:none;margin-top:0;gap:6px;overflow-x:auto;scrollbar-width:none;}
   .filters::-webkit-scrollbar{display:none;}
   .filter{flex:none;padding:9px 14px;font-size:14px;line-height:normal;}
@@ -747,16 +740,14 @@
   .loc-kaart>.pin:nth-of-type(7){left:262px!important;top:236px!important;}
 
   /* ---------- Bewijs (41:9965): text, then photo with three cards ---------- */
-  .bewijs{height:1307px;padding:80px 20px 0;}
-  .bewijs .inner{width:350px;height:1226.4px;}
+  .bewijs{height:1218px;padding:80px 20px 0;}
+  .bewijs .inner{width:350px;height:1137.4px;}
   .bewijs .inner>.gloed{display:none;}
-  .bewijs .inner>img,.bewijs .inner>.hz-mask{left:40px!important;top:423.4px!important;width:270px!important;height:380px!important;}
+  .bewijs .inner>img,.bewijs .inner>.hz-mask{left:40px!important;top:334.4px!important;width:270px!important;height:380px!important;}
   .bewijs .tekst{left:0;top:0;width:350px;gap:16px;}
   .bewijs .label{gap:8px;font-size:14px;line-height:normal;}
   .bewijs .label img{width:8px;height:18px;margin-top:1.5px;}
   .bewijs .tekst h2{width:350px;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
-  .bewijs .tekst h2 span{letter-spacing:-.24px;}
-  .bewijs .tekst h2 span[style*="letter-spacing"]{letter-spacing:-.6px!important;}
   .bewijs .tekst p{width:350px;font-size:15px;line-height:1.6;}
   .bewijs .tekst .knop{height:48px;}
   .bewijs .tekst .knop .blok{font-size:15px;}
@@ -764,25 +755,25 @@
   .glass{gap:10px;padding:18px;border-radius:18px;box-shadow:0 12px 30px 0 rgba(19,35,122,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);}
   .glass .pilltag{display:none;}
   /* Figma clips this card's contents (the stats run wider than 170) */
-  .bewijs .tekst+.glass{left:180px!important;top:383.4px!important;width:170px!important;overflow:hidden;}
+  .bewijs .tekst+.glass{left:180px!important;top:294.4px!important;width:170px!important;overflow:hidden;}
   .glass .jaar{font-size:48px;letter-spacing:-.96px;}
   .stats{gap:16px;}
   .stats b{font-size:18px;line-height:normal;}
   .stats span{line-height:normal;}
-  .bewijs .tekst+.glass+.glass{left:0!important;top:713.4px!important;width:300px!important;}
+  .bewijs .tekst+.glass+.glass{left:0!important;top:624.4px!important;width:300px!important;}
   .quote-by{gap:10px;}
   .quote-by img{width:36px;height:36px;}
   .quote-by b{font-size:14px;line-height:normal;white-space:nowrap;}
   .quote-txt{width:264px;font-size:17px;}
   .placeholder{font-size:14px;line-height:normal;letter-spacing:.84px;}
-  .bewijs .tekst+.glass+.glass+.glass{left:100px!important;top:930.4px!important;width:250px!important;}
+  .bewijs .tekst+.glass+.glass+.glass{left:100px!important;top:841.4px!important;width:250px!important;}
   .glass h3{font-size:16px;line-height:normal;}
   .vandaag{gap:10px;font-size:14px;line-height:normal;}
   .vandaag img{width:10px;height:20px;margin-top:.5px;}
   .meer{font-size:14px;line-height:normal;}
 
   /* ---------- Werken bij (41:10011): stacked, photo at the bottom ---------- */
-  .werk{height:738px;padding:80px 20px 0;}
+  .werk{height:774px;padding:80px 20px 0;}
   .werk .box{height:auto;flex-direction:column;align-items:flex-start;gap:16px;padding:32px 24px 16px;border-radius:28px;}
   .werk .tekst{flex:none;width:100%;gap:16px;}
   .werk .label{gap:8px;font-size:14px;line-height:normal;}

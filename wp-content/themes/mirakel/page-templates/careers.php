@@ -1,6 +1,6 @@
 <?php
 /**
- * Template Name: Mirakel – Careers
+ * Template Name: Mirakel – Werken bij
  *
  * Page content: templates/careers.php.
  */

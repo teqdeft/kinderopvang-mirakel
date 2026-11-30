@@ -1,6 +1,6 @@
 /* costs.html – page script */
 /* Cost calculator (indicative).
-   Gross per month = hours/day x days/week x 52 weeks / 12 months x hourly rate 2027 (rates table above).
+   Gross per month = uur/day x days/week x 52 weeks / 12 months x hourly rate 2027 (rates table above).
    Benefit = min(hours/month, 230) x min(hourly rate, maximum hourly rate) x benefit percentage.
    ASSUMPTIONS (not in the design, replace with the official 2027 figures once published):
    - maximum hourly rate: daycare 11.23, after-school care 9.98 (published 2026 maxima)
@@ -28,7 +28,7 @@
 
   var $ = function(id){ return document.getElementById(id); };
   var locatie = $('c-locatie'), inkomen = $('c-inkomen'), uren = $('c-uren'), dagen = $('c-dagen');
-  var eur = function(n){ return '€ ' + n.toLocaleString('en-GB',{minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var eur = function(n){ return '€ ' + n.toLocaleString('nl-NL',{minimumFractionDigits:2, maximumFractionDigits:2}); };
 
   function soort(){ return document.querySelector('input[name="soort"]:checked').value; }
 
@@ -37,7 +37,7 @@
     locatie.innerHTML = '';
     TARIEVEN[s].forEach(function(l, i){
       var o = document.createElement('option');
-      o.value = i; o.textContent = l.naam + ' (€ ' + l.tarief.toFixed(2) + ')';
+      o.value = i; o.textContent = l.naam + ' (' + eur(l.tarief) + ')';
       locatie.appendChild(o);
     });
   }
@@ -59,12 +59,12 @@
     var pct = percentage(ink);
     var toeslag = Math.min(urenMaand, MAX_UREN_PER_MAAND) * Math.min(tarief, MAX_TARIEF[s]) * pct / 100;
     var netto = Math.max(0, bruto - toeslag);
-    $('o-uren').textContent = urenMaand.toLocaleString('en-GB',{maximumFractionDigits:1}) + ' hours';
+    $('o-uren').textContent = urenMaand.toLocaleString('nl-NL',{maximumFractionDigits:1}) + ' uur';
     $('o-tarief').textContent = eur(tarief);
     $('o-bruto').textContent = eur(bruto);
-    $('o-pct').textContent = pct.toFixed(1) + '%';
+    $('o-pct').textContent = pct.toLocaleString('nl-NL',{minimumFractionDigits:1, maximumFractionDigits:1}) + '%';
     $('o-toeslag').textContent = '− ' + eur(toeslag);
-    $('o-netto').innerHTML = eur(netto) + '<small>per month</small>';
+    $('o-netto').innerHTML = eur(netto) + '<small>per maand</small>';
   }
 
   document.querySelectorAll('input[name="soort"]').forEach(function(r){
