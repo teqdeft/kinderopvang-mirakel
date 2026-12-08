@@ -95,8 +95,25 @@ function mirakel_page_class() {
 function mirakel_render( $key ) {
 	$file = MIRAKEL_DIR . '/templates/' . sanitize_file_name( $key ) . '.php';
 	if ( file_exists( $file ) ) {
+		ob_start();
 		include $file;
+		echo mirakel_nbsp( ob_get_clean() ); // phpcs:ignore WordPress.Security.EscapeOutput
 	}
+}
+
+/**
+ * Keeps a euro amount and a phone number together on one line: "€ 12,02" and "020 661 30 35"
+ * get non-breaking spaces. Runs on the rendered markup, so edits made in WordPress are covered too.
+ */
+function mirakel_nbsp( $html ) {
+	$html = preg_replace( '/€[ \t]+(?=\d)/u', "€\u{00A0}", $html );
+	return preg_replace_callback(
+		'/\b0\d{1,3}[ \t]\d{3}[ \t]\d{2}[ \t]\d{2}\b/',
+		function ( $m ) {
+			return str_replace( ' ', "\u{00A0}", $m[0] );
+		},
+		$html
+	);
 }
 
 /**
