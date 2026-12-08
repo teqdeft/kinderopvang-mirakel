@@ -95,9 +95,11 @@ function mirakel_page_class() {
 function mirakel_render( $key ) {
 	$file = MIRAKEL_DIR . '/templates/' . sanitize_file_name( $key ) . '.php';
 	if ( file_exists( $file ) ) {
+		$previous = mirakel_field_store_set( mirakel_field_store_for( $key ) );
 		ob_start();
 		include $file;
 		echo mirakel_nbsp( ob_get_clean() ); // phpcs:ignore WordPress.Security.EscapeOutput
+		mirakel_field_store_set( $previous );
 	}
 }
 

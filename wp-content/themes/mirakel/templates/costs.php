@@ -7,78 +7,78 @@
 defined( 'ABSPATH' ) || exit;
 ?>
 <section class="sec k-hero" id="kosten">
-    <div class="gloed" style="left:1056px;top:-96px;width:960px;height:614.4px;"><div style="inset:-34.99% -22.4%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/costs/hero-9fc8a.svg' ) ); ?>" alt=""></div></div>
-    <div class="gloed" style="left:-230.4px;top:288px;width:768px;height:537.6px;"><div style="inset:-34.97% -24.48%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/costs/hero-5a0b0.svg' ) ); ?>" alt=""></div></div>
+    <div class="gloed" style="left:1056px;top:-96px;width:960px;height:614.4px;"><div style="inset:-34.99% -22.4%;"><img src="<?php echo esc_url( mirakel_image_url( 'costs_kosten_001', 'svg/costs/hero-9fc8a.svg' ) ); ?>" alt=""></div></div>
+    <div class="gloed" style="left:-230.4px;top:288px;width:768px;height:537.6px;"><div style="inset:-34.97% -24.48%;"><img src="<?php echo esc_url( mirakel_image_url( 'costs_kosten_002', 'svg/costs/hero-5a0b0.svg' ) ); ?>" alt=""></div></div>
 
     <div class="inhoud">
       <div class="tekst">
-        <p class="kruimel">Kosten</p>
-        <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/costs/hero-e796e.svg' ) ); ?>" alt="">Tarieven en toeslag 2027</div>
-        <h1><span class="r1">Wat kost kinderopvang</span> <br><span>bij Mirakel?</span></h1>
-        <p class="lead">Je betaalt een uurtarief. Via de kinderopvangtoeslag krijg je een deel terug. Wat overblijft, betaal je zelf.</p>
+        <p class="kruimel"><?php mirakel_text( 'costs_kosten_003', 'Kosten', 'kosten · Kosten' ); ?></p>
+        <div class="label"><img src="<?php echo esc_url( mirakel_image_url( 'costs_kosten_004', 'svg/costs/hero-e796e.svg' ) ); ?>" alt="">Tarieven en toeslag 2027</div>
+        <h1><?php mirakel_html( 'costs_kosten_005', '<span class="r1">Wat kost kinderopvang</span> <br><span>bij Mirakel?</span>', 'kosten · Wat kost kinderopvang bij Mirakel?' ); ?></h1>
+        <p class="lead"><?php mirakel_text( 'costs_kosten_006', 'Je betaalt een uurtarief. Via de kinderopvangtoeslag krijg je een deel terug. Wat overblijft, betaal je zelf.', 'kosten · Je betaalt een uurtarief. Via de kinderopvangto…' ); ?></p>
         <div class="knoppen">
-          <a class="knop dark" href="#rekenmodule"><span class="blok">Bereken je kosten</span><span class="snede-pijl" aria-hidden="true"></span></a>
-          <a class="knop light ext" href="#"><span class="blok">Tarieven 2027 als PDF</span><span class="snede-pijl" aria-hidden="true"></span></a>
+          <a class="knop dark" href="#rekenmodule"><span class="blok"><?php mirakel_text( 'costs_kosten_007', 'Bereken je kosten', 'kosten · Bereken je kosten' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
+          <a class="knop light ext" href="#"><span class="blok"><?php mirakel_text( 'costs_kosten_008', 'Tarieven 2027 als PDF', 'kosten · Tarieven 2027 als PDF' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
         </div>
       </div>
       <div class="beeld">
 
-        <span class="foto foto-1920"><img src="<?php echo esc_url( mirakel_asset( 'img/costs/hero-6c948.png' ) ); ?>" alt="Kinderen maken groente en fruit klaar aan tafel"></span>
-        <span class="foto foto-1440"><img src="<?php echo esc_url( mirakel_asset( 'img/costs/hero-boog-breed.png' ) ); ?>" alt="Kinderen maken groente en fruit klaar aan tafel" loading="lazy"></span>
-        <span class="foto foto-768"><img src="<?php echo esc_url( mirakel_asset( 'img/costs/hero-boog-smal.png' ) ); ?>" alt="Kinderen maken groente en fruit klaar aan tafel" loading="lazy"></span>
+        <span class="foto foto-1920"><img src="<?php echo esc_url( mirakel_image_url( 'costs_kosten_009', 'img/costs/hero-6c948.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'costs_kosten_010', 'Kinderen maken groente en fruit klaar aan tafel', 'Alt-tekst: Kinderen maken groente en fruit klaar aan tafel' ) ); ?>"></span>
+        <span class="foto foto-1440"><img src="<?php echo esc_url( mirakel_image_url( 'costs_kosten_011', 'img/costs/hero-boog-breed.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'costs_kosten_012', 'Kinderen maken groente en fruit klaar aan tafel', 'Alt-tekst: Kinderen maken groente en fruit klaar aan tafel' ) ); ?>" loading="lazy"></span>
+        <span class="foto foto-768"><img src="<?php echo esc_url( mirakel_image_url( 'costs_kosten_013', 'img/costs/hero-boog-smal.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'costs_kosten_014', 'Kinderen maken groente en fruit klaar aan tafel', 'Alt-tekst: Kinderen maken groente en fruit klaar aan tafel' ) ); ?>" loading="lazy"></span>
       </div>
     </div>
   </section>
 
   <section class="sec tarieven" id="tarieven">
-    <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/costs/tarieven-4b333.svg' ) ); ?>" alt="">Uurtarieven 2027</div>
-    <h2 class="kop60">Wat je <span>per uur betaalt.</span></h2>
+    <div class="label"><img src="<?php echo esc_url( mirakel_image_url( 'costs_tarieven_015', 'svg/costs/tarieven-4b333.svg' ) ); ?>" alt="">Uurtarieven 2027</div>
+    <h2 class="kop60"><?php mirakel_html( 'costs_tarieven_016', 'Wat je <span>per uur betaalt.</span>', 'tarieven · Wat je per uur betaalt.' ); ?></h2>
     <table class="tabel">
       <thead>
-        <tr><th scope="col">Opvang</th><th scope="col">Uurtarief 2027</th><th scope="col">Locatie</th></tr>
+        <tr><th scope="col"><?php mirakel_text( 'costs_tarieven_017', 'Opvang', 'tarieven · Opvang' ); ?></th><th scope="col"><?php mirakel_text( 'costs_tarieven_018', 'Uurtarief 2027', 'tarieven · Uurtarief 2027' ); ?></th><th scope="col"><?php mirakel_text( 'costs_tarieven_019', 'Locatie', 'tarieven · Locatie' ); ?></th></tr>
       </thead>
       <tbody>
-        <tr><td>Kinderdagverblijf Amstelveen</td><td class="tarief">€ 13,02</td><td>Bovenkerkerweg</td></tr>
-        <tr><td>Kinderdagverblijf Amsterdam</td><td class="tarief">€ 12,91</td><td>Radboud</td></tr>
-        <tr><td>Kinderdagverblijf De Stal</td><td class="tarief">€ 12,14</td><td>Waverveen</td></tr>
-        <tr><td>Kinderdagverblijf Troetels</td><td class="tarief">€ 12,02</td><td>Vinkeveen</td></tr>
-        <tr><td>BSO Amstelveen</td><td class="tarief">€ 11,18</td><td>Bovenkerkerweg [en Pinoké?]</td></tr>
-        <tr><td>BSO Amsterdam</td><td class="tarief">€ 11,26</td><td>Kalfjeslaan</td></tr>
-        <tr><td>BSO De Stal</td><td class="tarief">€ 10,43</td><td>Waverveen</td></tr>
-        <tr><td>BSO Vinkeveen</td><td class="tarief">€ 10,53</td><td>De Schakel</td></tr>
+        <tr><td><?php mirakel_text( 'costs_tarieven_020', 'Kinderdagverblijf Amstelveen', 'tarieven · Kinderdagverblijf Amstelveen' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_021', '€ 13,02', 'tarieven · € 13,02' ); ?></td><td><?php mirakel_text( 'costs_tarieven_022', 'Bovenkerkerweg', 'tarieven · Bovenkerkerweg' ); ?></td></tr>
+        <tr><td><?php mirakel_text( 'costs_tarieven_023', 'Kinderdagverblijf Amsterdam', 'tarieven · Kinderdagverblijf Amsterdam' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_024', '€ 12,91', 'tarieven · € 12,91' ); ?></td><td><?php mirakel_text( 'costs_tarieven_025', 'Radboud', 'tarieven · Radboud' ); ?></td></tr>
+        <tr><td><?php mirakel_text( 'costs_tarieven_026', 'Kinderdagverblijf De Stal', 'tarieven · Kinderdagverblijf De Stal' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_027', '€ 12,14', 'tarieven · € 12,14' ); ?></td><td><?php mirakel_text( 'costs_tarieven_028', 'Waverveen', 'tarieven · Waverveen' ); ?></td></tr>
+        <tr><td><?php mirakel_text( 'costs_tarieven_029', 'Kinderdagverblijf Troetels', 'tarieven · Kinderdagverblijf Troetels' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_030', '€ 12,02', 'tarieven · € 12,02' ); ?></td><td><?php mirakel_text( 'costs_tarieven_031', 'Vinkeveen', 'tarieven · Vinkeveen' ); ?></td></tr>
+        <tr><td><?php mirakel_text( 'costs_tarieven_032', 'BSO Amstelveen', 'tarieven · BSO Amstelveen' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_033', '€ 11,18', 'tarieven · € 11,18' ); ?></td><td><?php mirakel_text( 'costs_tarieven_034', 'Bovenkerkerweg [en Pinoké?]', 'tarieven · Bovenkerkerweg [en Pinoké?]' ); ?></td></tr>
+        <tr><td><?php mirakel_text( 'costs_tarieven_035', 'BSO Amsterdam', 'tarieven · BSO Amsterdam' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_036', '€ 11,26', 'tarieven · € 11,26' ); ?></td><td><?php mirakel_text( 'costs_tarieven_037', 'Kalfjeslaan', 'tarieven · Kalfjeslaan' ); ?></td></tr>
+        <tr><td><?php mirakel_text( 'costs_tarieven_038', 'BSO De Stal', 'tarieven · BSO De Stal' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_039', '€ 10,43', 'tarieven · € 10,43' ); ?></td><td><?php mirakel_text( 'costs_tarieven_040', 'Waverveen', 'tarieven · Waverveen' ); ?></td></tr>
+        <tr><td><?php mirakel_text( 'costs_tarieven_041', 'BSO Vinkeveen', 'tarieven · BSO Vinkeveen' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_042', '€ 10,53', 'tarieven · € 10,53' ); ?></td><td><?php mirakel_text( 'costs_tarieven_043', 'De Schakel', 'tarieven · De Schakel' ); ?></td></tr>
       </tbody>
     </table>
-    <p class="noot">Uurtarief bij 52 weken opvang per jaar. Alle tarieven, ook voor extra dagen, staan in de tarieven-PDF.</p>
+    <p class="noot"><?php mirakel_text( 'costs_tarieven_044', 'Uurtarief bij 52 weken opvang per jaar. Alle tarieven, ook voor extra dagen, staan in de tarieven-PDF.', 'tarieven · Uurtarief bij 52 weken opvang per jaar. Alle ta…' ); ?></p>
   </section>
 
   <section class="sec reken" id="rekenmodule">
-    <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/costs/reken-a37f2.svg' ) ); ?>" alt="">Rekenhulp</div>
-    <h2 class="kop60">Reken uit wat je <span>zelf betaalt.</span></h2>
-    <p class="lead">Vul je inkomen en het aantal uren opvang in. De rekenhulp laat zien wat je na de kinderopvangtoeslag zelf betaalt.</p>
+    <div class="label"><img src="<?php echo esc_url( mirakel_image_url( 'costs_rekenmodule_045', 'svg/costs/reken-a37f2.svg' ) ); ?>" alt="">Rekenhulp</div>
+    <h2 class="kop60"><?php mirakel_html( 'costs_rekenmodule_046', 'Reken uit wat je <span>zelf betaalt.</span>', 'rekenmodule · Reken uit wat je zelf betaalt.' ); ?></h2>
+    <p class="lead"><?php mirakel_text( 'costs_rekenmodule_047', 'Vul je inkomen en het aantal uren opvang in. De rekenhulp laat zien wat je na de kinderopvangtoeslag zelf betaalt.', 'rekenmodule · Vul je inkomen en het aantal uren opvang in. De…' ); ?></p>
 
     <div class="calc">
       <form id="calc" novalidate onsubmit="return false;">
         <fieldset class="veld breed">
-          <legend>Soort opvang</legend>
+          <legend><?php mirakel_text( 'costs_rekenmodule_048', 'Soort opvang', 'rekenmodule · Soort opvang' ); ?></legend>
           <div class="soort">
-            <input type="radio" name="soort" id="soort-kdv" value="kdv" checked><label for="soort-kdv">Kinderdagverblijf</label>
-            <input type="radio" name="soort" id="soort-bso" value="bso"><label for="soort-bso">Buitenschoolse opvang</label>
+            <input type="radio" name="soort" id="soort-kdv" value="kdv" checked><label for="soort-kdv"><?php mirakel_text( 'costs_rekenmodule_049', 'Kinderdagverblijf', 'rekenmodule · Kinderdagverblijf' ); ?></label>
+            <input type="radio" name="soort" id="soort-bso" value="bso"><label for="soort-bso"><?php mirakel_text( 'costs_rekenmodule_050', 'Buitenschoolse opvang', 'rekenmodule · Buitenschoolse opvang' ); ?></label>
           </div>
         </fieldset>
         <div class="veld">
-          <label for="c-locatie">Locatie</label>
+          <label for="c-locatie"><?php mirakel_text( 'costs_rekenmodule_051', 'Locatie', 'rekenmodule · Locatie' ); ?></label>
           <select class="invoer" id="c-locatie"></select>
         </div>
         <div class="veld">
-          <label for="c-inkomen">Gezamenlijk inkomen per jaar</label>
+          <label for="c-inkomen"><?php mirakel_text( 'costs_rekenmodule_052', 'Gezamenlijk inkomen per jaar', 'rekenmodule · Gezamenlijk inkomen per jaar' ); ?></label>
           <div class="euro"><span aria-hidden="true">€</span><input class="invoer" id="c-inkomen" type="number" inputmode="numeric" min="0" step="1000" value="60000"></div>
         </div>
         <div class="veld">
-          <label for="c-uren">Uren opvang per dag</label>
+          <label for="c-uren"><?php mirakel_text( 'costs_rekenmodule_053', 'Uren opvang per dag', 'rekenmodule · Uren opvang per dag' ); ?></label>
           <input class="invoer" id="c-uren" type="number" inputmode="decimal" min="0" max="12" step="0.5" value="10">
         </div>
         <div class="veld">
-          <label for="c-dagen">Dagen per week</label>
+          <label for="c-dagen"><?php mirakel_text( 'costs_rekenmodule_054', 'Dagen per week', 'rekenmodule · Dagen per week' ); ?></label>
           <select class="invoer" id="c-dagen">
             <option value="1">1 dag</option>
             <option value="2" selected>2 dagen</option>
@@ -90,39 +90,39 @@ defined( 'ABSPATH' ) || exit;
       </form>
 
       <div class="uitkomst" aria-live="polite">
-        <h3>Jouw schatting per maand</h3>
+        <h3><?php mirakel_text( 'costs_rekenmodule_055', 'Jouw schatting per maand', 'rekenmodule · Jouw schatting per maand' ); ?></h3>
         <dl>
           <div><dt>Uren opvang per maand, à <span id="o-tarief">–</span> per uur</dt><dd id="o-uren">–</dd></div>
-          <div><dt>Brutokosten per maand</dt><dd id="o-bruto">–</dd></div>
+          <div><dt><?php mirakel_text( 'costs_rekenmodule_056', 'Brutokosten per maand', 'rekenmodule · Brutokosten per maand' ); ?></dt><dd id="o-bruto">–</dd></div>
           <div><dt>Kinderopvangtoeslag (indicatief, <span id="o-pct">–</span>)</dt><dd id="o-toeslag">–</dd></div>
         </dl>
-        <div class="netto"><span>Je betaalt zelf</span><output id="o-netto" for="c-locatie c-inkomen c-uren c-dagen">–</output></div>
-        <p class="disclaimer">Indicatieve berekening voor een eerste kind, op basis van 52 weken opvang per jaar. Je werkelijke kinderopvangtoeslag hangt af van je situatie; controleer dit bij de Belastingdienst.</p>
+        <div class="netto"><span><?php mirakel_text( 'costs_rekenmodule_057', 'Je betaalt zelf', 'rekenmodule · Je betaalt zelf' ); ?></span><output id="o-netto" for="c-locatie c-inkomen c-uren c-dagen">–</output></div>
+        <p class="disclaimer"><?php mirakel_text( 'costs_rekenmodule_058', 'Indicatieve berekening voor een eerste kind, op basis van 52 weken opvang per jaar. Je werkelijke kinderopvangtoeslag hangt af van je situatie; controleer dit bij de Belastingdienst.', 'rekenmodule · Indicatieve berekening voor een eerste kind, op…' ); ?></p>
       </div>
     </div>
   </section>
 
   <section class="sec stappen" id="zo-werkt-het">
-    <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/costs/stappen-7551e.svg' ) ); ?>" alt="">Zo werkt de toeslag</div>
-    <h2 class="kop60">In drie <span>stappen.</span></h2>
+    <div class="label"><img src="<?php echo esc_url( mirakel_image_url( 'costs_zo_werkt_het_059', 'svg/costs/stappen-7551e.svg' ) ); ?>" alt="">Zo werkt de toeslag</div>
+    <h2 class="kop60"><?php mirakel_html( 'costs_zo_werkt_het_060', 'In drie <span>stappen.</span>', 'zo-werkt-het · In drie stappen.' ); ?></h2>
     <ol>
       <li class="stap">
-        <span class="nr" style="background:#1ecc60;">1</span>
-        <h3>Kinderopvangtoeslag</h3>
-        <p>Wat het is en wie er recht op heeft.</p>
-        <a class="lees" href="#faq">Lees meer in de veelgestelde vragen →</a>
+        <span class="nr" style="background:#1ecc60;"><?php mirakel_text( 'costs_zo_werkt_het_061', '1', 'zo-werkt-het · 1' ); ?></span>
+        <h3><?php mirakel_text( 'costs_zo_werkt_het_062', 'Kinderopvangtoeslag', 'zo-werkt-het · Kinderopvangtoeslag' ); ?></h3>
+        <p><?php mirakel_text( 'costs_zo_werkt_het_063', 'Wat het is en wie er recht op heeft.', 'zo-werkt-het · Wat het is en wie er recht op heeft.' ); ?></p>
+        <a class="lees" href="#faq"><?php mirakel_text( 'costs_zo_werkt_het_064', 'Lees meer in de veelgestelde vragen →', 'zo-werkt-het · Lees meer in de veelgestelde vragen →' ); ?></a>
       </li>
       <li class="stap">
-        <span class="nr" style="background:#0a94e5;">2</span>
-        <h3>Wat je zelf betaalt</h3>
-        <p>Een rekenvoorbeeld met het uurtarief en de toeslag.</p>
-        <a class="lees" href="#faq">Lees meer in de veelgestelde vragen →</a>
+        <span class="nr" style="background:#0a94e5;"><?php mirakel_text( 'costs_zo_werkt_het_065', '2', 'zo-werkt-het · 2' ); ?></span>
+        <h3><?php mirakel_text( 'costs_zo_werkt_het_066', 'Wat je zelf betaalt', 'zo-werkt-het · Wat je zelf betaalt' ); ?></h3>
+        <p><?php mirakel_text( 'costs_zo_werkt_het_067', 'Een rekenvoorbeeld met het uurtarief en de toeslag.', 'zo-werkt-het · Een rekenvoorbeeld met het uurtarief en de toes…' ); ?></p>
+        <a class="lees" href="#faq"><?php mirakel_text( 'costs_zo_werkt_het_068', 'Lees meer in de veelgestelde vragen →', 'zo-werkt-het · Lees meer in de veelgestelde vragen →' ); ?></a>
       </li>
       <li class="stap">
-        <span class="nr" style="background:#fc555e;">3</span>
-        <h3>Aanvragen</h3>
-        <p>Je vraagt de toeslag aan bij de Belastingdienst.</p>
-        <a class="lees" href="https://www.belastingdienst.nl/">Naar de Belastingdienst →</a>
+        <span class="nr" style="background:#fc555e;"><?php mirakel_text( 'costs_zo_werkt_het_069', '3', 'zo-werkt-het · 3' ); ?></span>
+        <h3><?php mirakel_text( 'costs_zo_werkt_het_070', 'Aanvragen', 'zo-werkt-het · Aanvragen' ); ?></h3>
+        <p><?php mirakel_text( 'costs_zo_werkt_het_071', 'Je vraagt de toeslag aan bij de Belastingdienst.', 'zo-werkt-het · Je vraagt de toeslag aan bij de Belastingdienst.' ); ?></p>
+        <a class="lees" href="https://www.belastingdienst.nl/"><?php mirakel_text( 'costs_zo_werkt_het_072', 'Naar de Belastingdienst →', 'zo-werkt-het · Naar de Belastingdienst →' ); ?></a>
       </li>
     </ol>
   </section>
@@ -130,30 +130,30 @@ defined( 'ABSPATH' ) || exit;
   <section class="sec arr" id="downloads">
     <div class="kolommen">
       <div class="blok" style="background:#dce6f5;">
-        <h2>Arrangementen</h2>
-        <p>Een overzicht van onze pakketten en wat erbij hoort.</p>
-        <a class="lees" href="#">Bekijk de arrangementen →</a>
+        <h2><?php mirakel_text( 'costs_downloads_073', 'Arrangementen', 'downloads · Arrangementen' ); ?></h2>
+        <p><?php mirakel_text( 'costs_downloads_074', 'Een overzicht van onze pakketten en wat erbij hoort.', 'downloads · Een overzicht van onze pakketten en wat erbij h…' ); ?></p>
+        <a class="lees" href="#"><?php mirakel_text( 'costs_downloads_075', 'Bekijk de arrangementen →', 'downloads · Bekijk de arrangementen →' ); ?></a>
       </div>
       <div class="blok" style="background:#fff;">
-        <h2>Downloads</h2>
-        <a class="lees" href="#">Tarieven 2027 (PDF) →</a>
-        <a class="lees" href="#">Algemene voorwaarden (PDF) →</a>
-        <a class="lees" href="#">Arrangementen (PDF) →</a>
+        <h2><?php mirakel_text( 'costs_downloads_076', 'Downloads', 'downloads · Downloads' ); ?></h2>
+        <a class="lees" href="#"><?php mirakel_text( 'costs_downloads_077', 'Tarieven 2027 (PDF) →', 'downloads · Tarieven 2027 (PDF) →' ); ?></a>
+        <a class="lees" href="#"><?php mirakel_text( 'costs_downloads_078', 'Algemene voorwaarden (PDF) →', 'downloads · Algemene voorwaarden (PDF) →' ); ?></a>
+        <a class="lees" href="#"><?php mirakel_text( 'costs_downloads_079', 'Arrangementen (PDF) →', 'downloads · Arrangementen (PDF) →' ); ?></a>
       </div>
       <div class="vragen">
-        <h2>Vragen over kosten</h2>
+        <h2><?php mirakel_text( 'costs_downloads_080', 'Vragen over kosten', 'downloads · Vragen over kosten' ); ?></h2>
         <div class="accordeon">
           <div class="vraag">
-            <button type="button" aria-expanded="true" aria-controls="a1"><span>Wanneer betaal ik de factuur?</span><i aria-hidden="true">–</i></button>
-            <p class="antwoord" id="a1">[Antwoord van Mirakel volgt]</p>
+            <button type="button" aria-expanded="true" aria-controls="a1"><span><?php mirakel_text( 'costs_downloads_081', 'Wanneer betaal ik de factuur?', 'downloads · Wanneer betaal ik de factuur?' ); ?></span><i aria-hidden="true">–</i></button>
+            <p class="antwoord" id="a1"><?php mirakel_text( 'costs_downloads_082', '[Antwoord van Mirakel volgt]', 'downloads · [Antwoord van Mirakel volgt]' ); ?></p>
           </div>
           <div class="vraag">
-            <button type="button" aria-expanded="false" aria-controls="a2"><span>Kan ik uren ruilen?</span><i aria-hidden="true">+</i></button>
-            <p class="antwoord" id="a2" hidden>[Antwoord van Mirakel volgt]</p>
+            <button type="button" aria-expanded="false" aria-controls="a2"><span><?php mirakel_text( 'costs_downloads_083', 'Kan ik uren ruilen?', 'downloads · Kan ik uren ruilen?' ); ?></span><i aria-hidden="true">+</i></button>
+            <p class="antwoord" id="a2" hidden><?php mirakel_text( 'costs_downloads_084', '[Antwoord van Mirakel volgt]', 'downloads · [Antwoord van Mirakel volgt]' ); ?></p>
           </div>
           <div class="vraag">
-            <button type="button" aria-expanded="false" aria-controls="a3"><span>Hoe zeg ik de opvang op?</span><i aria-hidden="true">+</i></button>
-            <p class="antwoord" id="a3" hidden>[Antwoord van Mirakel volgt]</p>
+            <button type="button" aria-expanded="false" aria-controls="a3"><span><?php mirakel_text( 'costs_downloads_085', 'Hoe zeg ik de opvang op?', 'downloads · Hoe zeg ik de opvang op?' ); ?></span><i aria-hidden="true">+</i></button>
+            <p class="antwoord" id="a3" hidden><?php mirakel_text( 'costs_downloads_086', '[Antwoord van Mirakel volgt]', 'downloads · [Antwoord van Mirakel volgt]' ); ?></p>
           </div>
         </div>
       </div>
@@ -162,24 +162,24 @@ defined( 'ABSPATH' ) || exit;
 
   <section class="sec kom" id="kom-kijken">
     <div class="vlak">
-      <img src="<?php echo esc_url( mirakel_asset( 'svg/shared/kom-pattern.svg' ) ); ?>" alt="">
+      <img src="<?php echo esc_url( mirakel_image_url( 'costs_kom_kijken_087', 'svg/shared/kom-pattern.svg' ) ); ?>" alt="">
       <div class="inhoud">
-        <h2>Kom gerust een keer <em>kijken.</em></h2>
-        <p class="intro">Plan een rondleiding op een van onze locaties, of bel het hoofdkantoor op 020 661 30 35.</p>
+        <h2><?php mirakel_html( 'costs_kom_kijken_088', 'Kom gerust een keer <em>kijken.</em>', 'kom-kijken · Kom gerust een keer kijken.' ); ?></h2>
+        <p class="intro"><?php mirakel_text( 'costs_kom_kijken_089', 'Plan een rondleiding op een van onze locaties, of bel het hoofdkantoor op 020 661 30 35.', 'kom-kijken · Plan een rondleiding op een van onze locaties, …' ); ?></p>
         <div class="kaarten">
           <div class="kaart-wit">
-            <img class="ico30" src="<?php echo esc_url( mirakel_asset( 'svg/shared/icon-calendar.svg' ) ); ?>" alt="">
-            <h3>Rondleiding aanvragen</h3>
-            <p>Kies een locatie en een moment dat jou past.</p>
+            <img class="ico30" src="<?php echo esc_url( mirakel_image_url( 'costs_kom_kijken_090', 'svg/shared/icon-calendar.svg' ) ); ?>" alt="">
+            <h3><?php mirakel_text( 'costs_kom_kijken_091', 'Rondleiding aanvragen', 'kom-kijken · Rondleiding aanvragen' ); ?></h3>
+            <p><?php mirakel_text( 'costs_kom_kijken_092', 'Kies een locatie en een moment dat jou past.', 'kom-kijken · Kies een locatie en een moment dat jou past.' ); ?></p>
             <div class="spacer"></div>
-            <a class="knop dark" href="<?php echo esc_url( mirakel_url( 'location', 'tour' ) ); ?>"><span class="blok">Rondleiding</span><span class="snede-pijl" aria-hidden="true"></span></a>
+            <a class="knop dark" href="<?php echo esc_url( mirakel_url( 'location', 'tour' ) ); ?>"><span class="blok"><?php mirakel_text( 'costs_kom_kijken_093', 'Rondleiding', 'kom-kijken · Rondleiding' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
           </div>
           <div class="kaart-wit">
-            <img class="ico30" src="<?php echo esc_url( mirakel_asset( 'svg/shared/icon-phone.svg' ) ); ?>" alt="">
-            <h3>Inschrijven</h3>
-            <p>Schrijf je kind in via ons aanmeldportaal.</p>
+            <img class="ico30" src="<?php echo esc_url( mirakel_image_url( 'costs_kom_kijken_094', 'svg/shared/icon-phone.svg' ) ); ?>" alt="">
+            <h3><?php mirakel_text( 'costs_kom_kijken_095', 'Inschrijven', 'kom-kijken · Inschrijven' ); ?></h3>
+            <p><?php mirakel_text( 'costs_kom_kijken_096', 'Schrijf je kind in via ons aanmeldportaal.', 'kom-kijken · Schrijf je kind in via ons aanmeldportaal.' ); ?></p>
             <div class="spacer"></div>
-            <a class="knop dark ext" href="#register"><span class="blok">Inschrijven</span><span class="snede-pijl" aria-hidden="true"></span></a>
+            <a class="knop dark ext" href="#register"><span class="blok"><?php mirakel_text( 'costs_kom_kijken_097', 'Inschrijven', 'kom-kijken · Inschrijven' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
           </div>
         </div>
       </div>

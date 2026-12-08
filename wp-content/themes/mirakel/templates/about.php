@@ -7,16 +7,16 @@
 defined( 'ABSPATH' ) || exit;
 ?>
 <section class="sec over-hero" id="over">
-    <div class="gloed" style="left:1056px;top:-96px;width:960px;height:614.4px;"><div style="inset:-34.99% -22.4%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/about/hero-9fc8a.svg' ) ); ?>" alt=""></div></div>
-    <div class="gloed" style="left:-230.4px;top:288px;width:768px;height:537.6px;"><div style="inset:-34.97% -24.48%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/about/hero-5a0b0.svg' ) ); ?>" alt=""></div></div>
+    <div class="gloed" style="left:1056px;top:-96px;width:960px;height:614.4px;"><div style="inset:-34.99% -22.4%;"><img src="<?php echo esc_url( mirakel_image_url( 'about_over_001', 'svg/about/hero-9fc8a.svg' ) ); ?>" alt=""></div></div>
+    <div class="gloed" style="left:-230.4px;top:288px;width:768px;height:537.6px;"><div style="inset:-34.97% -24.48%;"><img src="<?php echo esc_url( mirakel_image_url( 'about_over_002', 'svg/about/hero-5a0b0.svg' ) ); ?>" alt=""></div></div>
 
     <div class="inhoud">
       <div class="tekst">
-        <p class="kruimel">Over Mirakel</p>
-        <div class="label l14"><img src="<?php echo esc_url( mirakel_asset( 'svg/about/hero-4b333.svg' ) ); ?>" alt="">Familiebedrijf sinds 1992</div>
-        <h1>Sinds 1992 <span>een familiebedrijf.</span></h1>
-        <p class="verhaal">Mirakel begon in 1992 in Amsterdam Buitenveldert, met Myra Quint aan het roer. Het was de eerste particuliere BSO van Nederland, toen nog NSO genoemd, en de eerste zonder subsidie. Inmiddels zijn we zeven locaties verder en werkt de tweede generatie mee.</p>
-        <p class="noot">[Verhaal in eigen woorden van Mirakel, maximaal zes regels.]</p>
+        <p class="kruimel"><?php mirakel_text( 'about_over_003', 'Over Mirakel', 'over · Over Mirakel' ); ?></p>
+        <div class="label l14"><img src="<?php echo esc_url( mirakel_image_url( 'about_over_004', 'svg/about/hero-4b333.svg' ) ); ?>" alt="">Familiebedrijf sinds 1992</div>
+        <h1><?php mirakel_html( 'about_over_005', 'Sinds 1992 <span>een familiebedrijf.</span>', 'over · Sinds 1992 een familiebedrijf.' ); ?></h1>
+        <p class="verhaal"><?php mirakel_text( 'about_over_006', 'Mirakel begon in 1992 in Amsterdam Buitenveldert, met Myra Quint aan het roer. Het was de eerste particuliere BSO van Nederland, toen nog NSO genoemd, en de eerste zonder subsidie. Inmiddels zijn we zeven locaties verder en werkt de tweede generatie mee.', 'over · Mirakel begon in 1992 in Amsterdam Buitenvelder…' ); ?></p>
+        <p class="noot"><?php mirakel_text( 'about_over_007', '[Verhaal in eigen woorden van Mirakel, maximaal zes regels.]', 'over · [Verhaal in eigen woorden van Mirakel, maximaal…' ); ?></p>
       </div>
       <div class="beeld"><span class="hz-mask hz-root"><picture>
         <source media="(min-width:1232px) and (max-width:1679.98px)" srcset="<?php echo esc_url( mirakel_asset( 'img/about/hero-d0ba5.png' ) ); ?>">
@@ -30,69 +30,69 @@ defined( 'ABSPATH' ) || exit;
 
   <section class="sec cijfers" aria-label="Mirakel in cijfers">
     <div class="rij">
-      <div class="feit" style="background:#baccf2;"><b>30+</b><span>jaar kinderopvang</span></div>
-      <div class="feit" style="background:#dce7d5;"><b>7</b><span>locaties</span></div>
-      <div class="feit" style="background:#f7bdb6;"><b>130</b><span>medewerkers</span></div>
-      <div class="feit" style="background:#dce6f5;"><b>1e</b><span>particuliere BSO van Nederland</span></div>
+      <div class="feit" style="background:#baccf2;"><?php mirakel_html( 'about_cijfers_008', '<b>30+</b><span>jaar kinderopvang</span>', 'cijfers · 30+jaar kinderopvang' ); ?></div>
+      <div class="feit" style="background:#dce7d5;"><?php mirakel_html( 'about_cijfers_009', '<b>7</b><span>locaties</span>', 'cijfers · 7locaties' ); ?></div>
+      <div class="feit" style="background:#f7bdb6;"><?php mirakel_html( 'about_cijfers_010', '<b>130</b><span>medewerkers</span>', 'cijfers · 130medewerkers' ); ?></div>
+      <div class="feit" style="background:#dce6f5;"><?php mirakel_html( 'about_cijfers_011', '<b>1e</b><span>particuliere BSO van Nederland</span>', 'cijfers · 1eparticuliere BSO van Nederland' ); ?></div>
     </div>
   </section>
 
   <section class="sec team" id="team">
-    <div class="label l14"><img src="<?php echo esc_url( mirakel_asset( 'svg/about/team-a37f2.svg' ) ); ?>" alt="">Het team op kantoor</div>
-    <h2 class="kop60">Wie bel je <span>waarvoor?</span></h2>
+    <div class="label l14"><img src="<?php echo esc_url( mirakel_image_url( 'about_team_012', 'svg/about/team-a37f2.svg' ) ); ?>" alt="">Het team op kantoor</div>
+    <h2 class="kop60"><?php mirakel_html( 'about_team_013', 'Wie bel je <span>waarvoor?</span>', 'team · Wie bel je waarvoor?' ); ?></h2>
     <ul class="lijst">
-      <li class="persoon"><img src="<?php echo esc_url( mirakel_asset( 'img/about/team-5994e.png' ) ); ?>" alt="Portret van Myra"><h3>Myra</h3><p>Directeur en eigenaar</p></li>
-      <li class="persoon"><img src="<?php echo esc_url( mirakel_asset( 'img/about/team-107f2.png' ) ); ?>" alt="Portret van Milo"><h3>Milo</h3><p>Adjunct-directeur</p></li>
-      <li class="persoon"><img src="<?php echo esc_url( mirakel_asset( 'img/about/team-faeb2.png' ) ); ?>" alt="Portret van Sandra"><h3>Sandra</h3><p>Operationeel management en communicatie</p></li>
-      <li class="persoon"><img src="<?php echo esc_url( mirakel_asset( 'img/about/team-eed93.png' ) ); ?>" alt="Portret van Jessica"><h3>Jessica</h3><p>Planning en plaatsing</p></li>
-      <li class="persoon"><img src="<?php echo esc_url( mirakel_asset( 'img/about/team-b4f08.png' ) ); ?>" alt="Portret van Hendrien"><h3>Hendrien</h3><p>Personeelszaken, beleid en advies</p></li>
-      <li class="persoon"><img src="<?php echo esc_url( mirakel_asset( 'img/about/team-38ff0.png' ) ); ?>" alt="Portret van Alexandra"><h3>Alexandra</h3><p>Personeelszaken, assistent en administratie</p></li>
-      <li class="persoon"><img src="<?php echo esc_url( mirakel_asset( 'img/about/team-73893.png' ) ); ?>" alt="Portret van Wendy"><h3>Wendy</h3><p>Pedagogisch beleid en personeelsplanning</p></li>
-      <li class="persoon"><img src="<?php echo esc_url( mirakel_asset( 'img/about/team-1a586.png' ) ); ?>" alt="Portret van Veronique"><h3>Veronique</h3><p>Pedagogisch beleid</p></li>
-      <li class="persoon"><img src="<?php echo esc_url( mirakel_asset( 'svg/about/team-a4bac.svg' ) ); ?>" alt=""><h3>Alice</h3><p>Pedagogisch coach</p></li>
-      <li class="persoon"><img src="<?php echo esc_url( mirakel_asset( 'img/about/team-2cd15.png' ) ); ?>" alt="Portret van Dakota"><h3>Dakota</h3><p>Brand, content en onlinecommunicatie</p></li>
+      <li class="persoon"><img src="<?php echo esc_url( mirakel_image_url( 'about_team_014', 'img/about/team-5994e.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_team_015', 'Portret van Myra', 'Alt-tekst: Portret van Myra' ) ); ?>"><h3><?php mirakel_text( 'about_team_016', 'Myra', 'team · Myra' ); ?></h3><p><?php mirakel_text( 'about_team_017', 'Directeur en eigenaar', 'team · Directeur en eigenaar' ); ?></p></li>
+      <li class="persoon"><img src="<?php echo esc_url( mirakel_image_url( 'about_team_018', 'img/about/team-107f2.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_team_019', 'Portret van Milo', 'Alt-tekst: Portret van Milo' ) ); ?>"><h3><?php mirakel_text( 'about_team_020', 'Milo', 'team · Milo' ); ?></h3><p><?php mirakel_text( 'about_team_021', 'Adjunct-directeur', 'team · Adjunct-directeur' ); ?></p></li>
+      <li class="persoon"><img src="<?php echo esc_url( mirakel_image_url( 'about_team_022', 'img/about/team-faeb2.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_team_023', 'Portret van Sandra', 'Alt-tekst: Portret van Sandra' ) ); ?>"><h3><?php mirakel_text( 'about_team_024', 'Sandra', 'team · Sandra' ); ?></h3><p><?php mirakel_text( 'about_team_025', 'Operationeel management en communicatie', 'team · Operationeel management en communicatie' ); ?></p></li>
+      <li class="persoon"><img src="<?php echo esc_url( mirakel_image_url( 'about_team_026', 'img/about/team-eed93.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_team_027', 'Portret van Jessica', 'Alt-tekst: Portret van Jessica' ) ); ?>"><h3><?php mirakel_text( 'about_team_028', 'Jessica', 'team · Jessica' ); ?></h3><p><?php mirakel_text( 'about_team_029', 'Planning en plaatsing', 'team · Planning en plaatsing' ); ?></p></li>
+      <li class="persoon"><img src="<?php echo esc_url( mirakel_image_url( 'about_team_030', 'img/about/team-b4f08.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_team_031', 'Portret van Hendrien', 'Alt-tekst: Portret van Hendrien' ) ); ?>"><h3><?php mirakel_text( 'about_team_032', 'Hendrien', 'team · Hendrien' ); ?></h3><p><?php mirakel_text( 'about_team_033', 'Personeelszaken, beleid en advies', 'team · Personeelszaken, beleid en advies' ); ?></p></li>
+      <li class="persoon"><img src="<?php echo esc_url( mirakel_image_url( 'about_team_034', 'img/about/team-38ff0.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_team_035', 'Portret van Alexandra', 'Alt-tekst: Portret van Alexandra' ) ); ?>"><h3><?php mirakel_text( 'about_team_036', 'Alexandra', 'team · Alexandra' ); ?></h3><p><?php mirakel_text( 'about_team_037', 'Personeelszaken, assistent en administratie', 'team · Personeelszaken, assistent en administratie' ); ?></p></li>
+      <li class="persoon"><img src="<?php echo esc_url( mirakel_image_url( 'about_team_038', 'img/about/team-73893.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_team_039', 'Portret van Wendy', 'Alt-tekst: Portret van Wendy' ) ); ?>"><h3><?php mirakel_text( 'about_team_040', 'Wendy', 'team · Wendy' ); ?></h3><p><?php mirakel_text( 'about_team_041', 'Pedagogisch beleid en personeelsplanning', 'team · Pedagogisch beleid en personeelsplanning' ); ?></p></li>
+      <li class="persoon"><img src="<?php echo esc_url( mirakel_image_url( 'about_team_042', 'img/about/team-1a586.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_team_043', 'Portret van Veronique', 'Alt-tekst: Portret van Veronique' ) ); ?>"><h3><?php mirakel_text( 'about_team_044', 'Veronique', 'team · Veronique' ); ?></h3><p><?php mirakel_text( 'about_team_045', 'Pedagogisch beleid', 'team · Pedagogisch beleid' ); ?></p></li>
+      <li class="persoon"><img src="<?php echo esc_url( mirakel_image_url( 'about_team_046', 'svg/about/team-a4bac.svg' ) ); ?>" alt=""><h3><?php mirakel_text( 'about_team_047', 'Alice', 'team · Alice' ); ?></h3><p><?php mirakel_text( 'about_team_048', 'Pedagogisch coach', 'team · Pedagogisch coach' ); ?></p></li>
+      <li class="persoon"><img src="<?php echo esc_url( mirakel_image_url( 'about_team_049', 'img/about/team-2cd15.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_team_050', 'Portret van Dakota', 'Alt-tekst: Portret van Dakota' ) ); ?>"><h3><?php mirakel_text( 'about_team_051', 'Dakota', 'team · Dakota' ); ?></h3><p><?php mirakel_text( 'about_team_052', 'Brand, content en onlinecommunicatie', 'team · Brand, content en onlinecommunicatie' ); ?></p></li>
     </ul>
   </section>
 
   <section class="sec tech" id="technische-dienst">
-    <div class="label l14"><img src="<?php echo esc_url( mirakel_asset( 'svg/about/hero-4b333.svg' ) ); ?>" alt="">Technische dienst</div>
+    <div class="label l14"><img src="<?php echo esc_url( mirakel_image_url( 'about_technische_dienst_053', 'svg/about/hero-4b333.svg' ) ); ?>" alt="">Technische dienst</div>
     <div class="kop">
-      <h2 class="kop60">Ons <span>technische team.</span></h2>
-      <p>Voor alle grote en kleine klusjes hebben we een eigen technische dienst.</p>
+      <h2 class="kop60"><?php mirakel_html( 'about_technische_dienst_054', 'Ons <span>technische team.</span>', 'technische-dienst · Ons technische team.' ); ?></h2>
+      <p><?php mirakel_text( 'about_technische_dienst_055', 'Voor alle grote en kleine klusjes hebben we een eigen technische dienst.', 'technische-dienst · Voor alle grote en kleine klusjes hebben we een…' ); ?></p>
     </div>
     <ul class="lijst">
-      <li class="medewerker"><img src="<?php echo esc_url( mirakel_asset( 'img/about/tech-b6767.jpg' ) ); ?>" alt="Portret van Alex"><div class="tekst"><h3>Alex</h3><p>Medewerker technische dienst</p></div></li>
-      <li class="medewerker"><img src="<?php echo esc_url( mirakel_asset( 'img/about/tech-60060.jpg' ) ); ?>" alt="Portret van Gregory"><div class="tekst"><h3>Gregory</h3><p>Medewerker technische dienst</p></div></li>
-      <li class="medewerker"><img src="<?php echo esc_url( mirakel_asset( 'img/about/tech-8ae17.jpg' ) ); ?>" alt="Portret van Richard"><div class="tekst"><h3>Richard</h3><p>Medewerker technische dienst</p></div></li>
+      <li class="medewerker"><img src="<?php echo esc_url( mirakel_image_url( 'about_technische_dienst_056', 'img/about/tech-b6767.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_technische_dienst_057', 'Portret van Alex', 'Alt-tekst: Portret van Alex' ) ); ?>"><div class="tekst"><h3><?php mirakel_text( 'about_technische_dienst_058', 'Alex', 'technische-dienst · Alex' ); ?></h3><p><?php mirakel_text( 'about_technische_dienst_059', 'Medewerker technische dienst', 'technische-dienst · Medewerker technische dienst' ); ?></p></div></li>
+      <li class="medewerker"><img src="<?php echo esc_url( mirakel_image_url( 'about_technische_dienst_060', 'img/about/tech-60060.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_technische_dienst_061', 'Portret van Gregory', 'Alt-tekst: Portret van Gregory' ) ); ?>"><div class="tekst"><h3><?php mirakel_text( 'about_technische_dienst_062', 'Gregory', 'technische-dienst · Gregory' ); ?></h3><p><?php mirakel_text( 'about_technische_dienst_063', 'Medewerker technische dienst', 'technische-dienst · Medewerker technische dienst' ); ?></p></div></li>
+      <li class="medewerker"><img src="<?php echo esc_url( mirakel_image_url( 'about_technische_dienst_064', 'img/about/tech-8ae17.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_technische_dienst_065', 'Portret van Richard', 'Alt-tekst: Portret van Richard' ) ); ?>"><div class="tekst"><h3><?php mirakel_text( 'about_technische_dienst_066', 'Richard', 'technische-dienst · Richard' ); ?></h3><p><?php mirakel_text( 'about_technische_dienst_067', 'Medewerker technische dienst', 'technische-dienst · Medewerker technische dienst' ); ?></p></div></li>
     </ul>
   </section>
 
   <section class="sec meer-over" id="meer">
-    <div class="label l14"><img src="<?php echo esc_url( mirakel_asset( 'svg/about/meer-7551e.svg' ) ); ?>" alt="">Meer over Mirakel</div>
-    <h2 class="kop60">Hoe we <span>werken.</span></h2>
+    <div class="label l14"><img src="<?php echo esc_url( mirakel_image_url( 'about_meer_068', 'svg/about/meer-7551e.svg' ) ); ?>" alt="">Meer over Mirakel</div>
+    <h2 class="kop60"><?php mirakel_html( 'about_meer_069', 'Hoe we <span>werken.</span>', 'meer · Hoe we werken.' ); ?></h2>
     <div class="teasers">
       <article class="teaser">
-        <img src="<?php echo esc_url( mirakel_asset( 'img/about/meer-0c856.jpg' ) ); ?>" alt="Baby op een rode zitzak">
+        <img src="<?php echo esc_url( mirakel_image_url( 'about_teaser_070', 'img/about/meer-0c856.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_teaser_071', 'Baby op een rode zitzak', 'Alt-tekst: Baby op een rode zitzak' ) ); ?>">
         <div class="tekst">
-          <h3>Onze werkwijze</h3>
-          <p>Onze pedagogische visie, de zes interactievaardigheden en hoe we de ontwikkeling van je kind volgen.</p>
-          <a href="#werkwijze">Lees meer →</a>
+          <h3><?php mirakel_text( 'about_teaser_072', 'Onze werkwijze', 'teaser · Onze werkwijze' ); ?></h3>
+          <p><?php mirakel_text( 'about_teaser_073', 'Onze pedagogische visie, de zes interactievaardigheden en hoe we de ontwikkeling van je kind volgen.', 'teaser · Onze pedagogische visie, de zes interactievaard…' ); ?></p>
+          <a href="#werkwijze"><?php mirakel_text( 'about_teaser_074', 'Lees meer →', 'teaser · Lees meer →' ); ?></a>
         </div>
       </article>
       <article class="teaser">
-        <img src="<?php echo esc_url( mirakel_asset( 'img/about/meer-d2ac3.jpg' ) ); ?>" alt="Meisje schildert aan tafel">
+        <img src="<?php echo esc_url( mirakel_image_url( 'about_teaser_075', 'img/about/meer-d2ac3.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_teaser_076', 'Meisje schildert aan tafel', 'Alt-tekst: Meisje schildert aan tafel' ) ); ?>">
         <div class="tekst">
-          <h3>Inspraak en klachten</h3>
-          <p>De oudercommissie, inspraak en wat je doet als iets niet goed gaat.</p>
-          <a href="#inspraak">Lees meer →</a>
+          <h3><?php mirakel_text( 'about_teaser_077', 'Inspraak en klachten', 'teaser · Inspraak en klachten' ); ?></h3>
+          <p><?php mirakel_text( 'about_teaser_078', 'De oudercommissie, inspraak en wat je doet als iets niet goed gaat.', 'teaser · De oudercommissie, inspraak en wat je doet als …' ); ?></p>
+          <a href="#inspraak"><?php mirakel_text( 'about_teaser_079', 'Lees meer →', 'teaser · Lees meer →' ); ?></a>
         </div>
       </article>
       <article class="teaser">
-        <img src="<?php echo esc_url( mirakel_asset( 'img/about/meer-27b5c.jpg' ) ); ?>" alt="Pedagogisch medewerker leest kinderen buiten voor uit een prentenboek">
+        <img src="<?php echo esc_url( mirakel_image_url( 'about_teaser_080', 'img/about/meer-27b5c.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_teaser_081', 'Pedagogisch medewerker leest kinderen buiten voor uit een prentenboek', 'Alt-tekst: Pedagogisch medewerker leest kinderen buiten voor uit een prentenboek' ) ); ?>">
         <div class="tekst">
-          <h3>Werken bij Mirakel</h3>
-          <p>Kom werken waar collega's blijven.</p>
-          <a href="<?php echo esc_url( mirakel_url( 'careers' ) ); ?>">Bekijk vacatures →</a>
+          <h3><?php mirakel_text( 'about_teaser_082', 'Werken bij Mirakel', 'teaser · Werken bij Mirakel' ); ?></h3>
+          <p><?php mirakel_text( 'about_teaser_083', 'Kom werken waar collega\'s blijven.', 'teaser · Kom werken waar collega\'s blijven.' ); ?></p>
+          <a href="<?php echo esc_url( mirakel_url( 'careers' ) ); ?>"><?php mirakel_text( 'about_teaser_084', 'Bekijk vacatures →', 'teaser · Bekijk vacatures →' ); ?></a>
         </div>
       </article>
     </div>
@@ -100,24 +100,24 @@ defined( 'ABSPATH' ) || exit;
 
   <section class="sec kom" id="kom-kijken">
     <div class="vlak">
-      <img src="<?php echo esc_url( mirakel_asset( 'svg/shared/kom-pattern.svg' ) ); ?>" alt="">
+      <img src="<?php echo esc_url( mirakel_image_url( 'about_kom_kijken_085', 'svg/shared/kom-pattern.svg' ) ); ?>" alt="">
       <div class="inhoud">
-        <h2>Kom gerust een keer <em>kijken.</em></h2>
-        <p class="intro">Plan een rondleiding op een van onze locaties, of bel het hoofdkantoor op 020 661 30 35.</p>
+        <h2><?php mirakel_html( 'about_kom_kijken_086', 'Kom gerust een keer <em>kijken.</em>', 'kom-kijken · Kom gerust een keer kijken.' ); ?></h2>
+        <p class="intro"><?php mirakel_text( 'about_kom_kijken_087', 'Plan een rondleiding op een van onze locaties, of bel het hoofdkantoor op 020 661 30 35.', 'kom-kijken · Plan een rondleiding op een van onze locaties, …' ); ?></p>
         <div class="kaarten">
           <div class="kaart-wit">
-            <img class="ico30" src="<?php echo esc_url( mirakel_asset( 'svg/shared/icon-calendar.svg' ) ); ?>" alt="">
-            <h3>Rondleiding aanvragen</h3>
-            <p>Kies een locatie en een moment dat jou past.</p>
+            <img class="ico30" src="<?php echo esc_url( mirakel_image_url( 'about_kom_kijken_088', 'svg/shared/icon-calendar.svg' ) ); ?>" alt="">
+            <h3><?php mirakel_text( 'about_kom_kijken_089', 'Rondleiding aanvragen', 'kom-kijken · Rondleiding aanvragen' ); ?></h3>
+            <p><?php mirakel_text( 'about_kom_kijken_090', 'Kies een locatie en een moment dat jou past.', 'kom-kijken · Kies een locatie en een moment dat jou past.' ); ?></p>
             <div class="spacer"></div>
-            <a class="knop dark" href="<?php echo esc_url( mirakel_url( 'location', 'tour' ) ); ?>"><span class="blok">Rondleiding</span><span class="snede-pijl" aria-hidden="true"></span></a>
+            <a class="knop dark" href="<?php echo esc_url( mirakel_url( 'location', 'tour' ) ); ?>"><span class="blok"><?php mirakel_text( 'about_kom_kijken_091', 'Rondleiding', 'kom-kijken · Rondleiding' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
           </div>
           <div class="kaart-wit">
-            <img class="ico30" src="<?php echo esc_url( mirakel_asset( 'svg/shared/icon-phone.svg' ) ); ?>" alt="">
-            <h3>Bellen</h3>
-            <p>020 661 30 35, het hoofdkantoor in Aalsmeer.</p>
+            <img class="ico30" src="<?php echo esc_url( mirakel_image_url( 'about_kom_kijken_092', 'svg/shared/icon-phone.svg' ) ); ?>" alt="">
+            <h3><?php mirakel_text( 'about_kom_kijken_093', 'Bellen', 'kom-kijken · Bellen' ); ?></h3>
+            <p><?php mirakel_text( 'about_kom_kijken_094', '020 661 30 35, het hoofdkantoor in Aalsmeer.', 'kom-kijken · 020 661 30 35, het hoofdkantoor in Aalsmeer.' ); ?></p>
             <div class="spacer"></div>
-            <a class="knop dark" href="tel:+31206613035"><span class="blok">Bel 020 661 30 35</span><span class="snede-pijl" aria-hidden="true"></span></a>
+            <a class="knop dark" href="tel:+31206613035"><span class="blok"><?php mirakel_text( 'about_kom_kijken_095', 'Bel 020 661 30 35', 'kom-kijken · Bel 020 661 30 35' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
           </div>
         </div>
       </div>

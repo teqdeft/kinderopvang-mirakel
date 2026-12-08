@@ -55,3 +55,24 @@ Page keys: `home`, `daycare`, `location`, `costs`, `careers`, `about`, `vacancy`
   (`design-data/figma-frames.md`), e.g. in the browser console on http://localhost/mirakel/:
   `document.getElementById('page').offsetHeight` at each window width.
 - Debug log: `wp-content/debug.log` (WP_DEBUG_LOG is on locally).
+
+## Editable content (ACF Pro)
+
+Text and images on every page are fields in ACF Pro, like the bb.q site. The build turns each page's markup into
+calls to inc/fields.php (design-data/tools/fieldify.js) and writes inc/acf-fields.php:
+
+| Markup | Template |
+| --- | --- |
+| text in an element, e.g. <h2>Titel</h2> | mirakel_text( 'home_hero_003', 'Titel', 'Hero · Titel' ); |
+| text with span, em, strong, br | mirakel_html( ... ) (wp_kses_post) |
+| <img src="assets/..."> | mirakel_image_url( key, 'svg/...' ) (media library image, else the design's file) |
+| alt="..." | mirakel_get( key, 'alt', label ) |
+
+- Groups: one per page (location: the front page, or the page template) and "Website settings" (header, ticker,
+  footer) on the options page mirakel-settings. Fields are grouped by section, as tabs.
+- Keys are <page>_<section>_<nr> in page order. They are storage: do not renumber them once content is saved.
+- Empty = design default. A field the editor clears shows the design's text again.
+- Not fields (yet): links and button targets, page-to-page links, decorative SVGs, repeated cards (each card has
+  its own fields), and text next to block elements (the build reports it as "static text").
+- Rebuild after changing the HTML: node design-data/tools/build-theme.js. Check that each page's rendered body
+  stays the same as before (no visible change with the defaults).
