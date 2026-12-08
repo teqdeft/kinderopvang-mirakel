@@ -110,6 +110,9 @@ button.knop{border:0;padding:0;background:none;font:inherit;}
 .dropdown a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 14px;border-radius:12px;color:var(--navy);font:500 15px/1.3 var(--sans);white-space:nowrap;transition:background .2s;}
 .dropdown a small{color:var(--muted);font-size:13px;font-weight:400;}
 .dropdown a:hover{background:var(--tint-soft);}
+/* Menu items marked "alleen in het mobiele menu": hidden on desktop, shown in the mobile menu */
+.nav .only-mobile{display:none;}
+@media (max-width:895.98px){.nav .only-mobile{display:flex;}}
 
 /* ---------- Decorative blurred glows: slow drift ---------- */
 .gloed{position:absolute;pointer-events:none;animation:drift 18s ease-in-out infinite alternate;}
