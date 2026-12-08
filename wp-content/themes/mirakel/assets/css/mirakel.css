@@ -63,9 +63,9 @@ button,input,select,textarea{font:inherit;color:inherit;}
 /* ---------- Split button ("knop gesplitst"): label + slant + yellow arrow tile ---------- */
 .knop{display:inline-flex;align-items:stretch;position:relative;height:56px;flex:none;text-decoration:none;cursor:pointer;}
 button.knop{border:0;padding:0;background:none;font:inherit;}
-.knop .blok{position:relative;display:flex;align-items:center;padding:0 22px 0 24px;border-radius:14px 0 0 14px;font:600 16px/1 var(--sans);white-space:nowrap;transition:background-color .25s var(--ease);}
+.knop .blok{position:relative;display:flex;align-items:center;padding:0 22px 0 24px;border-radius:7px 0 0 7px;font:600 16px/1 var(--sans);white-space:nowrap;transition:background-color .25s var(--ease);}
 .knop .blok::after{content:"";position:absolute;top:0;right:-12px;width:13px;height:100%;background:inherit;clip-path:polygon(0 0,100% 0,0 100%);}
-.knop .snede-pijl{position:relative;width:62px;margin-left:5px;flex:none;background:var(--yellow);clip-path:polygon(12px 0,100% 0,100% 100%,0 100%);border-radius:0 14px 14px 0;}
+.knop .snede-pijl{position:relative;width:62px;margin-left:5px;flex:none;background:var(--yellow);clip-path:polygon(12px 0,100% 0,100% 100%,0 100%);border-radius:0 7px 7px 0;}
 .knop .snede-pijl::before{content:"";position:absolute;left:calc(50% - 9px);top:calc(50% - 9px);width:18px;height:18px;background:var(--navy);-webkit-mask:var(--arrow) center/18px 18px no-repeat;mask:var(--arrow) center/18px 18px no-repeat;transition:transform .25s var(--ease);}
 .knop.ext .snede-pijl::before{-webkit-mask-image:var(--arrow-ext);mask-image:var(--arrow-ext);}
 .knop:hover .snede-pijl::before{transform:translateX(3px);}
@@ -92,7 +92,7 @@ button.knop{border:0;padding:0;background:none;font:inherit;}
 /* ---------- Header: fixed under the ticker, turns into a glass bar after scrolling ---------- */
 .header{position:fixed;left:var(--page-left,0px);top:var(--hdr-top,47px);width:var(--canvas-w,1920px);padding:20px 120px;z-index:60;}
 .header .bar{display:flex;align-items:center;gap:40px;width:100%;padding:11px 0;border-radius:24px;border:1px solid transparent;transition:background .35s var(--ease),box-shadow .35s var(--ease),padding .35s var(--ease),backdrop-filter .35s,border-color .35s;}
-.is-scrolled .header .bar{background:linear-gradient(120deg,rgba(255,255,255,.72),rgba(251,248,243,.5));-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6);border-color:rgba(255,255,255,.85);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 14px 34px rgba(19,35,123,.12);padding:10px 10px 10px 32px;}
+.is-scrolled .header .bar{padding:10px 10px 10px 32px;}
 .is-scrolled .header .logo{width:132px;height:43.2px;}
 .is-scrolled .header .logo__in{transform:scale(.8333);}
 .header .actions{display:flex;gap:12px;align-items:center;}
@@ -383,9 +383,9 @@ html.menu-open,html.menu-open body{overflow:hidden;}
   .mnav__top .burger{width:36px;height:36px;}
   /* Header button is the Figma M button at 88% (42.24px high, 14px label) */
   .header .knop{height:42.24px;}
-  .header .knop .blok{padding:0 8.8px 0 17.6px;font-size:14px;border-radius:12.32px 0 0 12.32px;}
+  .header .knop .blok{padding:0 8.8px 0 17.6px;font-size:14px;border-radius:7px 0 0 7px;}
   .header .knop .blok::after{right:-10.56px;width:11.56px;}
-  .header .knop .snede-pijl{width:47.52px;margin-left:4.4px;clip-path:polygon(10.56px 0,100% 0,100% 100%,0 100%);border-radius:0 12.32px 12.32px 0;}
+  .header .knop .snede-pijl{width:47.52px;margin-left:4.4px;clip-path:polygon(10.56px 0,100% 0,100% 100%,0 100%);border-radius:0 7px 7px 0;}
   .header .knop .snede-pijl::before{left:calc(50% - 7.92px);top:calc(50% - 7.92px);width:15.84px;height:15.84px;-webkit-mask-size:15.84px 15.84px;mask-size:15.84px 15.84px;}
 
   .pill{gap:8px;padding:11px 13px 11px 16px;font:500 14px/1.5 var(--sans);}

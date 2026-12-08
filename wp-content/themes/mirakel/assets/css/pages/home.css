@@ -146,7 +146,7 @@
 
   /* ---------- Instagram ---------- */
   .insta{height:779px;padding:180px 120px 0;display:flex;flex-direction:column;gap:44px;}
-  .insta .kop{display:flex;align-items:flex-end;justify-content:space-between;}
+  .insta .kop{display:flex;align-items:baseline;justify-content:space-between;}
   .insta h2{font:400 88px/1.02 var(--serif);letter-spacing:-2.2px;color:var(--navy);}
   .insta h2 em{font-style:italic;}
   .insta h2 span{color:#a7aecf;}
@@ -301,7 +301,7 @@
 
   /* ---------- Instagram (41:2973) ---------- */
   .insta{height:646px;padding:150px 90px 0;}
-  .insta .kop{justify-content:flex-start;}
+  .insta .kop{justify-content:space-between;}
   .insta h2{width:800px;font-size:68px;letter-spacing:-2.85px;}
   .post .beeld{height:300px;}
   .post p{width:auto;}
@@ -327,6 +327,8 @@
   .hero .cta .snede-pijl{width:54px;}
   /* cards: dev-build grid in the 896 content width; first fact card top = Figma's (510.2) */
   .hero .cards{--cvw:10.24px;left:64px;top:500.2px;width:896px;}
+  .hero .card{border-radius:12px;}
+  .card.fact .lbl p{font-size:14px;}
 
   /* ---------- Snelknoppen (38:1587) ---------- */
   .snel{height:755px;padding:78px 40px 0;}
@@ -399,7 +401,7 @@
   .loc-kaart>.pin:nth-of-type(7){left:246.91px!important;top:506.04px!important;}
   .loc-kaart .lijn{left:96.16px!important;top:320.71px!important;width:36.98px!important;height:66.13px!important;border-right:1.07px solid rgba(255,255,255,.45);border-bottom:1.07px solid rgba(255,255,255,.45);}
   .loc-kaart .lijn img{display:none;}
-  .popup{left:24px;top:177.78px;width:394px;padding:24px;gap:14px;border-width:1.07px;border-radius:2.84px;}
+  .popup{left:24px;top:177.78px;width:394px;padding:24px;gap:14px;border-width:1.07px;border-radius:12px;}
   .popup .kop{gap:9px;}
   .popup .kop i{width:8.53px;height:8.53px;border-radius:2.13px;}
   .popup .kop h3{font-size:14px;}
@@ -498,11 +500,12 @@
   .hero .cta{left:50%;top:424.4px;transform:translateX(-50%);}
   /* cards: dev-build grid in the 672 content width; first fact card top = Figma's (618.5) */
   .hero .cards{--cvw:7.68px;left:48px;top:608.5px;width:672px;}
+  .hero .card{border-radius:12px;}
   /* 159px-wide cards: tighter fact type so the text fits (the dev build clips it here) */
-  .card.fact{padding:14px;}
-  .card.fact .big{font-size:40px;}
+  .card.fact{padding:24px;}
+  .card.fact .big{font-size:50px;}
   .card.fact .lbl h3{font-size:16px;padding-bottom:8px;margin-bottom:8px;}
-  .card.fact .lbl p{font-size:12px;line-height:1.35;}
+  .card.fact .lbl p{font-size:14px;line-height:1.35;}
 
   /* ---------- Snelknoppen (38:5129): three rows, photo beside each panel ---------- */
   .snel{height:1097px;padding:56px 40px 0;}
@@ -576,7 +579,7 @@
   .loc-kaart>.pin:nth-of-type(6){left:268px!important;top:501px!important;}
   .loc-kaart>.pin:nth-of-type(7){left:496px!important;top:465px!important;}
   .loc-kaart .lijn{display:none;}
-  .popup{left:210px;top:160px;width:394px;padding:21.07px;gap:14px;border-width:1.07px;border-radius:2.84px;}
+  .popup{left:210px;top:160px;width:394px;padding:21.07px;gap:14px;border-width:1.07px;border-radius:12px;}
   .popup .kop{gap:9px;}
   .popup .kop i{width:8.53px;height:8.53px;border-radius:2.13px;}
   .popup .kop h3{font-size:14px;}
@@ -675,7 +678,8 @@
   /* 40px extra top room (and 40px higher) so the raised cards 2 and 4 aren't clipped by the scroller */
   .hero .cards{--cvw:3.9px;left:0;top:529.6px;width:390px;display:flex;gap:14px;padding:56px 20px 48px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none;}
   .hero .cards::-webkit-scrollbar{display:none;}
-  .hero .card{flex:0 0 62%;scroll-snap-align:start;}
+  .hero .card{flex:0 0 62%;scroll-snap-align:start;border-radius:24px;}
+  .card.fact .lbl p{font-size:14px;}
 
   /* ---------- Snelknoppen (41:9792): stacked panel / photo ---------- */
   .snel{height:1493px;padding:56px 20px 0;}
@@ -740,7 +744,7 @@
   .loc-kaart>.pin:nth-of-type(7){left:262px!important;top:236px!important;}
 
   /* ---------- Bewijs (41:9965): text, then photo with three cards ---------- */
-  .bewijs{height:1218px;padding:80px 20px 0;}
+  .bewijs{height:1239px;padding:80px 20px 0;}
   .bewijs .inner{width:350px;height:1137.4px;}
   .bewijs .inner>.gloed{display:none;}
   .bewijs .inner>img,.bewijs .inner>.hz-mask{left:40px!important;top:334.4px!important;width:270px!important;height:380px!important;}
