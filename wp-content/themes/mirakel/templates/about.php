@@ -18,13 +18,13 @@ defined( 'ABSPATH' ) || exit;
         <p class="verhaal"><?php mirakel_text( 'about_over_006', 'Mirakel begon in 1992 in Amsterdam Buitenveldert, met Myra Quint aan het roer. Het was de eerste particuliere BSO van Nederland, toen nog NSO genoemd, en de eerste zonder subsidie. Inmiddels zijn we zeven locaties verder en werkt de tweede generatie mee.', 'Over · Mirakel begon in 1992 in Amsterdam Buitenvelder…' ); ?></p>
         <p class="noot"><?php mirakel_text( 'about_over_007', '[Verhaal in eigen woorden van Mirakel, maximaal zes regels.]', 'Over · [Verhaal in eigen woorden van Mirakel, maximaal…' ); ?></p>
       </div>
-      <div class="beeld"><span class="hz-mask hz-root"><picture>
+      <div class="beeld"><span class="hz-mask hz-root"><?php if ( mirakel_field_value( 'about_over_foto', 0 ) ) : ?><img class="hz" data-no-zoom src="<?php echo esc_url( mirakel_image_url( 'about_over_foto', '' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_over_foto_alt', 'Speelruimte op een Mirakel-locatie met boekenkasten, een ballenbak en springdieren', 'Alt-tekst: Speelruimte op een Mirakel-locatie met boekenkasten, een ballenbak en springdieren' ) ); ?>" style="object-fit:cover"><?php else : ?><picture>
         <source media="(min-width:1232px) and (max-width:1679.98px)" srcset="<?php echo esc_url( mirakel_asset( 'img/about/hero-d0ba5.png' ) ); ?>">
         <source media="(min-width:896px) and (max-width:1231.98px)" srcset="<?php echo esc_url( mirakel_asset( 'img/about/hero-eb337.png' ) ); ?>">
         <source media="(min-width:579px) and (max-width:895.98px)" srcset="<?php echo esc_url( mirakel_asset( 'img/about/hero-4308c.png' ) ); ?>">
         <source media="(max-width:578.98px)" srcset="<?php echo esc_url( mirakel_asset( 'img/about/hero-5e7be.png' ) ); ?>">
-        <img class="hz" data-no-zoom src="<?php echo esc_url( mirakel_asset( 'img/about/hero-c95da.png' ) ); ?>" alt="Speelruimte op een Mirakel-locatie met boekenkasten, een ballenbak en springdieren">
-      </picture></span></div>
+        <img class="hz" data-no-zoom src="<?php echo esc_url( mirakel_asset( 'img/about/hero-c95da.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_over_foto_alt', 'Speelruimte op een Mirakel-locatie met boekenkasten, een ballenbak en springdieren', 'Alt-tekst: Speelruimte op een Mirakel-locatie met boekenkasten, een ballenbak en springdieren' ) ); ?>">
+      </picture><?php endif; ?></span></div>
     </div>
   </section>
 

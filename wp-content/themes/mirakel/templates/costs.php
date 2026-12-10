@@ -38,14 +38,9 @@ defined( 'ABSPATH' ) || exit;
         <tr><th scope="col"><?php mirakel_text( 'costs_tarieven_017', 'Opvang', 'Tarieven · Opvang' ); ?></th><th scope="col"><?php mirakel_text( 'costs_tarieven_018', 'Uurtarief 2027', 'Tarieven · Uurtarief 2027' ); ?></th><th scope="col"><?php mirakel_text( 'costs_tarieven_019', 'Locatie', 'Tarieven · Locatie' ); ?></th></tr>
       </thead>
       <tbody>
-        <tr><td><?php mirakel_text( 'costs_tarieven_020', 'Kinderdagverblijf Amstelveen', 'Tarieven · Kinderdagverblijf Amstelveen' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_021', '€ 13,02', 'Tarieven · € 13,02' ); ?></td><td><?php mirakel_text( 'costs_tarieven_022', 'Bovenkerkerweg', 'Tarieven · Bovenkerkerweg' ); ?></td></tr>
-        <tr><td><?php mirakel_text( 'costs_tarieven_023', 'Kinderdagverblijf Amsterdam', 'Tarieven · Kinderdagverblijf Amsterdam' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_024', '€ 12,91', 'Tarieven · € 12,91' ); ?></td><td><?php mirakel_text( 'costs_tarieven_025', 'Radboud', 'Tarieven · Radboud' ); ?></td></tr>
-        <tr><td><?php mirakel_text( 'costs_tarieven_026', 'Kinderdagverblijf De Stal', 'Tarieven · Kinderdagverblijf De Stal' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_027', '€ 12,14', 'Tarieven · € 12,14' ); ?></td><td><?php mirakel_text( 'costs_tarieven_028', 'Waverveen', 'Tarieven · Waverveen' ); ?></td></tr>
-        <tr><td><?php mirakel_text( 'costs_tarieven_029', 'Kinderdagverblijf Troetels', 'Tarieven · Kinderdagverblijf Troetels' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_030', '€ 12,02', 'Tarieven · € 12,02' ); ?></td><td><?php mirakel_text( 'costs_tarieven_031', 'Vinkeveen', 'Tarieven · Vinkeveen' ); ?></td></tr>
-        <tr><td><?php mirakel_text( 'costs_tarieven_032', 'BSO Amstelveen', 'Tarieven · BSO Amstelveen' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_033', '€ 11,18', 'Tarieven · € 11,18' ); ?></td><td><?php mirakel_text( 'costs_tarieven_034', 'Bovenkerkerweg [en Pinoké?]', 'Tarieven · Bovenkerkerweg [en Pinoké?]' ); ?></td></tr>
-        <tr><td><?php mirakel_text( 'costs_tarieven_035', 'BSO Amsterdam', 'Tarieven · BSO Amsterdam' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_036', '€ 11,26', 'Tarieven · € 11,26' ); ?></td><td><?php mirakel_text( 'costs_tarieven_037', 'Kalfjeslaan', 'Tarieven · Kalfjeslaan' ); ?></td></tr>
-        <tr><td><?php mirakel_text( 'costs_tarieven_038', 'BSO De Stal', 'Tarieven · BSO De Stal' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_039', '€ 10,43', 'Tarieven · € 10,43' ); ?></td><td><?php mirakel_text( 'costs_tarieven_040', 'Waverveen', 'Tarieven · Waverveen' ); ?></td></tr>
-        <tr><td><?php mirakel_text( 'costs_tarieven_041', 'BSO Vinkeveen', 'Tarieven · BSO Vinkeveen' ); ?></td><td class="tarief"><?php mirakel_text( 'costs_tarieven_042', '€ 10,53', 'Tarieven · € 10,53' ); ?></td><td><?php mirakel_text( 'costs_tarieven_043', 'De Schakel', 'Tarieven · De Schakel' ); ?></td></tr>
+<?php foreach ( mirakel_table_rows( 'costs_tarieven_020_rows', array( array( 'kolom_1' => 'Kinderdagverblijf Amstelveen', 'kolom_2' => '€ 13,02', 'kolom_3' => 'Bovenkerkerweg' ), array( 'kolom_1' => 'Kinderdagverblijf Amsterdam', 'kolom_2' => '€ 12,91', 'kolom_3' => 'Radboud' ), array( 'kolom_1' => 'Kinderdagverblijf De Stal', 'kolom_2' => '€ 12,14', 'kolom_3' => 'Waverveen' ), array( 'kolom_1' => 'Kinderdagverblijf Troetels', 'kolom_2' => '€ 12,02', 'kolom_3' => 'Vinkeveen' ), array( 'kolom_1' => 'BSO Amstelveen', 'kolom_2' => '€ 11,18', 'kolom_3' => 'Bovenkerkerweg [en Pinoké?]' ), array( 'kolom_1' => 'BSO Amsterdam', 'kolom_2' => '€ 11,26', 'kolom_3' => 'Kalfjeslaan' ), array( 'kolom_1' => 'BSO De Stal', 'kolom_2' => '€ 10,43', 'kolom_3' => 'Waverveen' ), array( 'kolom_1' => 'BSO Vinkeveen', 'kolom_2' => '€ 10,53', 'kolom_3' => 'De Schakel' ) ) ) as $row ) : ?>
+        <tr><td><?php echo esc_html( $row['kolom_1'] ); ?></td><td class="tarief"><?php echo esc_html( $row['kolom_2'] ); ?></td><td><?php echo esc_html( $row['kolom_3'] ); ?></td></tr>
+<?php endforeach; ?>
       </tbody>
     </table>
     <p class="noot"><?php mirakel_text( 'costs_tarieven_044', 'Uurtarief bij 52 weken opvang per jaar. Alle tarieven, ook voor extra dagen, staan in de tarieven-PDF.', 'Tarieven · Uurtarief bij 52 weken opvang per jaar. Alle ta…' ); ?></p>
@@ -143,18 +138,17 @@ defined( 'ABSPATH' ) || exit;
       <div class="vragen">
         <h2><?php mirakel_text( 'costs_downloads_080', 'Vragen over kosten', 'Downloads · Vragen over kosten' ); ?></h2>
         <div class="accordeon">
+<?php foreach ( mirakel_faq_rows( 'costs_downloads_081_faq', array( array( 'vraag' => 'Wanneer betaal ik de factuur?', 'antwoord' => '[Antwoord van Mirakel volgt]' ), array( 'vraag' => 'Kan ik uren ruilen?', 'antwoord' => '[Antwoord van Mirakel volgt]' ), array( 'vraag' => 'Hoe zeg ik de opvang op?', 'antwoord' => '[Antwoord van Mirakel volgt]' ) ) ) as $i => $row ) : if ( 0 === $i ) : ?>
           <div class="vraag">
-            <button type="button" aria-expanded="true" aria-controls="a1"><span><?php mirakel_text( 'costs_downloads_081', 'Wanneer betaal ik de factuur?', 'Downloads · Wanneer betaal ik de factuur?' ); ?></span><i aria-hidden="true">–</i></button>
-            <p class="antwoord" id="a1"><?php mirakel_text( 'costs_downloads_082', '[Antwoord van Mirakel volgt]', 'Downloads · [Antwoord van Mirakel volgt]' ); ?></p>
+            <button type="button" aria-expanded="true" aria-controls="<?php echo esc_attr( 'a' . ( $i + 1 ) ); ?>"><span><?php echo esc_html( $row['vraag'] ); ?></span><i aria-hidden="true">–</i></button>
+            <p class="antwoord" id="<?php echo esc_attr( 'a' . ( $i + 1 ) ); ?>"><?php mirakel_faq_answer( $row['antwoord'], false ); ?></p>
           </div>
+<?php else : ?>
           <div class="vraag">
-            <button type="button" aria-expanded="false" aria-controls="a2"><span><?php mirakel_text( 'costs_downloads_083', 'Kan ik uren ruilen?', 'Downloads · Kan ik uren ruilen?' ); ?></span><i aria-hidden="true">+</i></button>
-            <p class="antwoord" id="a2" hidden><?php mirakel_text( 'costs_downloads_084', '[Antwoord van Mirakel volgt]', 'Downloads · [Antwoord van Mirakel volgt]' ); ?></p>
+            <button type="button" aria-expanded="false" aria-controls="<?php echo esc_attr( 'a' . ( $i + 1 ) ); ?>"><span><?php echo esc_html( $row['vraag'] ); ?></span><i aria-hidden="true">+</i></button>
+            <p class="antwoord" id="<?php echo esc_attr( 'a' . ( $i + 1 ) ); ?>" hidden><?php mirakel_faq_answer( $row['antwoord'], false ); ?></p>
           </div>
-          <div class="vraag">
-            <button type="button" aria-expanded="false" aria-controls="a3"><span><?php mirakel_text( 'costs_downloads_085', 'Hoe zeg ik de opvang op?', 'Downloads · Hoe zeg ik de opvang op?' ); ?></span><i aria-hidden="true">+</i></button>
-            <p class="antwoord" id="a3" hidden><?php mirakel_text( 'costs_downloads_086', '[Antwoord van Mirakel volgt]', 'Downloads · [Antwoord van Mirakel volgt]' ); ?></p>
-          </div>
+<?php endif; endforeach; ?>
         </div>
       </div>
     </div>

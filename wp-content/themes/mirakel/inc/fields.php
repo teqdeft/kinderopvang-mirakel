@@ -268,6 +268,65 @@ function mirakel_rows( $name, $defaults ) {
 }
 
 /**
+ * The questions of an FAQ accordion (ACF repeater "vraag" + "antwoord"), in order; like mirakel_rows(), the
+ * design's questions only until the page has the list. A row without a question is left out.
+ */
+function mirakel_faq_rows( $name, $defaults ) {
+	$store = $GLOBALS['mirakel_field_store'] ?? null;
+	if ( null === $store || ! function_exists( 'get_field' ) ) {
+		return $defaults;
+	}
+	$saved = 'option' === $store ? false !== get_option( 'options_' . $name ) : metadata_exists( 'post', (int) $store, $name );
+	if ( ! $saved ) {
+		return $defaults;
+	}
+	$out = array();
+	foreach ( (array) get_field( $name, $store ) as $row ) {
+		$question = trim( (string) ( $row['vraag'] ?? '' ) );
+		if ( '' !== $question ) {
+			$out[] = array( 'vraag' => $question, 'antwoord' => (string) ( $row['antwoord'] ?? '' ) );
+		}
+	}
+	return $out;
+}
+
+/**
+ * The rows of an editable table (ACF repeater with a text field per column: kolom_1, kolom_2, ...), in order;
+ * like mirakel_rows(), the design's rows only until the page has the table. An empty row is left out.
+ */
+function mirakel_table_rows( $name, $defaults ) {
+	$store = $GLOBALS['mirakel_field_store'] ?? null;
+	if ( null === $store || ! function_exists( 'get_field' ) ) {
+		return $defaults;
+	}
+	$saved = 'option' === $store ? false !== get_option( 'options_' . $name ) : metadata_exists( 'post', (int) $store, $name );
+	if ( ! $saved ) {
+		return $defaults;
+	}
+	$columns = $defaults ? array_keys( $defaults[0] ) : array();
+	$out     = array();
+	foreach ( (array) get_field( $name, $store ) as $row ) {
+		$clean = array();
+		foreach ( $columns as $column ) {
+			$clean[ $column ] = trim( (string) ( $row[ $column ] ?? '' ) );
+		}
+		if ( '' !== implode( '', $clean ) ) {
+			$out[] = $clean;
+		}
+	}
+	return $out;
+}
+
+/**
+ * The answer of an FAQ row: simple markup allowed; a blank line starts a new paragraph, a line break is kept.
+ * Inside an answer that is itself one <p> ($paragraphs false), a blank line becomes a double line break.
+ */
+function mirakel_faq_answer( $text, $paragraphs = true ) {
+	$parts = preg_split( '/\R\s*\R/', trim( (string) $text ) );
+	echo wp_kses_post( implode( $paragraphs ? '</p><p>' : '<br><br>', array_map( 'nl2br', $parts ) ) );
+}
+
+/**
  * One contact line, linked by what it holds: an e-mail address → mailto:, a phone number → tel: (Dutch numbers
  * as +31). Anything else is plain text.
  */
@@ -305,7 +364,7 @@ function mirakel_seed_rows() {
 		}
 		foreach ( $lists as $name => $rows ) {
 			if ( ! metadata_exists( 'post', $page->ID, $name ) ) {
-				update_field( $name, array_map( fn( $text ) => array( 'text' => $text ), $rows ), $page->ID );
+				update_field( $name, array_map( fn( $row ) => is_array( $row ) ? $row : array( 'text' => $row ), $rows ), $page->ID );
 			}
 		}
 	}

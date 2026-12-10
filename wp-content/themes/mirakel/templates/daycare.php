@@ -117,18 +117,17 @@ defined( 'ABSPATH' ) || exit;
       <div class="faq">
         <h2><?php mirakel_text( 'daycare_kosten_089', 'Veelgestelde vragen', 'Kosten · Veelgestelde vragen' ); ?></h2>
         <div class="accordeon">
+<?php foreach ( mirakel_faq_rows( 'daycare_kosten_090_faq', array( array( 'vraag' => 'Hoe gaat het wennen op het kinderdagverblijf?', 'antwoord' => 'Samen maken we een wenschema dat past bij jullie situatie. We bouwen de opvang rustig op, zodat je kind stap voor stap vertrouwd raakt met de groep.' ), array( 'vraag' => 'Wat eet mijn kind bij Mirakel?', 'antwoord' => '[Antwoord volgt]' ), array( 'vraag' => 'Wat neem ik mee op de eerste dag?', 'antwoord' => '[Antwoord volgt]' ) ) ) as $i => $row ) : if ( 0 === $i ) : ?>
           <div class="vraag">
-            <h3><button type="button" aria-expanded="true" aria-controls="faq-1"><span class="q"><?php mirakel_text( 'daycare_kosten_090', 'Hoe gaat het wennen op het kinderdagverblijf?', 'Kosten · Hoe gaat het wennen op het kinderdagverblijf?' ); ?></span><span class="teken" aria-hidden="true">–</span></button></h3>
-            <div class="antwoord" id="faq-1"><p><?php mirakel_text( 'daycare_kosten_091', 'Samen maken we een wenschema dat past bij jullie situatie. We bouwen de opvang rustig op, zodat je kind stap voor stap vertrouwd raakt met de groep.', 'Kosten · Samen maken we een wenschema dat past bij julli…' ); ?></p></div>
+            <h3><button type="button" aria-expanded="true" aria-controls="<?php echo esc_attr( 'faq-' . ( $i + 1 ) ); ?>"><span class="q"><?php echo esc_html( $row['vraag'] ); ?></span><span class="teken" aria-hidden="true">–</span></button></h3>
+            <div class="antwoord" id="<?php echo esc_attr( 'faq-' . ( $i + 1 ) ); ?>"><p><?php mirakel_faq_answer( $row['antwoord'] ); ?></p></div>
           </div>
+<?php else : ?>
           <div class="vraag">
-            <h3><button type="button" aria-expanded="false" aria-controls="faq-2"><span class="q"><?php mirakel_text( 'daycare_kosten_092', 'Wat eet mijn kind bij Mirakel?', 'Kosten · Wat eet mijn kind bij Mirakel?' ); ?></span><span class="teken" aria-hidden="true">+</span></button></h3>
-            <div class="antwoord" id="faq-2" hidden><p><?php mirakel_text( 'daycare_kosten_093', '[Antwoord volgt]', 'Kosten · [Antwoord volgt]' ); ?></p></div>
+            <h3><button type="button" aria-expanded="false" aria-controls="<?php echo esc_attr( 'faq-' . ( $i + 1 ) ); ?>"><span class="q"><?php echo esc_html( $row['vraag'] ); ?></span><span class="teken" aria-hidden="true">+</span></button></h3>
+            <div class="antwoord" id="<?php echo esc_attr( 'faq-' . ( $i + 1 ) ); ?>" hidden><p><?php mirakel_faq_answer( $row['antwoord'] ); ?></p></div>
           </div>
-          <div class="vraag">
-            <h3><button type="button" aria-expanded="false" aria-controls="faq-3"><span class="q"><?php mirakel_text( 'daycare_kosten_094', 'Wat neem ik mee op de eerste dag?', 'Kosten · Wat neem ik mee op de eerste dag?' ); ?></span><span class="teken" aria-hidden="true">+</span></button></h3>
-            <div class="antwoord" id="faq-3" hidden><p><?php mirakel_text( 'daycare_kosten_095', '[Antwoord volgt]', 'Kosten · [Antwoord volgt]' ); ?></p></div>
-          </div>
+<?php endif; endforeach; ?>
         </div>
         <a class="alle" href="#faq"><?php mirakel_text( 'daycare_kosten_096', 'Alle veelgestelde vragen →', 'Kosten · Alle veelgestelde vragen →' ); ?></a>
       </div>
