@@ -8,10 +8,10 @@ defined( 'ABSPATH' ) || exit;
 ?>
 <footer class="sec footer" id="contact">
     <div class="vlak">
-      <div class="gloed" style="left:1200px;top:-250px;width:900px;height:700px;"><div style="inset:-28.57% -22.22%;"><img src="<?php echo esc_url( mirakel_image_url( 'site_contact_030', 'svg/shared/footer-gloed-19b4e.svg' ) ); ?>" alt=""></div></div>
-      <div class="gloed" style="left:-300px;top:-100px;width:800px;height:600px;"><div style="inset:-33.33% -25%;"><img src="<?php echo esc_url( mirakel_image_url( 'site_contact_031', 'svg/shared/footer-gloed-12968.svg' ) ); ?>" alt=""></div></div>
-      <div class="gloed" style="left:1300px;top:300px;width:700px;height:500px;"><div style="inset:-40% -28.57%;"><img src="<?php echo esc_url( mirakel_image_url( 'site_contact_032', 'svg/shared/footer-gloed-22b03.svg' ) ); ?>" alt=""></div></div>
-      <div class="diag"><img src="<?php echo esc_url( mirakel_image_url( 'site_contact_033', 'svg/shared/footer-diagonal.svg' ) ); ?>" alt=""></div>
+      <div class="gloed" style="left:1200px;top:-250px;width:900px;height:700px;"><div style="inset:-28.57% -22.22%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/footer-gloed-19b4e.svg' ) ); ?>" alt=""></div></div>
+      <div class="gloed" style="left:-300px;top:-100px;width:800px;height:600px;"><div style="inset:-33.33% -25%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/footer-gloed-12968.svg' ) ); ?>" alt=""></div></div>
+      <div class="gloed" style="left:1300px;top:300px;width:700px;height:500px;"><div style="inset:-40% -28.57%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/footer-gloed-22b03.svg' ) ); ?>" alt=""></div></div>
+      <div class="diag"><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/footer-diagonal.svg' ) ); ?>" alt=""></div>
 
       <div class="afsluiter">
         <h2><?php mirakel_html( 'site_contact_034', 'Kinderopvang in Amsterdam,<br>Amstelveen en De Ronde Venen.<br><em>Sinds 1992.</em>', 'contact · Kinderopvang in Amsterdam,Amstelveen en De Rond…' ); ?></h2>

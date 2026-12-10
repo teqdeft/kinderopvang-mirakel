@@ -7,8 +7,8 @@
 defined( 'ABSPATH' ) || exit;
 ?>
 <section class="sec lhero" id="home">
-    <div class="gloed" style="left:1056px;top:-96px;width:960px;height:614.4px;"><div style="inset:-34.99% -22.4%;"><img src="<?php echo esc_url( mirakel_image_url( 'location_home_001', 'svg/location/hero-9fc8a.svg' ) ); ?>" alt=""></div></div>
-    <div class="gloed" style="left:-230.4px;top:288px;width:768px;height:537.6px;"><div style="inset:-34.97% -24.48%;"><img src="<?php echo esc_url( mirakel_image_url( 'location_home_002', 'svg/location/hero-5a0b0.svg' ) ); ?>" alt=""></div></div>
+    <div class="gloed" style="left:1056px;top:-96px;width:960px;height:614.4px;"><div style="inset:-34.99% -22.4%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/location/hero-9fc8a.svg' ) ); ?>" alt=""></div></div>
+    <div class="gloed" style="left:-230.4px;top:288px;width:768px;height:537.6px;"><div style="inset:-34.97% -24.48%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/location/hero-5a0b0.svg' ) ); ?>" alt=""></div></div>
 
     <div class="inhoud">
       <div class="tekst">

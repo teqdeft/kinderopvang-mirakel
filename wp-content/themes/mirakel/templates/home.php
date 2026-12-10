@@ -7,9 +7,9 @@
 defined( 'ABSPATH' ) || exit;
 ?>
 <section class="sec hero" id="home" data-hero-custom>
-    <div class="gloed" style="left:1100px;top:80px;width:820px;height:640px;"><div style="inset:-31.25% -24.39%;"><img src="<?php echo esc_url( mirakel_image_url( 'home_home_001', 'svg/home/hero-41e0e.svg' ) ); ?>" alt=""></div></div>
-    <div class="gloed" style="left:-200px;top:420px;width:800px;height:600px;"><div style="inset:-33.33% -25%;"><img src="<?php echo esc_url( mirakel_image_url( 'home_home_002', 'svg/home/hero-3226b.svg' ) ); ?>" alt=""></div></div>
-    <div class="gloed" style="left:1300px;top:560px;width:700px;height:500px;"><div style="inset:-40% -28.57%;"><img src="<?php echo esc_url( mirakel_image_url( 'home_home_003', 'svg/home/hero-1ebea.svg' ) ); ?>" alt=""></div></div>
+    <div class="gloed" style="left:1100px;top:80px;width:820px;height:640px;"><div style="inset:-31.25% -24.39%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/home/hero-41e0e.svg' ) ); ?>" alt=""></div></div>
+    <div class="gloed" style="left:-200px;top:420px;width:800px;height:600px;"><div style="inset:-33.33% -25%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/home/hero-3226b.svg' ) ); ?>" alt=""></div></div>
+    <div class="gloed" style="left:1300px;top:560px;width:700px;height:500px;"><div style="inset:-40% -28.57%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/home/hero-1ebea.svg' ) ); ?>" alt=""></div></div>
 
     <h1><?php mirakel_html( 'home_home_004', '<span>Ieder kind <em>is</em></span> <span class="grad">bijzonder.</span>', 'home · Ieder kind is bijzonder.' ); ?></h1>
 
@@ -172,7 +172,7 @@ defined( 'ABSPATH' ) || exit;
 
   <section class="sec bewijs" id="over">
     <div class="inner">
-      <div class="gloed" style="left:520px;top:140px;width:900px;height:760px;"><div style="inset:-23.68% -20%;"><img src="<?php echo esc_url( mirakel_image_url( 'home_over_117', 'svg/home/bewijs-dd138.svg' ) ); ?>" alt=""></div></div>
+      <div class="gloed" style="left:520px;top:140px;width:900px;height:760px;"><div style="inset:-23.68% -20%;"><img src="<?php echo esc_url( mirakel_asset( 'svg/home/bewijs-dd138.svg' ) ); ?>" alt=""></div></div>
       <img src="<?php echo esc_url( mirakel_image_url( 'home_over_118', 'img/home/bewijs-5c226.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'home_over_119', 'Kinderen op het kinderdagverblijf', 'Alt-tekst: Kinderen op het kinderdagverblijf' ) ); ?>" style="position:absolute;left:640px;top:40px;width:640px;height:900px;object-fit:cover;border-radius:0;">
 
       <div class="tekst">
