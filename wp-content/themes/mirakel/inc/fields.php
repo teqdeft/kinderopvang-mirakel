@@ -242,3 +242,35 @@ function mirakel_seed_pages( $keys ) {
 	}
 	return $ids;
 }
+
+/**
+ * The rows of an editable list (ACF repeater with a "text" field), or the design's rows when the editor has none.
+ * Returns the texts in order.
+ */
+function mirakel_rows( $name, $defaults ) {
+	$store = $GLOBALS['mirakel_field_store'] ?? null;
+	$rows  = ( null !== $store && function_exists( 'get_field' ) ) ? get_field( $name, $store ) : null;
+	if ( ! is_array( $rows ) || ! $rows ) {
+		return $defaults;
+	}
+	$out = array();
+	foreach ( $rows as $row ) {
+		$text = trim( (string) ( $row['text'] ?? '' ) );
+		if ( '' !== $text ) {
+			$out[] = $text;
+		}
+	}
+	return $out ? $out : $defaults;
+}
+
+/**
+ * URL of a social media profile, from the Website settings page (field "site_<network>"), else the design's link.
+ * Used by every link to that network, so one change updates the whole site.
+ */
+function mirakel_social_url( $network ) {
+	$defaults = array(
+		'instagram' => 'https://www.instagram.com/kinderopvangmirakelnl/',
+	);
+	$value = function_exists( 'get_field' ) ? get_field( 'site_' . $network, 'option' ) : '';
+	return $value ? (string) $value : ( $defaults[ $network ] ?? '' );
+}

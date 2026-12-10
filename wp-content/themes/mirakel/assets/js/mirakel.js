@@ -34,12 +34,13 @@
   // 2b. Shaped photos (arch / wave PNGs): wrap them in a mask of their own shape so the
   //     photo can zoom on hover while the outline stays put (dev build: .arch / .wave).
   document.querySelectorAll('.sec img').forEach(function (img) {
-    var src = img.getAttribute('src') || '';
-    if (!/\.png$/i.test(src) || img.closest('.header, .footer, .ticker, [data-no-zoom]')) return;
+    // The shape is the design's PNG (data-shape), so a photo uploaded in its place keeps the outline.
+    var shape = img.getAttribute('data-shape') || img.getAttribute('src') || '';
+    if (!/\.png$/i.test(shape) || img.closest('.header, .footer, .ticker, [data-no-zoom]')) return;
     var cs = getComputedStyle(img);
     if (parseFloat(cs.width) < 300 || parseFloat(cs.height) < 300) return;
     var w = document.createElement('span');
-    var mask = 'url("' + img.src + '") 0 0/100% 100% no-repeat';
+    var mask = 'url("' + (img.getAttribute('data-shape') || img.src) + '") 0 0/100% 100% no-repeat';
     w.className = 'hz-mask hz-root';
     w.style.cssText = (cs.position === 'absolute'
       ? 'position:absolute;left:' + cs.left + ';top:' + cs.top + ';'
@@ -48,7 +49,7 @@
     ['rv', 'd1', 'd2', 'd3', 'rise'].forEach(function (c) { if (img.classList.contains(c)) { img.classList.remove(c); w.classList.add(c); } });
     img.parentNode.insertBefore(w, img);
     w.appendChild(img);
-    img.style.cssText += ';position:absolute;left:0;top:0;width:100%;height:100%;margin:0;';
+    img.style.cssText += ';position:absolute;left:0;top:0;width:100%;height:100%;margin:0;object-fit:cover;';
     img.classList.add('hz');
   });
 
