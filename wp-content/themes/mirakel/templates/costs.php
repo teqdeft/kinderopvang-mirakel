@@ -24,8 +24,8 @@ defined( 'ABSPATH' ) || exit;
       <div class="beeld">
 
         <span class="foto foto-1920"><img data-shape="<?php echo esc_url( mirakel_asset( 'img/costs/hero-6c948.png' ) ); ?>" src="<?php echo esc_url( mirakel_image_url( 'costs_kosten_009', 'img/costs/hero-6c948.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'costs_kosten_010', 'Kinderen maken groente en fruit klaar aan tafel', 'Alt-tekst: Kinderen maken groente en fruit klaar aan tafel' ) ); ?>"></span>
-        <span class="foto foto-1440"><img data-shape="<?php echo esc_url( mirakel_asset( 'img/costs/hero-boog-breed.png' ) ); ?>" src="<?php echo esc_url( mirakel_image_url( 'costs_kosten_011', 'img/costs/hero-boog-breed.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'costs_kosten_012', 'Kinderen maken groente en fruit klaar aan tafel', 'Alt-tekst: Kinderen maken groente en fruit klaar aan tafel' ) ); ?>" loading="lazy"></span>
-        <span class="foto foto-768"><img data-shape="<?php echo esc_url( mirakel_asset( 'img/costs/hero-boog-smal.png' ) ); ?>" src="<?php echo esc_url( mirakel_image_url( 'costs_kosten_013', 'img/costs/hero-boog-smal.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'costs_kosten_014', 'Kinderen maken groente en fruit klaar aan tafel', 'Alt-tekst: Kinderen maken groente en fruit klaar aan tafel' ) ); ?>" loading="lazy"></span>
+        <span class="foto foto-1440"><img data-shape="<?php echo esc_url( mirakel_asset( 'img/costs/hero-boog-breed.png' ) ); ?>" src="<?php echo esc_url( mirakel_image_url( 'costs_kosten_009', 'img/costs/hero-boog-breed.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'costs_kosten_010', 'Kinderen maken groente en fruit klaar aan tafel', 'Alt-tekst: Kinderen maken groente en fruit klaar aan tafel' ) ); ?>" loading="lazy"></span>
+        <span class="foto foto-768"><img data-shape="<?php echo esc_url( mirakel_asset( 'img/costs/hero-boog-smal.png' ) ); ?>" src="<?php echo esc_url( mirakel_image_url( 'costs_kosten_009', 'img/costs/hero-boog-smal.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'costs_kosten_010', 'Kinderen maken groente en fruit klaar aan tafel', 'Alt-tekst: Kinderen maken groente en fruit klaar aan tafel' ) ); ?>" loading="lazy"></span>
       </div>
     </div>
   </section>
@@ -160,28 +160,4 @@ defined( 'ABSPATH' ) || exit;
     </div>
   </section>
 
-  <section class="sec kom" id="kom-kijken">
-    <div class="vlak">
-      <img src="<?php echo esc_url( mirakel_asset( 'svg/shared/kom-pattern.svg' ) ); ?>" alt="">
-      <div class="inhoud">
-        <h2><?php mirakel_html( 'costs_kom_kijken_088', 'Kom gerust een keer <em>kijken.</em>', 'Kom kijken · Kom gerust een keer kijken.' ); ?></h2>
-        <p class="intro"><?php mirakel_text( 'costs_kom_kijken_089', 'Plan een rondleiding op een van onze locaties, of bel het hoofdkantoor op 020 661 30 35.', 'Kom kijken · Plan een rondleiding op een van onze locaties, …' ); ?></p>
-        <div class="kaarten">
-          <div class="kaart-wit">
-            <img class="ico30" src="<?php echo esc_url( mirakel_asset( 'svg/shared/icon-calendar.svg' ) ); ?>" alt="">
-            <h3><?php mirakel_text( 'costs_kom_kijken_091', 'Rondleiding aanvragen', 'Kom kijken · Rondleiding aanvragen' ); ?></h3>
-            <p><?php mirakel_text( 'costs_kom_kijken_092', 'Kies een locatie en een moment dat jou past.', 'Kom kijken · Kies een locatie en een moment dat jou past.' ); ?></p>
-            <div class="spacer"></div>
-            <a class="knop dark" href="<?php echo esc_url( mirakel_url( 'location', 'tour' ) ); ?>"><span class="blok"><?php mirakel_text( 'costs_kom_kijken_093', 'Rondleiding', 'Kom kijken · Rondleiding' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
-          </div>
-          <div class="kaart-wit">
-            <img class="ico30" src="<?php echo esc_url( mirakel_asset( 'svg/shared/icon-phone.svg' ) ); ?>" alt="">
-            <h3><?php mirakel_text( 'costs_kom_kijken_095', 'Inschrijven', 'Kom kijken · Inschrijven' ); ?></h3>
-            <p><?php mirakel_text( 'costs_kom_kijken_096', 'Schrijf je kind in via ons aanmeldportaal.', 'Kom kijken · Schrijf je kind in via ons aanmeldportaal.' ); ?></p>
-            <div class="spacer"></div>
-            <a class="knop dark ext" href="#register"><span class="blok"><?php mirakel_text( 'costs_kom_kijken_097', 'Inschrijven', 'Kom kijken · Inschrijven' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <?php mirakel_render( 'site-kom' ); ?>

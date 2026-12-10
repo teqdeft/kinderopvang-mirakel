@@ -12,6 +12,9 @@ function mirakel_current_key() {
 	if ( is_front_page() ) {
 		return 'home';
 	}
+	if ( function_exists( 'mirakel_main_location' ) && is_singular( MIRAKEL_LOCATION_TYPE ) ) {
+		return 'location';
+	}
 	if ( is_page() ) {
 		$template = get_page_template_slug();
 		foreach ( mirakel_templates() as $key => $page ) {
@@ -30,6 +33,10 @@ function mirakel_find_page( $key ) {
 	if ( 'home' === $key ) {
 		$id = (int) get_option( 'page_on_front' );
 		return $id ? get_post( $id ) : null;
+	}
+	// "location" is the main location (Locaties post type) once the locations exist.
+	if ( 'location' === $key && function_exists( 'mirakel_main_location' ) && mirakel_main_location() ) {
+		return mirakel_main_location();
 	}
 	$pages = mirakel_templates();
 	if ( empty( $pages[ $key ]['template'] ) ) {

@@ -16,9 +16,9 @@ defined( 'ABSPATH' ) || exit;
         <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/daycare/hero-7551e.svg' ) ); ?>" alt="">Baby's en peuters, 0 tot 4 jaar</div>
         <h1><?php mirakel_html( 'daycare_kdv_006', 'Kinderdagverblijf voor <span>baby\'s en peuters.</span>', 'KDV · Kinderdagverblijf voor baby\'s en peuters.' ); ?></h1>
         <ul class="punten">
-          <li><img src="<?php echo esc_url( mirakel_image_url( 'daycare_kdv_007', 'svg/daycare/hero-1762d.svg' ) ); ?>" alt="">Een eigen mentor die de ontwikkeling van je kind volgt</li>
-          <li><img src="<?php echo esc_url( mirakel_image_url( 'daycare_kdv_008', 'svg/daycare/hero-1762d.svg' ) ); ?>" alt="">Vaste gezichten en het eigen ritme van ieder kind</li>
-          <li><img src="<?php echo esc_url( mirakel_image_url( 'daycare_kdv_009', 'svg/daycare/hero-1762d.svg' ) ); ?>" alt="">Elke dag spelen, ontdekken en naar buiten</li>
+          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/daycare/hero-1762d.svg' ) ); ?>" alt="">Een eigen mentor die de ontwikkeling van je kind volgt</li>
+          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/daycare/hero-1762d.svg' ) ); ?>" alt="">Vaste gezichten en het eigen ritme van ieder kind</li>
+          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/daycare/hero-1762d.svg' ) ); ?>" alt="">Elke dag spelen, ontdekken en naar buiten</li>
         </ul>
         <div class="knoppen">
           <a class="knop dark" href="<?php echo esc_url( mirakel_url( 'location', 'tour' ) ); ?>"><span class="blok"><?php mirakel_text( 'daycare_kdv_010', 'Rondleiding', 'KDV · Rondleiding' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
@@ -27,7 +27,7 @@ defined( 'ABSPATH' ) || exit;
       </div>
       <div class="beeld">
         <div class="foto foto-xl"><img data-shape="<?php echo esc_url( mirakel_asset( 'img/daycare/hero-e3f06.png' ) ); ?>" src="<?php echo esc_url( mirakel_image_url( 'daycare_kdv_012', 'img/daycare/hero-e3f06.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'daycare_kdv_013', 'Twee peuters aan tafel met schalen groente en fruit', 'Alt-tekst: Twee peuters aan tafel met schalen groente en fruit' ) ); ?>" loading="lazy"></div>
-        <div class="foto foto-s"><img data-shape="<?php echo esc_url( mirakel_asset( 'img/daycare/hero-c3138.png' ) ); ?>" src="<?php echo esc_url( mirakel_image_url( 'daycare_kdv_014', 'img/daycare/hero-c3138.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'daycare_kdv_015', 'Twee peuters aan tafel met schalen groente en fruit', 'Alt-tekst: Twee peuters aan tafel met schalen groente en fruit' ) ); ?>" loading="lazy"></div>
+        <div class="foto foto-s"><img data-shape="<?php echo esc_url( mirakel_asset( 'img/daycare/hero-c3138.png' ) ); ?>" src="<?php echo esc_url( mirakel_image_url( 'daycare_kdv_012', 'img/daycare/hero-c3138.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'daycare_kdv_013', 'Twee peuters aan tafel met schalen groente en fruit', 'Alt-tekst: Twee peuters aan tafel met schalen groente en fruit' ) ); ?>" loading="lazy"></div>
       </div>
     </div>
   </section>
@@ -41,7 +41,7 @@ defined( 'ABSPATH' ) || exit;
         <div class="tekst">
           <h3><?php mirakel_text( 'daycare_groep_020', 'Baby\'s, 0 tot 2 jaar', 'Groep · Baby\'s, 0 tot 2 jaar' ); ?></h3>
           <p><?php mirakel_text( 'daycare_groep_021', 'Op de babygroep volgen we zoveel mogelijk het eigen ritme van ieder kind. Voedingsmomenten, slaapmomenten en verzorging sluiten aan bij wat je baby nodig heeft.', 'Groep · Op de babygroep volgen we zoveel mogelijk het e…' ); ?></p>
-          <ul class="chips-rij"><li><?php mirakel_text( 'daycare_groep_022', 'Eigen ritme', 'Groep · Eigen ritme' ); ?></li><li><?php mirakel_text( 'daycare_groep_023', 'Muziekles', 'Groep · Muziekles' ); ?></li><li><?php mirakel_text( 'daycare_groep_024', 'Elke dag naar buiten', 'Groep · Elke dag naar buiten' ); ?></li></ul>
+          <ul class="chips-rij"><?php foreach ( mirakel_rows( 'daycare_groep_022_tags', array( 'Eigen ritme', 'Muziekles', 'Elke dag naar buiten' ) ) as $text ) : ?><li><?php echo esc_html( $text ); ?></li><?php endforeach; ?></ul>
         </div>
       </article>
       <article class="groep">
@@ -49,7 +49,7 @@ defined( 'ABSPATH' ) || exit;
         <div class="tekst">
           <h3><?php mirakel_text( 'daycare_groep_027', 'Peuters, 2 tot 4 jaar', 'Groep · Peuters, 2 tot 4 jaar' ); ?></h3>
           <p><?php mirakel_text( 'daycare_groep_028', 'Op de peutergroep wisselen spel, ontdekken, eten en rust elkaar af. Peuters helpen mee met opruimen, smeren zelf hun boterham als dat lukt en oefenen spelenderwijs.', 'Groep · Op de peutergroep wisselen spel, ontdekken, ete…' ); ?></p>
-          <ul class="chips-rij"><li><?php mirakel_text( 'daycare_groep_029', 'Peuterplus', 'Groep · Peuterplus' ); ?></li><li><?php mirakel_text( 'daycare_groep_030', 'UK en PUK', 'Groep · UK en PUK' ); ?></li><li><?php mirakel_text( 'daycare_groep_031', 'Gym en yoga', 'Groep · Gym en yoga' ); ?></li></ul>
+          <ul class="chips-rij"><?php foreach ( mirakel_rows( 'daycare_groep_029_tags', array( 'Peuterplus', 'UK en PUK', 'Gym en yoga' ) ) as $text ) : ?><li><?php echo esc_html( $text ); ?></li><?php endforeach; ?></ul>
         </div>
       </article>
     </div>
@@ -102,43 +102,8 @@ defined( 'ABSPATH' ) || exit;
     <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/daycare/loc-7551e.svg' ) ); ?>" alt="">Locaties met kinderdagverblijf</div>
     <h2 class="kop"><?php mirakel_html( 'daycare_locaties_060', 'Vier plekken <span>om te groeien.</span>', 'Locaties · Vier plekken om te groeien.' ); ?></h2>
     <div class="loc-kaarten">
-      <article class="loc-kaart">
-        <img src="<?php echo esc_url( mirakel_image_url( 'daycare_loc_kaart_061', 'img/daycare/loc-527ff.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'daycare_loc_kaart_062', 'Lachende pedagogisch medewerker in de tuin bij Bovenkerkerweg', 'Alt-tekst: Lachende pedagogisch medewerker in de tuin bij Bovenkerkerweg' ) ); ?>">
-        <div class="tekst">
-          <span class="badge"><?php mirakel_text( 'daycare_loc_kaart_063', 'KDV', 'Locatiekaart · KDV' ); ?></span>
-          <h3><?php mirakel_text( 'daycare_loc_kaart_064', 'Bovenkerkerweg', 'Locatiekaart · Bovenkerkerweg' ); ?></h3>
-          <address><?php mirakel_html( 'daycare_loc_kaart_065', 'Amstelveen<br>Bovenkerkerweg 81', 'Locatiekaart · AmstelveenBovenkerkerweg 81' ); ?></address>
-          <a class="knop m outline" href="<?php echo esc_url( mirakel_url( 'location' ) ); ?>"><span class="blok"><?php mirakel_text( 'daycare_loc_kaart_066', 'Bekijk locatie', 'Locatiekaart · Bekijk locatie' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
-        </div>
-      </article>
-      <article class="loc-kaart">
-        <img src="<?php echo esc_url( mirakel_image_url( 'daycare_loc_kaart_067', 'img/daycare/loc-9b207.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'daycare_loc_kaart_068', 'Speelruimte bij Radboud met boekenkasten en zachte speelblokken', 'Alt-tekst: Speelruimte bij Radboud met boekenkasten en zachte speelblokken' ) ); ?>">
-        <div class="tekst">
-          <span class="badge"><?php mirakel_text( 'daycare_loc_kaart_069', 'KDV', 'Locatiekaart · KDV' ); ?></span>
-          <h3><?php mirakel_text( 'daycare_loc_kaart_070', 'Radboud', 'Locatiekaart · Radboud' ); ?></h3>
-          <address><?php mirakel_html( 'daycare_loc_kaart_071', 'Amsterdam Buitenveldert<br>Radboud 50', 'Locatiekaart · Amsterdam BuitenveldertRadboud 50' ); ?></address>
-          <a class="knop m outline" href="#radboud"><span class="blok"><?php mirakel_text( 'daycare_loc_kaart_072', 'Bekijk locatie', 'Locatiekaart · Bekijk locatie' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
-        </div>
-      </article>
-      <article class="loc-kaart">
-        <img src="<?php echo esc_url( mirakel_image_url( 'daycare_loc_kaart_073', 'img/daycare/loc-b2178.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'daycare_loc_kaart_074', 'Twee lachende peuters op de vloer bij Troetels', 'Alt-tekst: Twee lachende peuters op de vloer bij Troetels' ) ); ?>">
-        <div class="tekst">
-          <span class="badge"><?php mirakel_text( 'daycare_loc_kaart_075', 'KDV', 'Locatiekaart · KDV' ); ?></span>
-          <h3><?php mirakel_text( 'daycare_loc_kaart_076', 'Troetels', 'Locatiekaart · Troetels' ); ?></h3>
-          <address><?php mirakel_html( 'daycare_loc_kaart_077', 'Vinkeveen<br>Voorbancken 10c', 'Locatiekaart · VinkeveenVoorbancken 10c' ); ?></address>
-          <a class="knop m outline" href="#troetels"><span class="blok"><?php mirakel_text( 'daycare_loc_kaart_078', 'Bekijk locatie', 'Locatiekaart · Bekijk locatie' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
-        </div>
-      </article>
-      <article class="loc-kaart">
-        <img src="<?php echo esc_url( mirakel_image_url( 'daycare_loc_kaart_079', 'img/daycare/loc-c880d.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'daycare_loc_kaart_080', 'Kinderen springen op de trampoline in de weilanden bij De Stal', 'Alt-tekst: Kinderen springen op de trampoline in de weilanden bij De Stal' ) ); ?>">
-        <div class="tekst">
-          <span class="badge"><?php mirakel_text( 'daycare_loc_kaart_081', 'KDV', 'Locatiekaart · KDV' ); ?></span>
-          <h3><?php mirakel_text( 'daycare_loc_kaart_082', 'De Stal', 'Locatiekaart · De Stal' ); ?></h3>
-          <address><?php mirakel_html( 'daycare_loc_kaart_083', 'Waverveen<br>Botsholsedwarsweg 8a', 'Locatiekaart · WaverveenBotsholsedwarsweg 8a' ); ?></address>
-          <a class="knop m outline" href="#de-stal"><span class="blok"><?php mirakel_text( 'daycare_loc_kaart_084', 'Bekijk locatie', 'Locatiekaart · Bekijk locatie' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
-        </div>
-      </article>
-    </div>
+        <?php mirakel_location_cards_daycare(); ?>
+      </div>
   </section>
 
   <section class="sec kosten" id="kosten" style="height:526.2px;">
@@ -170,28 +135,4 @@ defined( 'ABSPATH' ) || exit;
     </div>
   </section>
 
-  <section class="sec kom" id="kom-kijken">
-    <div class="vlak">
-      <img src="<?php echo esc_url( mirakel_asset( 'svg/shared/kom-pattern.svg' ) ); ?>" alt="">
-      <div class="inhoud">
-        <h2><?php mirakel_html( 'daycare_kom_kijken_098', 'Kom gerust een keer <em>kijken.</em>', 'Kom kijken · Kom gerust een keer kijken.' ); ?></h2>
-        <p class="intro"><?php mirakel_text( 'daycare_kom_kijken_099', 'Plan een rondleiding op een van onze locaties, of bel het hoofdkantoor op 020 661 30 35.', 'Kom kijken · Plan een rondleiding op een van onze locaties, …' ); ?></p>
-        <div class="kaarten">
-          <div class="kaart-wit">
-            <img class="ico30" src="<?php echo esc_url( mirakel_asset( 'svg/shared/icon-calendar.svg' ) ); ?>" alt="">
-            <h3><?php mirakel_text( 'daycare_kom_kijken_101', 'Rondleiding aanvragen', 'Kom kijken · Rondleiding aanvragen' ); ?></h3>
-            <p><?php mirakel_text( 'daycare_kom_kijken_102', 'Kies een locatie en een moment dat jou past.', 'Kom kijken · Kies een locatie en een moment dat jou past.' ); ?></p>
-            <div class="spacer"></div>
-            <a class="knop dark" href="<?php echo esc_url( mirakel_url( 'location', 'tour' ) ); ?>"><span class="blok"><?php mirakel_text( 'daycare_kom_kijken_103', 'Rondleiding', 'Kom kijken · Rondleiding' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
-          </div>
-          <div class="kaart-wit">
-            <img class="ico30" src="<?php echo esc_url( mirakel_asset( 'svg/shared/icon-phone.svg' ) ); ?>" alt="">
-            <h3><?php mirakel_text( 'daycare_kom_kijken_105', 'Bellen', 'Kom kijken · Bellen' ); ?></h3>
-            <p><?php mirakel_text( 'daycare_kom_kijken_106', '020 661 30 35, het hoofdkantoor in Aalsmeer.', 'Kom kijken · 020 661 30 35, het hoofdkantoor in Aalsmeer.' ); ?></p>
-            <div class="spacer"></div>
-            <a class="knop dark" href="tel:+31206613035"><span class="blok"><?php mirakel_text( 'daycare_kom_kijken_107', 'Bel 020 661 30 35', 'Kom kijken · Bel 020 661 30 35' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <?php mirakel_render( 'site-kom' ); ?>

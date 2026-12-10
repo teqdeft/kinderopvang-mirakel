@@ -66,6 +66,11 @@ add_filter( 'wp_resource_hints', 'mirakel_resource_hints', 10, 2 );
 function mirakel_document_title( $title ) {
 	$key   = mirakel_current_key();
 	$pages = mirakel_templates();
+	// A location page: its own name and place (the design's title is Bovenkerkerweg's).
+	if ( 'location' === $key && is_singular( MIRAKEL_LOCATION_TYPE ) ) {
+		$place = function_exists( 'get_field' ) ? (string) get_field( 'loc_plaats' ) : '';
+		return get_the_title() . ( $place ? ', ' . $place : '' ) . ' – Kinderopvang Mirakel';
+	}
 	return ( $key && ! empty( $pages[ $key ]['seo'] ) ) ? $pages[ $key ]['seo'] : $title;
 }
 add_filter( 'pre_get_document_title', 'mirakel_document_title' );

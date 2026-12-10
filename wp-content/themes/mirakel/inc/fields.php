@@ -26,7 +26,7 @@ function mirakel_field_store_set( $store ) {
 
 /** The store for a template key: the site settings for the header and footer, else the page. */
 function mirakel_field_store_for( $key ) {
-	if ( in_array( $key, array( 'site-header', 'site-footer' ), true ) ) {
+	if ( in_array( $key, array( 'site-header', 'site-footer', 'site-kom' ), true ) ) {
 		return 'option';
 	}
 	if ( 'home' === $key ) {
@@ -244,24 +244,114 @@ function mirakel_seed_pages( $keys ) {
 }
 
 /**
- * The rows of an editable list (ACF repeater with a "text" field), or the design's rows when the editor has none.
- * Returns the texts in order.
+ * The rows of an editable list (ACF repeater with a "text" field), in order. The page's own rows once it has the
+ * list (the design's rows are put in once, see mirakel_seed_rows(), so an emptied list stays empty); the design's
+ * rows only for a page that has never had the list, or without ACF.
  */
 function mirakel_rows( $name, $defaults ) {
 	$store = $GLOBALS['mirakel_field_store'] ?? null;
-	$rows  = ( null !== $store && function_exists( 'get_field' ) ) ? get_field( $name, $store ) : null;
-	if ( ! is_array( $rows ) || ! $rows ) {
+	if ( null === $store || ! function_exists( 'get_field' ) ) {
+		return $defaults;
+	}
+	$saved = 'option' === $store ? false !== get_option( 'options_' . $name ) : metadata_exists( 'post', (int) $store, $name );
+	if ( ! $saved ) {
 		return $defaults;
 	}
 	$out = array();
-	foreach ( $rows as $row ) {
+	foreach ( (array) get_field( $name, $store ) as $row ) {
 		$text = trim( (string) ( $row['text'] ?? '' ) );
 		if ( '' !== $text ) {
 			$out[] = $text;
 		}
 	}
-	return $out ? $out : $defaults;
+	return $out;
 }
+
+/**
+ * One contact line, linked by what it holds: an e-mail address → mailto:, a phone number → tel: (Dutch numbers
+ * as +31). Anything else is plain text.
+ */
+function mirakel_contact_line( $text ) {
+	if ( preg_match( '/[\w.+-]+@[\w-]+(\.[\w-]+)+/', $text, $m ) ) {
+		echo '<a href="' . esc_url( 'mailto:' . $m[0] ) . '">' . esc_html( $text ) . '</a>';
+		return;
+	}
+	if ( preg_match( '/\+?\d[\d\s\-–]{7,}\d/u', $text, $m ) ) {
+		$digits = preg_replace( '/\D/', '', $m[0] );
+		$tel    = 0 === strpos( $m[0], '+' ) ? '+' . $digits : ( 0 === strpos( $digits, '0' ) ? '+31' . substr( $digits, 1 ) : $digits );
+		echo '<a href="' . esc_url( 'tel:' . $tel ) . '">' . esc_html( $text ) . '</a>';
+		return;
+	}
+	echo esc_html( $text );
+}
+
+/**
+ * Puts the design's rows into every list field of the Mirakel pages that does not have them yet, so the editor
+ * shows the real text to change instead of an empty list. Runs again when the theme adds a list.
+ */
+function mirakel_seed_rows() {
+	if ( ! function_exists( 'update_field' ) || ! function_exists( 'mirakel_rows_defaults' ) ) {
+		return;
+	}
+	$defaults = mirakel_rows_defaults();
+	$version  = md5( wp_json_encode( array_map( 'array_keys', $defaults ) ) );
+	if ( get_option( 'mirakel_rows_seeded' ) === $version ) {
+		return;
+	}
+	foreach ( $defaults as $key => $lists ) {
+		$page = mirakel_find_page( $key );
+		if ( ! $page ) {
+			continue;
+		}
+		foreach ( $lists as $name => $rows ) {
+			if ( ! metadata_exists( 'post', $page->ID, $name ) ) {
+				update_field( $name, array_map( fn( $text ) => array( 'text' => $text ), $rows ), $page->ID );
+			}
+		}
+	}
+	update_option( 'mirakel_rows_seeded', $version );
+}
+add_action( 'init', 'mirakel_seed_rows', 30 );
+
+/**
+ * Footer menu (Website settings → Footer → Footermenu): label, page and anchor per item, like the header menu.
+ * An item without page and anchor prints as plain text. The rows start as the design's chips (seeded once).
+ */
+function mirakel_footer_menu() {
+	$rows = function_exists( 'get_field' ) ? get_field( 'site_footer_menu', 'option' ) : null;
+	if ( ! function_exists( 'get_field' ) ) {
+		$rows = array_map( 'mirakel_seed_item', mirakel_footer_menu_defaults() );
+	}
+	foreach ( (array) $rows as $row ) {
+		$page   = isset( $row['link'] ) && $row['link'] ? (int) ( is_object( $row['link'] ) ? $row['link']->ID : $row['link'] ) : null;
+		$anchor = trim( (string) ( $row['anchor'] ?? '' ), "# \t" );
+		$label  = trim( (string) ( $row['label'] ?? '' ) );
+		if ( '' === $label && $page ) {
+			$label = get_the_title( $page );
+		}
+		if ( '' === $label ) {
+			continue;
+		}
+		if ( ! $page && '' === $anchor ) {
+			echo '<span class="chip">' . esc_html( $label ) . "</span>\n";
+			continue;
+		}
+		list( $url ) = mirakel_menu_target( $page, $anchor );
+		echo '<a class="chip" href="' . esc_url( $url ) . '">' . esc_html( $label ) . "</a>\n";
+	}
+}
+
+/** Puts the design's footer menu into the Website settings once, so the editor starts from it. */
+function mirakel_seed_footer_menu() {
+	if ( get_option( 'mirakel_footer_menu_seeded' ) || ! function_exists( 'update_field' ) ) {
+		return;
+	}
+	if ( ! get_field( 'site_footer_menu', 'option' ) ) {
+		update_field( 'site_footer_menu', array_map( 'mirakel_seed_item', mirakel_footer_menu_defaults() ), 'option' );
+	}
+	update_option( 'mirakel_footer_menu_seeded', 1 );
+}
+add_action( 'init', 'mirakel_seed_footer_menu', 30 );
 
 /**
  * URL of a social media profile, from the Website settings page (field "site_<network>"), else the design's link.
@@ -270,6 +360,8 @@ function mirakel_rows( $name, $defaults ) {
 function mirakel_social_url( $network ) {
 	$defaults = array(
 		'instagram' => 'https://www.instagram.com/kinderopvangmirakelnl/',
+		'facebook'  => '#',
+		'linkedin'  => '#',
 	);
 	$value = function_exists( 'get_field' ) ? get_field( 'site_' . $network, 'option' ) : '';
 	return $value ? (string) $value : ( $defaults[ $network ] ?? '' );

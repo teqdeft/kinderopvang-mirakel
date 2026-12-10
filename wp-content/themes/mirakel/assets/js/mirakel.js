@@ -22,13 +22,20 @@
   }
   fit();
 
-  // 2. Header: fixed under the ticker until it scrolls away; glass bar after 40px.
+  // 2. Header: fixed under the ticker until it scrolls away; white floating bar after 40px.
+  //    Figma: it leaves when scrolling down and comes back as a floating bar when scrolling up.
   var ticker = document.querySelector('.ticker');
+  var lastY = 0;
   function header() {
     var z = zoom(), y = window.scrollY / z;
     var band = ticker ? ticker.offsetHeight : 0;
     root.style.setProperty('--hdr-top', Math.max(0, band - y) + 'px');
     root.classList.toggle('is-scrolled', y > 40);
+    var dy = y - lastY;
+    if (Math.abs(dy) > 4 || y <= 40) {
+      root.classList.toggle('hdr-hidden', dy > 0 && y > 200 && !root.classList.contains('menu-open'));
+      lastY = y;
+    }
   }
 
   // 2b. Shaped photos (arch / wave PNGs): wrap them in a mask of their own shape so the

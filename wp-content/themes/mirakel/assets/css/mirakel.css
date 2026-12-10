@@ -74,9 +74,18 @@ button.knop{border:0;padding:0;background:none;font:inherit;}
 .knop.dark:hover .blok{background:var(--navy-hover);}
 .knop.light .blok,.knop.outline .blok{background:#fff;color:var(--navy);}
 .knop.light:hover .blok,.knop.outline:hover .blok{background:#f2f4fb;}
-.knop.outline .blok{box-shadow:inset 0 0 0 1px rgba(19,35,123,.35);}
-.knop.ghost .blok{background:var(--navy);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4);}
-.knop.ghost:hover .blok{background:var(--navy-hover);}
+.knop.ghost .blok{color:#fff;}
+/* Bordered buttons (Omlijnd, Ghost): the line runs along the top, left and bottom of the block and follows its
+   diagonal cut, so there is no straight edge before the cut. --fill, --line and --bw set the colours and width. */
+.knop.outline .blok{--fill:#fff;--line:rgba(19,35,123,.35);--bw:1px;}
+.knop.outline:hover .blok{--fill:#f2f4fb;}
+.knop.ghost .blok{--fill:var(--navy);--line:rgba(255,255,255,.4);--bw:1.5px;}
+.knop.ghost:hover .blok{--fill:var(--navy-hover);}
+.knop.outline .blok,.knop.ghost .blok{background:var(--fill);box-shadow:inset var(--bw) 0 0 var(--line),inset 0 var(--bw) 0 var(--line),inset 0 calc(-1 * var(--bw)) 0 var(--line);}
+/* The cut: a triangle in the line colour (::after) with the fill triangle on top of it (::before), set in by --bw
+   on the top and the slanted side, so the line keeps one even width along the cut. */
+.knop.outline .blok::after,.knop.ghost .blok::after{background:var(--line);}
+.knop.outline .blok::before,.knop.ghost .blok::before{content:"";position:absolute;z-index:1;top:0;right:-12px;width:15px;height:100%;background:var(--fill);clip-path:polygon(0 var(--bw),calc(100% - var(--bw) * 1.27) var(--bw),2px calc(100% - var(--bw) * 4.4),0 calc(100% - var(--bw) * 4.4));transition:background-color .25s var(--ease);}
 .knop.m{height:48px;}
 .knop.m .blok{font-size:15px;}
 .knop.m .snede-pijl{width:54px;}
@@ -89,10 +98,19 @@ button.knop{border:0;padding:0;background:none;font:inherit;}
 .logo .word.big{left:42px;top:-7.3px;font-size:43.2px;}
 .logo .word.small{left:-.55px;top:32.7px;font-size:19.7px;}
 
-/* ---------- Header: fixed under the ticker, turns into a glass bar after scrolling ---------- */
-.header{position:fixed;left:var(--page-left,0px);top:var(--hdr-top,47px);width:var(--canvas-w,1920px);padding:20px 120px;z-index:60;}
+/* ---------- Header: fixed under the ticker. Figma "Header (zwevend, bij terugscrollen)": after scrolling it is a
+   white floating bar; it slides away when scrolling down and comes back when scrolling up (js/mirakel.js). ---------- */
+.header{position:fixed;left:var(--page-left,0px);top:var(--hdr-top,47px);width:var(--canvas-w,1920px);padding:20px 120px;z-index:60;transition:transform .35s var(--ease);}
 .header .bar{display:flex;align-items:center;gap:40px;width:100%;padding:11px 0;border-radius:24px;border:1px solid transparent;transition:background .35s var(--ease),box-shadow .35s var(--ease),padding .35s var(--ease),backdrop-filter .35s,border-color .35s;}
-.is-scrolled .header .bar{padding:10px 10px 10px 32px;}
+.is-scrolled .header .bar{padding:10px 10px 10px 32px;border-width:0;background:#fff;box-shadow:0 8px 28px rgba(19,35,122,.1);}
+.hdr-hidden .header{transform:translateY(-140%);}
+.hdr-hidden .header:focus-within{transform:none;}
+/* On the white bar the white "Inschrijven" button becomes the outlined one (Figma: Knop gesplitst, Omlijnd):
+   a line on the top, left and bottom of the block and along its diagonal cut. */
+.is-scrolled .header .knop.light .blok{--fill:#fff;--line:rgba(19,35,123,.35);--bw:1px;background:var(--fill);box-shadow:inset var(--bw) 0 0 var(--line),inset 0 var(--bw) 0 var(--line),inset 0 calc(-1 * var(--bw)) 0 var(--line);}
+.is-scrolled .header .knop.light:hover .blok{--fill:#f2f4fb;}
+.is-scrolled .header .knop.light .blok::after{background:var(--line);}
+.is-scrolled .header .knop.light .blok::before{content:"";position:absolute;z-index:1;top:0;right:-12px;width:15px;height:100%;background:var(--fill);clip-path:polygon(0 var(--bw),calc(100% - var(--bw) * 1.27) var(--bw),2px calc(100% - var(--bw) * 4.4),0 calc(100% - var(--bw) * 4.4));}
 .is-scrolled .header .logo{width:132px;height:43.2px;}
 .is-scrolled .header .logo__in{transform:scale(.8333);}
 .header .actions{display:flex;gap:12px;align-items:center;}
@@ -168,6 +186,10 @@ button.knop{border:0;padding:0;background:none;font:inherit;}
 .footer .acties{display:flex;gap:16px;}
 .sticker{position:absolute;left:1550px;top:420px;width:226px;height:226px;animation:spin 30s linear infinite;}
 @keyframes spin{to{transform:rotate(360deg);}}
+/* Only the ring text turns: the M turns back at the same speed around the sticker's centre, so it stays still,
+   and upright (-12deg undoes the 12deg tilt of the sticker's inner layer). */
+.sticker img{transform-origin:50% 50%;transform:rotate(-12deg);animation:spin-m 30s linear infinite;}
+@keyframes spin-m{from{transform:rotate(-12deg);}to{transform:rotate(-372deg);}}
 .footer .menu-blok{position:absolute;left:580px;top:690px;width:760px;display:flex;flex-direction:column;align-items:center;gap:24px;}
 .footer .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;}
 .chip{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 18px;font:500 15px/1.5 var(--sans);color:#fff;white-space:nowrap;transition:background .2s;}
@@ -180,6 +202,8 @@ a.chip:hover{background:rgba(255,255,255,.2);}
 .soc:hover img{filter:brightness(0) saturate(100%) invert(11%) sepia(61%) saturate(4223%) hue-rotate(232deg) brightness(84%) contrast(105%);}
 .footer .contact{position:absolute;left:1560px;top:660px;display:flex;flex-direction:column;gap:6px;color:#d5dbf3;font:400 15px/1.4 var(--sans);font-style:normal;white-space:nowrap;}
 .footer .contact b{font:600 18px/1.4 var(--display);color:#fff;}
+.footer .contact a{color:inherit;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:color .2s,text-decoration-color .2s;}
+.footer .contact a:hover{color:#fff;text-decoration-color:currentColor;}
 .footer .logo-wit{position:absolute;left:120px;top:700px;width:216px;height:70.65px;}
 .footer .logo-wit .m{position:absolute;left:0;top:0;width:52px;height:50px;}
 .footer .logo-wit .word{position:absolute;color:#fff;font-family:var(--logo);font-weight:700;white-space:nowrap;line-height:normal;}
@@ -355,7 +379,7 @@ html.menu-open,html.menu-open body{overflow:hidden;}
   .footer .afsluiter{left:170.67px;top:64px;width:682.67px;gap:23px;}
   .footer .afsluiter h2{font-size:46px;line-height:1.04;letter-spacing:-.92px;}
   .footer .acties{gap:10px;}
-  .footer .knop.ghost .blok{box-shadow:none;}
+  .footer .knop.ghost .blok{--line:transparent;}
   .sticker{left:769px;top:218px;scale:.6045;}
   .footer .menu-blok{left:312.89px;top:433.78px;width:398.22px;gap:28px;}
   .footer .chips{gap:6px;}
@@ -388,6 +412,7 @@ html.menu-open,html.menu-open body{overflow:hidden;}
   .header .knop{height:42.24px;}
   .header .knop .blok{padding:0 8.8px 0 17.6px;font-size:14px;border-radius:7px 0 0 7px;}
   .header .knop .blok::after{right:-10.56px;width:11.56px;}
+  .header .knop .blok::before{right:-10.56px;width:13.56px;}
   .header .knop .snede-pijl{width:47.52px;margin-left:4.4px;clip-path:polygon(10.56px 0,100% 0,100% 100%,0 100%);border-radius:0 7px 7px 0;}
   .header .knop .snede-pijl::before{left:calc(50% - 7.92px);top:calc(50% - 7.92px);width:15.84px;height:15.84px;-webkit-mask-size:15.84px 15.84px;mask-size:15.84px 15.84px;}
 
@@ -427,7 +452,7 @@ html.menu-open,html.menu-open body{overflow:hidden;}
   .footer .afsluiter{left:42.67px;top:64px;width:682.67px;gap:23px;}
   .footer .afsluiter h2{font-size:46px;line-height:1.04;letter-spacing:-.92px;}
   .footer .acties{gap:10px;}
-  .footer .knop.ghost .blok{box-shadow:none;}
+  .footer .knop.ghost .blok{--line:transparent;}
   .sticker{left:544px;top:218px;scale:.6045;}
   .footer .menu-blok{left:210px;top:433.78px;width:340px;gap:28px;}
   .footer .chips{gap:6px;}
@@ -472,7 +497,7 @@ html.menu-open,html.menu-open body{overflow:hidden;}
   .footer .afsluiter h2{font-size:30px;line-height:1.02;letter-spacing:0;white-space:normal;}
   .footer .afsluiter h2 br:first-of-type{display:none;}
   .footer .acties{flex-direction:column;align-items:center;gap:20px;}
-  .footer .knop.ghost .blok{box-shadow:inset 0 0 0 1px rgba(255,255,255,.4);}
+  .footer .knop.ghost .blok{--line:rgba(255,255,255,.4);--bw:1px;}
   .sticker{left:68px;top:304px;scale:.6;}
   .footer .kolommen{display:flex;flex-wrap:wrap;gap:28px 16px;position:absolute;left:24px;top:506px;width:342px;}
   .footer .kolom{display:flex;flex-direction:column;gap:8px;align-items:flex-start;width:162px;padding-left:12px;border-left:1px solid rgba(255,255,255,.18);font:400 14px/1.5 var(--sans);color:#fff;}
