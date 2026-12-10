@@ -51,14 +51,14 @@
   .medewerker p{font:400 16px/1.6 var(--sans);color:var(--muted);}
 
   /* ---------- Meer over Mirakel ---------- */
-  .meer-over{height:838px;padding:150px 120px 0;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
-  .teasers{display:flex;flex-wrap:wrap;gap:19px;align-items:flex-start;width:100%;}
+  .meer-over{min-height:838px;padding:150px 120px 0;display:flex;flex-direction:column;gap:48px;align-items:flex-start;}
+  .teasers{display:flex;flex-wrap:wrap;gap:19px;align-items:stretch;width:100%;}
   .teaser{width:547px;background:#fff;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;}
   .teaser>img{width:100%;height:300px;object-fit:cover;}
-  .teaser .tekst{padding:36px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;}
+  .teaser .tekst{flex:1 0 auto;padding:36px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;}
   .teaser h3{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
   .teaser p{font:400 16px/1.6 var(--sans);color:var(--ink);}
-  .teaser a{font:600 16px/1.6 var(--sans);color:var(--navy);text-decoration:underline;white-space:pre;}
+  .teaser a{font:600 16px/1.6 var(--sans);color:var(--navy);text-decoration:underline;white-space:pre;margin-top:auto;}
 
 
 /* ---- css/pages/about.css: breakpoints ---- */
@@ -114,7 +114,7 @@
   .medewerker p{font-size:15px;}
 
   /* Meer over Mirakel – 715 */
-  .meer-over{height:709px;padding:120px 90px 0;gap:36px;}
+  .meer-over{min-height:709px;padding:120px 90px 0;gap:36px;}
   .teasers{gap:14px;}
   .teaser{width:410px;border-radius:24px;}
   .teaser>img{height:240px;}
@@ -170,9 +170,9 @@
   .medewerker p{font-size:14px;}
 
   /* Meer over Mirakel – 541 (cards have a fixed height in Figma; the middle one clips its link) */
-  .meer-over{height:541px;padding:85px 40px 0;gap:26px;}
+  .meer-over{min-height:541px;padding:85px 40px 0;gap:26px;}
   .teasers{gap:22px;}
-  .teaser{width:300px;height:342.667px;border-radius:12px;}
+  .teaser{width:300px;min-height:342.667px;border-radius:12px;}
   .teaser>img{height:170.667px;}
   .teaser .tekst{padding:21px;gap:8px;}
   .teaser h3{font-size:20px;line-height:1.3;letter-spacing:-.4px;}
@@ -227,7 +227,7 @@
   .medewerker p{font-size:14px;line-height:1.4;}
 
   /* Meer over Mirakel – 907 (stacked horizontal cards) */
-  .meer-over{height:907px;padding:72px 40px 0;gap:24px;}
+  .meer-over{min-height:907px;padding:72px 40px 0;gap:24px;}
   .teasers{flex-direction:column;flex-wrap:nowrap;gap:16px;}
   .teaser{width:100%;flex-direction:row;align-items:center;border-radius:12px;}
   .teaser>img{width:240px;height:180px;flex:none;}
@@ -285,7 +285,7 @@
   .medewerker p{font-size:14px;line-height:1.4;}
 
   /* Meer over Mirakel – 1283 (stacked cards) */
-  .meer-over{height:1258px;padding:72px 20px 0;gap:24px;}
+  .meer-over{min-height:1258px;padding:72px 20px 0;gap:24px;}
   .teasers{gap:10px;}
   .teaser{width:350px;border-radius:20px;}
   .teaser>img{height:200px;}

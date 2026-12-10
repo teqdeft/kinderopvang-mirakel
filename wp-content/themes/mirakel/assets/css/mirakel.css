@@ -227,6 +227,8 @@ a.chip:hover{background:rgba(255,255,255,.2);}
 .hz{transition:scale 1.1s var(--ease);}
 .hz-root:hover .hz{scale:1.08;}
 .hz-mask:hover .hz{scale:1.08;}
+/* Text next to a zooming photo in the same card (js/mirakel.js): above the photo, on the card's background. */
+.hz-above{position:relative;z-index:1;background:inherit;}
 
 /* ---------- Arrow text links (tagged by js/mirakel.js) ---------- */
 .pijl-link{transition:color .2s,text-decoration-color .2s;}

@@ -325,6 +325,15 @@
     if (ov !== 'hidden' && ov !== 'clip') return;
     img.classList.add('hz');
     (img.closest('a, article, li, .col, .post, [class*="kaart"], [class*="card"]') || box).classList.add('hz-root');
+    // A photo that shares its card with text (photo above a name, say): the text sits above the photo, on the
+    // card's own background, so the zoomed photo slides under it instead of over it. The markup stays as it is.
+    var bg = getComputedStyle(box).backgroundColor;
+    if (getComputedStyle(img).position === 'static' && bg && !/rgba\(.*,\s*0\)$|transparent/.test(bg)) {
+      [].forEach.call(box.children, function (el) {
+        if (el === img || getComputedStyle(el).position !== 'static') return;
+        el.classList.add('hz-above');
+      });
+    }
   });
 
   // 7. Text links ending in an arrow: arrow nudges and the link turns blue
