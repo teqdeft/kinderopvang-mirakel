@@ -38,37 +38,15 @@ defined( 'ABSPATH' ) || exit;
     <div class="kolommen">
       <div class="lijstkaart">
         <h2><?php mirakel_text( 'vacancy_functie_019', 'Wat je gaat doen', 'Functie · Wat je gaat doen' ); ?></h2>
-        <ul class="punten">
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-1762d.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_021', 'Je draagt bij aan de groei, ontwikkeling en het geluk van onze kinderen', 'Functie · Je draagt bij aan de groei, ontwikkeling en het…' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-1762d.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_023', 'Je begeleidt kinderen tijdens hun ontwikkeling en helpt bij het opbouwen van hun zelfvertrouwen', 'Functie · Je begeleidt kinderen tijdens hun ontwikkeling …' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-1762d.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_025', 'Je bedenkt activiteiten rond de thema\'s', 'Functie · Je bedenkt activiteiten rond de thema\'s' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-1762d.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_027', 'Je hebt dagelijks contact met ouders', 'Functie · Je hebt dagelijks contact met ouders' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-1762d.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_029', 'Je werkt samen in een vast team', 'Functie · Je werkt samen in een vast team' ); ?></span></li>
-        </ul>
+        <ul class="punten"><?php foreach ( mirakel_rows( 'vacancy_functie_021_lijst', array( 'Je draagt bij aan de groei, ontwikkeling en het geluk van onze kinderen', 'Je begeleidt kinderen tijdens hun ontwikkeling en helpt bij het opbouwen van hun zelfvertrouwen', 'Je bedenkt activiteiten rond de thema\'s', 'Je hebt dagelijks contact met ouders', 'Je werkt samen in een vast team' ) ) as $text ) : ?><li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-1762d.svg' ) ); ?>" alt=""><span><?php echo esc_html( $text ); ?></span></li><?php endforeach; ?></ul>
       </div>
       <div class="lijstkaart">
         <h2><?php mirakel_text( 'vacancy_functie_030', 'Wat we vragen', 'Functie · Wat we vragen' ); ?></h2>
-        <ul class="punten">
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-8482b.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_032', 'Jij hebt een groot hart voor kinderen', 'Functie · Jij hebt een groot hart voor kinderen' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-8482b.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_034', 'Je bent in het bezit van een diploma waarmee je in de kinderopvang kunt werken', 'Functie · Je bent in het bezit van een diploma waarmee je…' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-8482b.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_036', 'Derde- of vierdejaars student van een pedagogisch, sport of sociaal gerichte hbo-opleiding', 'Functie · Derde- of vierdejaars student van een pedagogis…' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-8482b.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_038', 'Goede beheersing van de Nederlandse taal', 'Functie · Goede beheersing van de Nederlandse taal' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-8482b.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_040', 'Een geldige VOG, of je vraagt die aan', 'Functie · Een geldige VOG, of je vraagt die aan' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-8482b.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_042', 'Beschikbaar voor 1, 2, 3, 4 of 5 middagen in de week en tijdens schoolvakanties hele dagen', 'Functie · Beschikbaar voor 1, 2, 3, 4 of 5 middagen in de…' ); ?></span></li>
-        </ul>
+        <ul class="punten"><?php foreach ( mirakel_rows( 'vacancy_functie_032_lijst', array( 'Jij hebt een groot hart voor kinderen', 'Je bent in het bezit van een diploma waarmee je in de kinderopvang kunt werken', 'Derde- of vierdejaars student van een pedagogisch, sport of sociaal gerichte hbo-opleiding', 'Goede beheersing van de Nederlandse taal', 'Een geldige VOG, of je vraagt die aan', 'Beschikbaar voor 1, 2, 3, 4 of 5 middagen in de week en tijdens schoolvakanties hele dagen' ) ) as $text ) : ?><li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-8482b.svg' ) ); ?>" alt=""><span><?php echo esc_html( $text ); ?></span></li><?php endforeach; ?></ul>
       </div>
       <div class="lijstkaart">
         <h2><?php mirakel_text( 'vacancy_functie_043', 'Wat Mirakel biedt', 'Functie · Wat Mirakel biedt' ); ?></h2>
-        <ul class="punten">
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-cc84e.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_045', 'Een salaris van € 2.681 tot € 3.684 o.b.v. 36 uur, volgens schaal 6 cao Kinderopvang', 'Functie · Een salaris van € 2.681 tot € 3.684 o.b.v. 36 u…' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-cc84e.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_047', 'Een pedagogisch coach die je begeleidt', 'Functie · Een pedagogisch coach die je begeleidt' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-cc84e.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_049', 'Een vaste groep en vaste collega\'s', 'Functie · Een vaste groep en vaste collega\'s' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-cc84e.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_051', 'Een uitdagende baan met veel ruimte voor eigen ideeën', 'Functie · Een uitdagende baan met veel ruimte voor eigen …' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-cc84e.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_053', 'Medewerkers met flexibele uren ontvangen 5% bovenop het cao-uurloon', 'Functie · Medewerkers met flexibele uren ontvangen 5% bov…' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-cc84e.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_055', 'Voorrang en 25% korting op kinderopvang bij Mirakel', 'Functie · Voorrang en 25% korting op kinderopvang bij Mir…' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-cc84e.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_057', 'Wij kennen onze medewerkers, waardoor er aandacht is voor jou als persoon', 'Functie · Wij kennen onze medewerkers, waardoor er aandac…' ); ?></span></li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-cc84e.svg' ) ); ?>" alt=""><span><?php mirakel_text( 'vacancy_functie_059', 'Onze eigen technische dienst en op elke locatie een eigen huishoudelijk medewerker', 'Functie · Onze eigen technische dienst en op elke locatie…' ); ?></span></li>
-        </ul>
+        <ul class="punten"><?php foreach ( mirakel_rows( 'vacancy_functie_045_lijst', array( 'Een salaris van € 2.681 tot € 3.684 o.b.v. 36 uur, volgens schaal 6 cao Kinderopvang', 'Een pedagogisch coach die je begeleidt', 'Een vaste groep en vaste collega\'s', 'Een uitdagende baan met veel ruimte voor eigen ideeën', 'Medewerkers met flexibele uren ontvangen 5% bovenop het cao-uurloon', 'Voorrang en 25% korting op kinderopvang bij Mirakel', 'Wij kennen onze medewerkers, waardoor er aandacht is voor jou als persoon', 'Onze eigen technische dienst en op elke locatie een eigen huishoudelijk medewerker' ) ) as $text ) : ?><li><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/functie-cc84e.svg' ) ); ?>" alt=""><span><?php echo esc_html( $text ); ?></span></li><?php endforeach; ?></ul>
       </div>
     </div>
   </section>
@@ -98,60 +76,7 @@ defined( 'ABSPATH' ) || exit;
   <section class="sec sollicitatie" id="solliciteren" aria-label="Sollicitatieformulier">
     <div class="rij">
       <div class="formvak" id="formvak">
-        <form class="formkaart" id="sollicitatieformulier" novalidate>
-          <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/hero-4b333.svg' ) ); ?>" alt="">Solliciteer direct</div>
-          <h2><?php mirakel_html( 'vacancy_solliciteren_079', 'Solliciteer in<span> twee minuten.</span>', 'Solliciteren · Solliciteer in twee minuten.' ); ?></h2>
-
-          <div class="veld">
-            <label for="f-vacature"><?php mirakel_text( 'vacancy_solliciteren_080', 'Vacature', 'Solliciteren · Vacature' ); ?></label>
-            <textarea class="invoer invoer--vast" id="f-vacature" name="vacancy" rows="1" readonly>Pedagogisch professional sport BSO, Pinoké</textarea>
-          </div>
-
-          <div class="veldrij">
-            <div class="veld" data-veld="naam">
-              <label for="f-naam"><?php mirakel_text( 'vacancy_solliciteren_081', 'Naam', 'Solliciteren · Naam' ); ?></label>
-              <input class="invoer" id="f-naam" name="name" type="text" autocomplete="name" placeholder="Voor- en achternaam" required minlength="2" aria-describedby="e-naam">
-              <p class="fout" id="e-naam"></p>
-            </div>
-            <div class="veld" data-veld="telefoon">
-              <label for="f-telefoon"><?php mirakel_text( 'vacancy_solliciteren_082', 'Telefoon', 'Solliciteren · Telefoon' ); ?></label>
-              <input class="invoer" id="f-telefoon" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="06 12345678" required pattern="\+?[0-9][0-9 \(\)\-]{8,17}" aria-describedby="e-telefoon">
-              <p class="fout" id="e-telefoon"></p>
-            </div>
-          </div>
-
-          <div class="veld" data-veld="email">
-            <label for="f-email"><?php mirakel_text( 'vacancy_solliciteren_083', 'E-mail', 'Solliciteren · E-mail' ); ?></label>
-            <input class="invoer" id="f-email" name="email" type="email" autocomplete="email" placeholder="naam@voorbeeld.nl" required aria-describedby="e-email">
-            <p class="fout" id="e-email"></p>
-          </div>
-
-          <div class="veld" data-veld="cv">
-            <label for="f-cv" class="veldlabel"><?php mirakel_text( 'vacancy_solliciteren_084', 'CV', 'Solliciteren · CV' ); ?></label>
-            <div class="drop" id="drop">
-              <span id="cv-tekst"><?php mirakel_text( 'vacancy_solliciteren_085', 'Sleep je CV hierheen of kies een bestand', 'Solliciteren · Sleep je CV hierheen of kies een bestand' ); ?></span>
-              <input id="f-cv" name="cv" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" aria-describedby="cv-tekst e-cv">
-            </div>
-            <p class="fout" id="e-cv"></p>
-          </div>
-
-          <div class="veld">
-            <label for="f-motivatie"><?php mirakel_text( 'vacancy_solliciteren_086', 'Korte motivatie', 'Solliciteren · Korte motivatie' ); ?></label>
-            <textarea class="invoer" id="f-motivatie" name="motivation" placeholder="Waarom wil je bij Mirakel werken?" maxlength="2000"></textarea>
-          </div>
-
-          <div class="akkoord-veld" data-veld="akkoord">
-            <div class="akkoord">
-              <input id="f-akkoord" name="consent" type="checkbox" required aria-describedby="e-akkoord">
-              <label for="f-akkoord"><?php mirakel_text( 'vacancy_solliciteren_087', 'Ik ga akkoord met de bewaartermijn van mijn gegevens', 'Solliciteren · Ik ga akkoord met de bewaartermijn van mijn geg…' ); ?></label>
-            </div>
-            <p class="fout" id="e-akkoord"></p>
-          </div>
-
-          <div class="knoprij">
-            <button class="knop dark" type="submit"><span class="blok"><?php mirakel_text( 'vacancy_solliciteren_088', 'Verstuur sollicitatie', 'Solliciteren · Verstuur sollicitatie' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></button>
-          </div>
-        </form>
+        <?php mirakel_form( 'vacature' ); ?>
 
         <div class="bevestiging" id="bevestiging" hidden>
           <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/hero-4b333.svg' ) ); ?>" alt="">Sollicitatie verstuurd</div>
@@ -190,16 +115,7 @@ defined( 'ABSPATH' ) || exit;
     <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/vacancy/andere-7551e.svg' ) ); ?>" alt="">Andere vacatures</div>
     <h2 id="andere-kop"><?php mirakel_html( 'vacancy_andere_vacatures_111', 'Misschien <span>ook iets voor jou.</span>', 'Andere vacatures · Misschien ook iets voor jou.' ); ?></h2>
     <div class="vacatures">
-      <article class="vacature">
-        <h3><?php mirakel_text( 'vacancy_vacature_112', 'Pedagogisch professional kinderdagverblijf', 'Vacature · Pedagogisch professional kinderdagverblijf' ); ?></h3>
-        <div class="chips-rij"><?php foreach ( mirakel_rows( 'vacancy_vacature_113_tags', array( 'Radboud, Amsterdam Buitenveldert', '1 tot 5 dagen' ) ) as $text ) : ?><span class="tag"><?php echo esc_html( $text ); ?></span><?php endforeach; ?></div>
-        <a class="linkpijl" href="<?php echo esc_url( mirakel_url( 'vacancy' ) ); ?>" aria-label="Bekijk vacature: Pedagogisch professional, kinderdagverblijf"><?php mirakel_text( 'vacancy_vacature_114', 'Bekijk vacature →', 'Vacature · Bekijk vacature →' ); ?></a>
-      </article>
-      <article class="vacature">
-        <h3><?php mirakel_text( 'vacancy_vacature_115', 'Pedagogisch medewerker in opleiding (BBL)', 'Vacature · Pedagogisch medewerker in opleiding (BBL)' ); ?></h3>
-        <div class="chips-rij"><?php foreach ( mirakel_rows( 'vacancy_vacature_116_tags', array( 'Kinderdagverblijf of BSO', 'Mirakel betaalt je opleiding' ) ) as $text ) : ?><span class="tag"><?php echo esc_html( $text ); ?></span><?php endforeach; ?></div>
-        <a class="linkpijl" href="<?php echo esc_url( mirakel_url( 'vacancy' ) ); ?>" aria-label="Bekijk vacature: Pedagogisch medewerker in opleiding (BBL)"><?php mirakel_text( 'vacancy_vacature_117', 'Bekijk vacature →', 'Vacature · Bekijk vacature →' ); ?></a>
-      </article>
-    </div>
+        <?php mirakel_vacancy_cards_other(); ?>
+      </div>
     <a class="linkpijl" href="<?php echo esc_url( mirakel_url( 'careers' ) ); ?>"><?php mirakel_text( 'vacancy_andere_vacatures_118', 'Terug naar Werken bij Mirakel →', 'Andere vacatures · Terug naar Werken bij Mirakel →' ); ?></a>
   </section>

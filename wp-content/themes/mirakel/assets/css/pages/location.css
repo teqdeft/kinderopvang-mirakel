@@ -227,7 +227,8 @@
   .kaart .tekst>p{font-size:14px;}
 
   /* Hero */
-  .lhero{height:790px;padding:134px 40px 0;}
+  /* Height follows the content (the intro text differs per location); bottom gap as in the Bovenkerkerweg design. */
+  .lhero{height:auto;padding:134px 40px 68px;}
   .lhero>.gloed:nth-child(1){left:563.2px!important;top:-51.2px!important;width:512px!important;height:327.68px!important;}
   .lhero>.gloed:nth-child(2){left:-122.88px!important;top:153.6px!important;width:409.6px!important;height:286.72px!important;}
   .lhero .inhoud{gap:40px;align-items:flex-start;}
@@ -437,7 +438,8 @@
   .kaart .tekst>p{font-size:15px;}
 
   /* Hero: one column; order text, availability, button, photo, contact card, gallery */
-  .lhero{height:1103.4px;padding:98.24px 20px 0;}
+  /* Height follows the content (the intro text differs per location); bottom gap as in the Bovenkerkerweg design. */
+  .lhero{height:auto;padding:98.24px 20px 55.4px;}
   .lhero>.gloed:nth-child(1){left:214.5px!important;top:-19.5px!important;width:195px!important;height:124.8px!important;}
   .lhero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
   .lhero .inhoud{flex-direction:column;align-items:flex-start;gap:13px;}

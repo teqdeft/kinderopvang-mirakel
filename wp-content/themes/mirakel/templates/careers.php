@@ -30,37 +30,8 @@ defined( 'ABSPATH' ) || exit;
     <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/careers/open-a37f2.svg' ) ); ?>" alt="">Open vacatures</div>
     <h2 class="kop"><?php mirakel_html( 'careers_vacatures_011', 'Wie we <span>zoeken.</span>', 'Vacatures · Wie we zoeken.' ); ?></h2>
     <div class="rij">
-      <a class="tegel vac" href="<?php echo esc_url( mirakel_url( 'vacancy' ) ); ?>">
-        <span class="kleur" style="background:#baccf2;"></span>
-        <h3><?php mirakel_text( 'careers_vacatures_012', 'Pedagogisch professional sport BSO', 'Vacatures · Pedagogisch professional sport BSO' ); ?></h3>
-        <ul class="chips-v">
-          <li class="chip-v"><?php mirakel_text( 'careers_vacatures_013', 'Pinoké, Amsterdamse Bos', 'Vacatures · Pinoké, Amsterdamse Bos' ); ?></li>
-          <li class="chip-v"><?php mirakel_text( 'careers_vacatures_014', '1 tot 5 middagen', 'Vacatures · 1 tot 5 middagen' ); ?></li>
-          <li class="chip-v"><?php mirakel_text( 'careers_vacatures_015', '€ 2.681 tot € 3.684', 'Vacatures · € 2.681 tot € 3.684' ); ?></li>
-        </ul>
-        <span class="bekijk"><?php mirakel_text( 'careers_vacatures_016', 'Bekijk vacature →', 'Vacatures · Bekijk vacature →' ); ?></span>
-      </a>
-      <a class="tegel vac" href="<?php echo esc_url( mirakel_url( 'vacancy' ) ); ?>">
-        <span class="kleur" style="background:#f7bdb6;"></span>
-        <h3><?php mirakel_text( 'careers_vacatures_017', 'Pedagogisch professional kinderdagverblijf', 'Vacatures · Pedagogisch professional kinderdagverblijf' ); ?></h3>
-        <ul class="chips-v">
-          <li class="chip-v"><?php mirakel_text( 'careers_vacatures_018', 'Radboud, Amsterdam Buitenveldert', 'Vacatures · Radboud, Amsterdam Buitenveldert' ); ?></li>
-          <li class="chip-v"><?php mirakel_text( 'careers_vacatures_019', '1 tot 5 dagen', 'Vacatures · 1 tot 5 dagen' ); ?></li>
-          <li class="chip-v"><?php mirakel_text( 'careers_vacatures_020', '€ 2.681 tot € 3.684', 'Vacatures · € 2.681 tot € 3.684' ); ?></li>
-        </ul>
-        <span class="bekijk"><?php mirakel_text( 'careers_vacatures_021', 'Bekijk vacature →', 'Vacatures · Bekijk vacature →' ); ?></span>
-      </a>
-      <a class="tegel vac" href="<?php echo esc_url( mirakel_url( 'vacancy' ) ); ?>">
-        <span class="kleur" style="background:#dce7d5;"></span>
-        <h3><?php mirakel_text( 'careers_vacatures_022', 'Pedagogisch medewerker in opleiding (BBL)', 'Vacatures · Pedagogisch medewerker in opleiding (BBL)' ); ?></h3>
-        <ul class="chips-v">
-          <li class="chip-v"><?php mirakel_text( 'careers_vacatures_023', 'Kinderdagverblijf of BSO', 'Vacatures · Kinderdagverblijf of BSO' ); ?></li>
-          <li class="chip-v"><?php mirakel_text( 'careers_vacatures_024', '1 dag per week naar school', 'Vacatures · 1 dag per week naar school' ); ?></li>
-          <li class="chip-v"><?php mirakel_text( 'careers_vacatures_025', '€ 2.555 tot € 3.425', 'Vacatures · € 2.555 tot € 3.425' ); ?></li>
-        </ul>
-        <span class="bekijk"><?php mirakel_text( 'careers_vacatures_026', 'Bekijk vacature →', 'Vacatures · Bekijk vacature →' ); ?></span>
-      </a>
-    </div>
+        <?php mirakel_vacancy_cards_careers(); ?>
+      </div>
     <p class="noot"><?php mirakel_text( 'careers_vacatures_027', 'Voorbeelden. Elke vacature krijgt een eigen pagina, geen PDF meer.', 'Vacatures · Voorbeelden. Elke vacature krijgt een eigen pag…' ); ?></p>
   </section>
 
@@ -148,34 +119,9 @@ defined( 'ABSPATH' ) || exit;
         <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/careers/waarom-103c4.svg' ) ); ?>" alt="">Werken en leren</div>
         <h2><?php mirakel_text( 'careers_bbl_065', 'Werken en leren met de BBL.', 'BBL · Werken en leren met de BBL.' ); ?></h2>
         <p><?php mirakel_text( 'careers_bbl_066', 'Nog geen diploma? Met de BBL ga je 1 dag per week naar school en werk je daarnaast op een van onze locaties. Mirakel betaalt je opleiding.', 'BBL · Nog geen diploma? Met de BBL ga je 1 dag per we…' ); ?></p>
-        <a class="knop light" href="<?php echo esc_url( mirakel_url( 'vacancy' ) ); ?>"><span class="blok"><?php mirakel_text( 'careers_bbl_067', 'Meer over de BBL', 'BBL · Meer over de BBL' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
+        <a class="knop light" href="<?php echo esc_url( mirakel_vacancy_url( 'pedagogisch-medewerker-in-opleiding-bbl' ) ); ?>"><span class="blok"><?php mirakel_text( 'careers_bbl_067', 'Meer over de BBL', 'BBL · Meer over de BBL' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
       </div>
 
-      <form class="form" id="sollicitatie" action="#" method="post" enctype="multipart/form-data" novalidate>
-        <h2><?php mirakel_text( 'careers_bbl_068', 'Open sollicitatie', 'BBL · Open sollicitatie' ); ?></h2>
-        <div class="veld">
-          <label for="s-naam"><?php mirakel_text( 'careers_bbl_069', 'Naam', 'BBL · Naam' ); ?></label>
-          <input id="s-naam" name="naam" type="text" placeholder="Voor- en achternaam" autocomplete="name" required>
-        </div>
-        <div class="veld">
-          <label for="s-mail"><?php mirakel_text( 'careers_bbl_070', 'E-mail', 'BBL · E-mail' ); ?></label>
-          <input id="s-mail" name="email" type="email" placeholder="naam@voorbeeld.nl" autocomplete="email" required>
-        </div>
-        <div class="veld">
-          <label for="s-tel"><?php mirakel_text( 'careers_bbl_071', 'Telefoon', 'BBL · Telefoon' ); ?></label>
-          <input id="s-tel" name="telefoon" type="tel" placeholder="06 12345678" autocomplete="tel">
-        </div>
-        <div class="veld">
-          <label for="s-cv"><?php mirakel_text( 'careers_bbl_072', 'CV', 'BBL · CV' ); ?></label>
-          <div class="cv" id="cv-zone">
-            <span id="cv-tekst"><?php mirakel_text( 'careers_bbl_073', 'Sleep je CV hierheen of kies een bestand', 'BBL · Sleep je CV hierheen of kies een bestand' ); ?></span>
-            <input id="s-cv" name="cv" type="file" accept=".pdf,.doc,.docx">
-          </div>
-        </div>
-        <p class="status" id="s-status" aria-live="polite"></p>
-        <div class="knoprij">
-          <button class="knop dark" type="submit"><span class="blok"><?php mirakel_text( 'careers_bbl_074', 'Verstuur', 'BBL · Verstuur' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></button>
-        </div>
-      </form>
+      <?php mirakel_form( 'sollicitatie' ); ?>
     </div>
   </section>

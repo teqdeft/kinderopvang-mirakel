@@ -64,6 +64,11 @@ button,input,select,textarea{font:inherit;color:inherit;}
 .knop{display:inline-flex;align-items:stretch;position:relative;height:56px;flex:none;text-decoration:none;cursor:pointer;}
 button.knop{border:0;padding:0;background:none;font:inherit;}
 .knop .blok{position:relative;display:flex;align-items:center;padding:0 22px 0 24px;border-radius:7px 0 0 7px;font:600 16px/1 var(--sans);white-space:nowrap;transition:background-color .25s var(--ease);}
+/* Phone canvas: a button is never wider than its column (e.g. a long label): the label wraps onto two lines. */
+@media (max-width:578.98px){
+  .knop{width:max-content;max-width:100%;}
+  .knop .blok{flex:0 1 auto;min-width:0;white-space:normal;line-height:1.15;}
+}
 .knop .blok::after{content:"";position:absolute;top:0;right:-12px;width:13px;height:100%;background:inherit;clip-path:polygon(0 0,100% 0,0 100%);}
 .knop .snede-pijl{position:relative;width:62px;margin-left:5px;flex:none;background:var(--yellow);clip-path:polygon(12px 0,100% 0,100% 100%,0 100%);border-radius:0 7px 7px 0;}
 .knop .snede-pijl::before{content:"";position:absolute;left:calc(50% - 9px);top:calc(50% - 9px);width:18px;height:18px;background:var(--navy);-webkit-mask:var(--arrow) center/18px 18px no-repeat;mask:var(--arrow) center/18px 18px no-repeat;transition:transform .25s var(--ease);}
@@ -520,3 +525,11 @@ html.menu-open,html.menu-open body{overflow:hidden;}
   *,*::before,*::after{animation:none!important;transition:none!important;}
   html{scroll-behavior:auto;}
 }
+
+/* Contact Form 7 (WordPress, inc/forms.php): its wrappers take no room, so the forms keep the design's layout.
+   The page scripts show the errors and the thank-you message; Contact Form 7's own only when sending fails. */
+.wpcf7:has(> .mirakel-cf7),.mirakel-cf7 .wpcf7-form-control-wrap,.mirakel-cf7 .wpcf7-acceptance,.mirakel-cf7 .wpcf7-list-item{display:contents;}
+.mirakel-cf7 .wpcf7-not-valid-tip,.mirakel-cf7 .hidden-fields-container,.mirakel-cf7 .wpcf7-spinner{display:none;}
+.wpcf7 .mirakel-cf7 .wpcf7-response-output{display:none;margin:4px 0 0;padding:0;border:0;font:500 15px/1.4 var(--sans);color:#c62832;}
+.wpcf7 .mirakel-cf7.failed .wpcf7-response-output,.wpcf7 .mirakel-cf7.spam .wpcf7-response-output,.wpcf7 .mirakel-cf7.aborted .wpcf7-response-output{display:block;}
+.mirakel-cf7.submitting button[type="submit"]{opacity:.6;pointer-events:none;}

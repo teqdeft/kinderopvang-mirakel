@@ -348,6 +348,27 @@ function mirakel_contact_line( $text ) {
  * Puts the design's rows into every list field of the Mirakel pages that does not have them yet, so the editor
  * shows the real text to change instead of an empty list. Runs again when the theme adds a list.
  */
+/**
+ * Fill a post's lists that have no saved value yet. A list that replaced single text fields starts with the text
+ * that was saved in those fields (e.g. vacancy_functie_021 … for vacancy_functie_021_lijst), else the design's rows.
+ */
+function mirakel_seed_post_rows( $post_id, $lists ) {
+	foreach ( $lists as $name => $rows ) {
+		if ( metadata_exists( 'post', $post_id, $name ) ) {
+			continue;
+		}
+		if ( preg_match( '/^(.+_)(\d{3})_lijst$/', $name, $m ) ) {
+			foreach ( $rows as $i => $row ) {
+				$old = $m[1] . sprintf( '%03d', (int) $m[2] + 2 * $i );
+				if ( metadata_exists( 'post', $post_id, $old ) ) {
+					$rows[ $i ] = (string) get_post_meta( $post_id, $old, true );
+				}
+			}
+		}
+		update_field( $name, array_map( fn( $row ) => is_array( $row ) ? $row : array( 'text' => $row ), $rows ), $post_id );
+	}
+}
+
 function mirakel_seed_rows() {
 	if ( ! function_exists( 'update_field' ) || ! function_exists( 'mirakel_rows_defaults' ) ) {
 		return;
@@ -358,14 +379,10 @@ function mirakel_seed_rows() {
 		return;
 	}
 	foreach ( $defaults as $key => $lists ) {
-		$page = mirakel_find_page( $key );
-		if ( ! $page ) {
-			continue;
-		}
-		foreach ( $lists as $name => $rows ) {
-			if ( ! metadata_exists( 'post', $page->ID, $name ) ) {
-				update_field( $name, array_map( fn( $row ) => is_array( $row ) ? $row : array( 'text' => $row ), $rows ), $page->ID );
-			}
+		// The vacancy page's lists belong to every vacancy, not only the main one.
+		$pages = 'vacancy' === $key && function_exists( 'mirakel_vacancies' ) ? mirakel_vacancies() : array_filter( array( mirakel_find_page( $key ) ) );
+		foreach ( $pages as $page ) {
+			mirakel_seed_post_rows( $page->ID, $lists );
 		}
 	}
 	update_option( 'mirakel_rows_seeded', $version );

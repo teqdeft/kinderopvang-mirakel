@@ -15,6 +15,9 @@ function mirakel_current_key() {
 	if ( function_exists( 'mirakel_main_location' ) && is_singular( MIRAKEL_LOCATION_TYPE ) ) {
 		return 'location';
 	}
+	if ( function_exists( 'mirakel_main_vacancy' ) && is_singular( MIRAKEL_VACANCY_TYPE ) ) {
+		return 'vacancy';
+	}
 	if ( is_page() ) {
 		$template = get_page_template_slug();
 		foreach ( mirakel_templates() as $key => $page ) {
@@ -37,6 +40,10 @@ function mirakel_find_page( $key ) {
 	// "location" is the main location (Locaties post type) once the locations exist.
 	if ( 'location' === $key && function_exists( 'mirakel_main_location' ) && mirakel_main_location() ) {
 		return mirakel_main_location();
+	}
+	// "vacancy" is the main vacancy (Vacatures post type) once the vacancies exist.
+	if ( 'vacancy' === $key && function_exists( 'mirakel_main_vacancy' ) && mirakel_main_vacancy() ) {
+		return mirakel_main_vacancy();
 	}
 	$pages = mirakel_templates();
 	if ( empty( $pages[ $key ]['template'] ) ) {

@@ -393,17 +393,17 @@
   .tabel td{font-size:16px;line-height:22px;}
   .tarieven .noot{font-size:14px;line-height:22px;}
 
-  /* Rekenmodule 41:11018 (628) – calculator in the 350 x 320 embed slot. Everything cannot fit
-     that slot legibly, so the panel scrolls inside: fields first, the estimate below them. */
-  .reken{height:628px;padding:72px 20px 0;gap:24px;}
+  /* Rekenmodule 41:11018 – calculator. The design's 350 x 320 embed slot cannot hold the fields and the estimate
+     legibly, and a scrolling box inside the page hid the estimate on phones: the panel grows with its content. */
+  .reken{height:auto;padding:72px 20px 0;gap:24px;}
   .reken .lead{font-size:16px;line-height:26px;}
-  .calc{width:350px;height:320px;border-radius:20px;padding:14px;gap:12px;flex-direction:column;overflow-y:auto;}
+  .calc{width:350px;height:auto;border-radius:20px;padding:14px;gap:12px;flex-direction:column;}
   .calc form{flex:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
   .calc form>.veld:nth-child(2),.calc form>.veld:nth-child(3){grid-column:1 / -1;}
   .veld{gap:4px;}
   .veld>label,.veld>legend,.veld .vlabel{font-size:12px;line-height:16px;}
   .soort{position:relative;width:100%;padding:3px;gap:3px;}
-  .soort label{flex:1 1 0;text-align:center;padding:10px 8px;font-size:14px;}
+  .soort label{flex:1 1 auto;text-align:center;padding:10px 5px;font-size:14px;}
   .invoer{height:40px;padding:0 12px;font-size:14px;border-radius:10px;}
   select.invoer{padding-right:34px;background-position:right 12px center;}
   .euro span{left:12px;font-size:14px;}

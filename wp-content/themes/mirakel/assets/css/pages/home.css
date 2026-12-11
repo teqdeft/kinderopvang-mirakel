@@ -700,7 +700,7 @@
   .opvang .row{flex-direction:column;align-items:flex-start;gap:32px;}
   .opvang .row.rev{flex-direction:column-reverse;}
   .opvang .row .foto{width:350px;height:250px;border-radius:20px;}
-  .opvang .row .tekst{gap:14px;}
+  .opvang .row .tekst{gap:14px;width:100%;}
   .opvang .label{gap:8px;font-size:14px;line-height:normal;}
   .opvang .label img{width:8px;height:18px;margin-top:1.5px;}
   .opvang .row .tekst h3{font-size:28px;letter-spacing:-.28px;}
@@ -711,13 +711,14 @@
   .opvang .row .tekst .knop .snede-pijl{width:54px;}
 
   /* ---------- Locaties (41:9861): heading, filters, pin-only map, list ---------- */
-  .locaties{height:1141px;padding:80px 20px 0;}
-  .locaties .box{height:1061px;flex-direction:column;gap:18px;padding:32px 20px 24px;border-radius:24px;}
+  .locaties{height:auto;padding:80px 20px 0;} /* grows with the wrapped filter row */
+  .locaties .box{height:auto;flex-direction:column;gap:18px;padding:32px 20px 24px;border-radius:24px;}
   .loc-lijst{display:contents;}
   .loc-lijst .label{order:1;gap:8px;font-size:14px;line-height:normal;}
   .loc-lijst .label img{width:8px;height:18px;margin-top:1.5px;}
   .loc-lijst h2{order:2;margin-top:0;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
-  .filters{order:3;flex:none;margin-top:0;gap:6px;overflow-x:auto;scrollbar-width:none;}
+  /* Four filters: on a phone they wrap onto a second row, so none is hidden behind the edge. */
+  .filters{order:3;flex:none;margin-top:0;gap:6px;flex-wrap:wrap;}
   .filters::-webkit-scrollbar{display:none;}
   .filter{flex:none;padding:9px 14px;font-size:14px;line-height:normal;}
   .loc-kaart{order:4;flex:none;height:300px;border-radius:18px;}

@@ -8,18 +8,24 @@
 
 defined( 'ABSPATH' ) || exit;
 
+/** Version of a theme file: its modification time, so browsers load a changed file again after a deploy. */
+function mirakel_asset_version( $file ) {
+	$path = MIRAKEL_DIR . '/' . $file;
+	return file_exists( $path ) ? (string) filemtime( $path ) : MIRAKEL_VERSION;
+}
+
 function mirakel_assets() {
 	wp_enqueue_style( 'mirakel-fonts', 'https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;1,400&family=Ubuntu:ital,wght@0,700;1,700&display=swap', array(), null );
-	wp_enqueue_style( 'mirakel', MIRAKEL_URI . '/assets/css/mirakel.css', array( 'mirakel-fonts' ), MIRAKEL_VERSION );
-	wp_enqueue_script( 'mirakel', MIRAKEL_URI . '/assets/js/mirakel.js', array(), MIRAKEL_VERSION, true );
+	wp_enqueue_style( 'mirakel', MIRAKEL_URI . '/assets/css/mirakel.css', array( 'mirakel-fonts' ), mirakel_asset_version( 'assets/css/mirakel.css' ) );
+	wp_enqueue_script( 'mirakel', MIRAKEL_URI . '/assets/js/mirakel.js', array(), mirakel_asset_version( 'assets/js/mirakel.js' ), true );
 
 	$key = mirakel_current_key();
 	if ( $key && file_exists( MIRAKEL_DIR . "/assets/css/pages/{$key}.css" ) ) {
-		wp_enqueue_style( 'mirakel-page', MIRAKEL_URI . "/assets/css/pages/{$key}.css", array( 'mirakel' ), MIRAKEL_VERSION );
+		wp_enqueue_style( 'mirakel-page', MIRAKEL_URI . "/assets/css/pages/{$key}.css", array( 'mirakel' ), mirakel_asset_version( "assets/css/pages/{$key}.css" ) );
 	}
-	wp_enqueue_style( 'mirakel-wp', MIRAKEL_URI . '/assets/css/wp.css', array( 'mirakel' ), MIRAKEL_VERSION );
+	wp_enqueue_style( 'mirakel-wp', MIRAKEL_URI . '/assets/css/wp.css', array( 'mirakel' ), mirakel_asset_version( 'assets/css/wp.css' ) );
 	if ( $key && file_exists( MIRAKEL_DIR . "/assets/js/pages/{$key}.js" ) ) {
-		wp_enqueue_script( 'mirakel-page', MIRAKEL_URI . "/assets/js/pages/{$key}.js", array( 'mirakel' ), MIRAKEL_VERSION, true );
+		wp_enqueue_script( 'mirakel-page', MIRAKEL_URI . "/assets/js/pages/{$key}.js", array( 'mirakel' ), mirakel_asset_version( "assets/js/pages/{$key}.js" ), true );
 	}
 }
 add_action( 'wp_enqueue_scripts', 'mirakel_assets' );
@@ -71,6 +77,21 @@ function mirakel_document_title( $title ) {
 		$place = function_exists( 'get_field' ) ? (string) get_field( 'loc_plaats' ) : '';
 		return get_the_title() . ( $place ? ', ' . $place : '' ) . ' – Kinderopvang Mirakel';
 	}
+	// A vacancy page: its own title.
+	if ( 'vacancy' === $key && is_singular( MIRAKEL_VACANCY_TYPE ) ) {
+		$name = get_the_title();
+		return 'Vacature ' . mb_strtolower( mb_substr( $name, 0, 1 ) ) . mb_substr( $name, 1 ) . ' – Kinderopvang Mirakel';
+	}
 	return ( $key && ! empty( $pages[ $key ]['seo'] ) ) ? $pages[ $key ]['seo'] : $title;
 }
 add_filter( 'pre_get_document_title', 'mirakel_document_title' );
+
+/**
+ * WordPress gives the <body> of a page the class "page", which is also the design's canvas (.page = 1920/1440/1024/
+ * 768/390px, zoomed to the window by mirakel.js). On the body it made the body a fixed-width canvas too, so the page
+ * shifted and was cut off at every window width other than those five (e.g. a 360 or 375px phone).
+ */
+function mirakel_body_class( $classes ) {
+	return array_values( array_diff( $classes, array( 'page' ) ) );
+}
+add_filter( 'body_class', 'mirakel_body_class' );

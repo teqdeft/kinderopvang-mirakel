@@ -135,33 +135,7 @@ defined( 'ABSPATH' ) || exit;
       </div>
 
       <div class="aanvraag">
-        <form id="tour-form" novalidate>
-          <h2><?php mirakel_text( 'location_tour_082', 'Rondleiding aanvragen', 'Tour · Rondleiding aanvragen' ); ?></h2>
-          <p class="uitleg"><?php mirakel_text( 'location_tour_083', 'Kies een moment dat jou past. We nemen binnen [x] werkdagen contact op.', 'Tour · Kies een moment dat jou past. We nemen binnen […' ); ?></p>
-          <div class="veld">
-            <div class="regel"><label for="f-locatie"><?php mirakel_text( 'location_tour_084', 'Locatie', 'Tour · Locatie' ); ?></label></div>
-            <input id="f-locatie" name="location" type="text" value="Bovenkerkerweg, Amstelveen" readonly>
-          </div>
-          <div class="veld">
-            <div class="regel"><label for="f-naam"><?php mirakel_text( 'location_tour_085', 'Naam', 'Tour · Naam' ); ?></label><span class="fout" id="e-naam" aria-live="polite"></span></div>
-            <input id="f-naam" name="name" type="text" placeholder="Voor- en achternaam" autocomplete="name" required aria-describedby="e-naam" data-fout="Vul je naam in.">
-          </div>
-          <div class="veld">
-            <div class="regel"><label for="f-email"><?php mirakel_text( 'location_tour_086', 'E-mail', 'Tour · E-mail' ); ?></label><span class="fout" id="e-email" aria-live="polite"></span></div>
-            <input id="f-email" name="email" type="email" placeholder="naam@voorbeeld.nl" autocomplete="email" required aria-describedby="e-email" data-fout="Vul een geldig e-mailadres in.">
-          </div>
-          <div class="veld">
-            <div class="regel"><label for="f-tel"><?php mirakel_text( 'location_tour_087', 'Telefoon', 'Tour · Telefoon' ); ?></label><span class="fout" id="e-tel" aria-live="polite"></span></div>
-            <input id="f-tel" name="phone" type="tel" placeholder="06 12345678" autocomplete="tel" required pattern="[0-9+\(\)\s\-]{10,}" aria-describedby="e-tel" data-fout="Vul een geldig telefoonnummer in.">
-          </div>
-          <div class="veld">
-            <div class="regel"><label for="f-opvang"><?php mirakel_text( 'location_tour_088', 'Opvangsoort en leeftijd kind', 'Tour · Opvangsoort en leeftijd kind' ); ?></label><span class="fout" id="e-opvang" aria-live="polite"></span></div>
-            <input id="f-opvang" name="care" type="text" placeholder="Bijvoorbeeld: kinderdagverblijf, 8 maanden" required aria-describedby="e-opvang" data-fout="Vul de soort opvang en de leeftijd van je kind in.">
-          </div>
-          <div class="knoprij">
-            <button class="knop dark" type="submit"><span class="blok"><?php mirakel_text( 'location_tour_089', 'Rondleiding aanvragen', 'Tour · Rondleiding aanvragen' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></button>
-          </div>
-        </form>
+        <?php mirakel_form( 'rondleiding' ); ?>
         <div class="gelukt" id="tour-gelukt" role="status" tabindex="-1" hidden>
           <span class="vink" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26" fill="none"><path d="M5 13.5l5.2 5.2L21 7.5" stroke="#13237B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <h2><?php mirakel_text( 'location_tour_090', 'Bedankt voor je aanvraag', 'Tour · Bedankt voor je aanvraag' ); ?></h2>
