@@ -138,3 +138,22 @@ function mirakel_nbsp( $html ) {
 function mirakel_render_site_part( $name ) {
 	mirakel_render( $name );
 }
+
+/**
+ * The page "Rondleiding aanvragen" (template page-templates/rondleiding.php) for the header's "Rondleiding" button;
+ * without that page, the tour form on the main location page.
+ */
+function mirakel_tour_url() {
+	$pages = get_posts(
+		array(
+			'post_type'   => 'page',
+			'post_status' => 'publish',
+			'numberposts' => 1,
+			'meta_key'    => '_wp_page_template', // phpcs:ignore WordPress.DB.SlowDBQuery
+			'meta_value'  => 'page-templates/rondleiding.php', // phpcs:ignore WordPress.DB.SlowDBQuery
+			'orderby'     => 'menu_order ID',
+			'order'       => 'ASC',
+		)
+	);
+	return $pages ? get_permalink( $pages[0] ) : mirakel_url( 'location', 'tour' );
+}

@@ -4,6 +4,7 @@
  *   sollicitatie  Werken bij, "Open sollicitatie"
  *   rondleiding   each location page, "Rondleiding aanvragen" (to that location's e-mail address)
  *   vacature      each vacancy page, "Solliciteer direct"
+ *   rondleiding_pagina  the page "Rondleiding aanvragen" (page-templates/rondleiding.php), to info@
  *
  * The forms are created once with the markup of the design, so the page looks the same and the page scripts
  * (assets/js/pages) still do the checks and show the thank-you message. After that they are edited in Contact Form 7:
@@ -13,6 +14,9 @@ defined( 'ABSPATH' ) || exit;
 
 /** Where the application forms are sent (the address on the vacancy page). */
 const MIRAKEL_HR_EMAIL = 'personeelszaken@kdvmirakel.nl';
+
+/** Where the page "Rondleiding aanvragen" is sent (the address in the footer). */
+const MIRAKEL_INFO_EMAIL = 'info@kdvmirakel.nl';
 
 /** The forms: title, element id and class (the design's), form template, mail, extra settings. */
 function mirakel_forms() {
@@ -104,6 +108,47 @@ function mirakel_forms() {
 				'recipient'   => '[locatie-email]',
 				'body'        => "Aanvraag voor een rondleiding via de website.\n\nLocatie: [locatie]\nNaam: [naam]\nE-mail: [email]\nTelefoon: [telefoon]\nOpvangsoort en leeftijd kind: [opvang]\n\n-- \nVerstuurd via [_url]",
 				'reply_to'    => '[naam] <[email]>',
+				'attachments' => '',
+			),
+			'settings' => '',
+		),
+		// The page "Rondleiding aanvragen" (page-templates/rondleiding.php): the fields of the old site's form.
+		'rondleiding_pagina' => array(
+			'title' => 'Rondleiding aanvragen (pagina)',
+			'id'    => 'rondleiding-form',
+			'class' => 'rl-form',
+			'form'  => implode(
+				"\n",
+				array(
+					'<div class="rl-rij">',
+					'  <div class="rl-veld"><label for="rl-ouder">Naam ouder <i>*</i></label>[text* naam-ouder id:rl-ouder autocomplete:name]</div>',
+					'  <div class="rl-veld"><label for="rl-kind">Naam kind <i>*</i></label>[text* naam-kind id:rl-kind]</div>',
+					'</div>',
+					'<fieldset class="rl-veld"><legend>Geslacht kind <i>*</i></legend>[radio geslacht use_label_element "Jongen" "Meisje"]</fieldset>',
+					'<div class="rl-rij">',
+					'  <div class="rl-veld"><label for="rl-leeftijd">Leeftijd kind <i>*</i></label>[text* leeftijd id:rl-leeftijd placeholder "Bijvoorbeeld: 8 maanden"]</div>',
+					'  <div class="rl-veld"><label for="rl-school">School</label>[text school id:rl-school]</div>',
+					'</div>',
+					'<div class="rl-rij">',
+					'  <div class="rl-veld"><label for="rl-tel">Telefoonnummer <i>*</i></label>[tel* telefoon id:rl-tel autocomplete:tel placeholder "06 12345678"]</div>',
+					'  <div class="rl-veld"><label for="rl-email">E-mailadres <i>*</i></label>[email* email id:rl-email autocomplete:email placeholder "naam@voorbeeld.nl"]</div>',
+					'</div>',
+					'<fieldset class="rl-veld"><legend>Voorkeursdag rondleiding <i>*</i></legend>[radio dag use_label_element "Maandag" "Dinsdag" "Woensdag" "Donderdag" "Vrijdag"]</fieldset>',
+					'<div class="rl-rij">',
+					'  <div class="rl-veld"><label for="rl-keuze1">Voorkeur vestiging, 1e keuze <i>*</i></label>[select* vestiging-1 id:rl-keuze1 first_as_label "Maak een keuze" "KDV Bovenkerkerweg" "KDV Radboud" "KDV de Stal" "KDV de Troetels" "BSO Bovenkerkerweg" "BSO Kalfjeslaan" "BSO Pinoké" "BSO de Stal" "BSO Vinkeveen"]</div>',
+					'  <div class="rl-veld"><label for="rl-keuze2">Voorkeur vestiging, 2e keuze</label>[select vestiging-2 id:rl-keuze2 first_as_label "Maak een keuze" "KDV Bovenkerkerweg" "KDV Radboud" "KDV de Stal" "KDV de Troetels" "BSO Bovenkerkerweg" "BSO Kalfjeslaan" "BSO Pinoké" "BSO de Stal" "BSO Vinkeveen"]</div>',
+					'</div>',
+					'<div class="rl-veld"><label for="rl-opmerking">Opmerking</label>[textarea opmerking id:rl-opmerking x4 maxlength:2000]</div>',
+					'<div class="knoprij">',
+					'  ' . $button( 'Rondleiding aanvragen' ),
+					'</div>',
+				)
+			),
+			'mail'  => array(
+				'subject'     => 'Rondleiding aangevraagd door [naam-ouder]',
+				'recipient'   => MIRAKEL_INFO_EMAIL,
+				'body'        => "Aanvraag voor een rondleiding via de website.\n\nNaam ouder: [naam-ouder]\nNaam kind: [naam-kind]\nGeslacht kind: [geslacht]\nLeeftijd kind: [leeftijd]\nSchool: [school]\nTelefoonnummer: [telefoon]\nE-mailadres: [email]\n\nVoorkeursdag: [dag]\nVoorkeur vestiging, 1e keuze: [vestiging-1]\nVoorkeur vestiging, 2e keuze: [vestiging-2]\n\nOpmerking:\n[opmerking]\n\n-- \nVerstuurd via [_url]",
+				'reply_to'    => '[naam-ouder] <[email]>',
 				'attachments' => '',
 			),
 			'settings' => '',

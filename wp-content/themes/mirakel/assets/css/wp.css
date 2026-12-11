@@ -35,3 +35,64 @@
 }
 @media (max-width:1231.98px){ .wp-fallback{padding:160px 64px 120px;} .wp-fallback__title{font-size:52px;} }
 @media (max-width:578.98px){ .wp-fallback{padding:130px 20px 96px;} .wp-fallback__title{font-size:38px;letter-spacing:-.6px;} .wp-fallback__content{font-size:16px;} }
+
+/* Page "Rondleiding aanvragen" (page-templates/rondleiding.php): text on the left, the form in a white card. */
+.rl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:72px;align-items:start;padding:220px 120px 160px;}
+.rl__titel{font:400 72px/1.05 var(--serif);letter-spacing:-1.44px;color:var(--navy);margin-bottom:28px;}
+.rl__tekst{font:400 18px/1.65 var(--sans);color:var(--ink);}
+.rl__tekst > * + *{margin-top:14px;}
+.rl__tekst a{color:var(--navy);text-decoration:underline;}
+.rl__privacy{margin-top:40px;padding:24px 28px;border-radius:20px;background:#dce6f5;color:var(--navy);}
+.rl__privacy h2{font:600 17px/1.3 var(--sans);margin-bottom:6px;}
+.rl__privacy p{font:400 15px/1.6 var(--sans);}
+.rl__privacy a{color:var(--navy);text-decoration:underline;}
+.rl__kaart{background:#fff;border-radius:28px;padding:44px;box-shadow:0 18px 48px rgba(19,35,123,.07);}
+form.rl-form{display:flex;flex-direction:column;gap:22px;}
+.rl-rij{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+.rl-veld{display:flex;flex-direction:column;gap:8px;min-width:0;border:0;padding:0;margin:0;}
+.rl-veld label,.rl-veld legend{font:500 15px/1.4 var(--sans);color:var(--navy);padding:0;}
+.rl-veld legend{margin-bottom:8px;}
+.rl-veld i{font-style:normal;color:#d62f39;}
+.rl-veld .wpcf7-form-control-wrap{display:block;}
+.rl-veld input[type=text],.rl-veld input[type=tel],.rl-veld input[type=email],.rl-veld select,.rl-veld textarea{
+  width:100%;height:56px;padding:0 18px;border:1.2px solid #e3dacb;border-radius:7px;background:#fff;
+  font:400 15px/1.4 var(--sans);color:var(--ink);outline:none;appearance:none;-webkit-appearance:none;}
+.rl-veld textarea{height:auto;min-height:120px;padding:14px 18px;resize:vertical;}
+.rl-veld select{padding-right:48px;cursor:pointer;
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%2313237b' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 16px center/18px;}
+.rl-veld input::placeholder,.rl-veld textarea::placeholder{color:#9a9db0;opacity:1;}
+.rl-veld input:focus,.rl-veld select:focus,.rl-veld textarea:focus{border-color:var(--navy);box-shadow:0 0 0 3px rgba(19,35,123,.12);}
+.rl-veld .wpcf7-form-control.wpcf7-not-valid:not(.wpcf7-radio){border-color:#d62f39;}
+.rl-veld .wpcf7-radio.wpcf7-not-valid .wpcf7-list-item label{border-color:#d62f39;}
+/* Radio buttons as pills: Jongen / Meisje, Maandag … Vrijdag. */
+.rl-veld .wpcf7-radio{display:flex;flex-wrap:wrap;gap:10px;}
+.rl-veld .wpcf7-list-item{margin:0;}
+.rl-veld .wpcf7-list-item label{position:relative;display:inline-flex;align-items:center;height:46px;padding:0 20px;border:1.2px solid #e3dacb;border-radius:999px;background:#fff;
+  font:500 15px/1 var(--sans);color:var(--navy);cursor:pointer;transition:background-color .2s,border-color .2s,color .2s;}
+.rl-veld .wpcf7-list-item input{position:absolute;opacity:0;width:1px;height:1px;}
+.rl-veld .wpcf7-list-item label:has(input:checked){background:var(--navy);border-color:var(--navy);color:#fff;}
+.rl-veld .wpcf7-list-item label:has(input:focus-visible){box-shadow:0 0 0 3px rgba(19,35,123,.25);}
+.rl-veld .wpcf7-list-item label:hover{border-color:var(--navy);}
+/* Contact Form 7 messages. */
+.rl-form .wpcf7-not-valid-tip{display:block;margin-top:6px;font:500 13px/1.4 var(--sans);color:#d62f39;}
+.rl-form .wpcf7-response-output{margin:0;padding:14px 18px;border:0;border-radius:12px;font:500 15px/1.5 var(--sans);}
+.rl-form .wpcf7-response-output:empty{display:none;}
+.rl-form.invalid .wpcf7-response-output,.rl-form.failed .wpcf7-response-output,.rl-form.spam .wpcf7-response-output{background:#fde3e4;color:#a0202a;}
+.rl-form.sent .wpcf7-response-output{background:#dce7d5;color:#1e5a33;}
+.rl-form .wpcf7-spinner{margin:0 0 0 14px;}
+.rl-form .knoprij{display:flex;align-items:center;}
+.rl-form .screen-reader-response{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+@media (max-width:1231.98px){
+  .rl{grid-template-columns:1fr;gap:48px;padding:160px 64px 120px;}
+  .rl__titel{font-size:52px;}
+}
+@media (max-width:578.98px){
+  .rl{padding:130px 20px 96px;gap:32px;}
+  .rl__titel{font-size:38px;letter-spacing:-.6px;margin-bottom:18px;}
+  .rl__tekst{font-size:16px;}
+  .rl__privacy{margin-top:28px;padding:20px;}
+  .rl__kaart{padding:24px 20px;border-radius:22px;}
+  .rl-rij{grid-template-columns:1fr;}
+  form.rl-form,.rl-rij{gap:18px;}
+  .rl-veld .wpcf7-list-item label{height:42px;padding:0 16px;font-size:14px;}
+}
