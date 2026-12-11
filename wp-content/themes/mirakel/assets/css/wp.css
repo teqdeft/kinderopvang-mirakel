@@ -16,5 +16,22 @@
 .wp-fallback__content{max-width:860px;font:400 18px/1.65 var(--sans);color:var(--ink);}
 .wp-fallback__content > * + *{margin-top:16px;}
 .wp-fallback__content a:not(.knop){color:var(--navy);text-decoration:underline;}
+/* Text pages written in the editor (e.g. the privacy statement): headings, lists, intro. */
+.wp-fallback__content h2{font:600 30px/1.2 var(--sans);color:var(--navy);margin-top:56px;}
+.wp-fallback__content h3{font:600 21px/1.3 var(--sans);color:var(--navy);margin-top:32px;}
+.wp-fallback__content h2 + *,.wp-fallback__content h3 + *{margin-top:12px;}
+.wp-fallback__content ul,.wp-fallback__content ol{padding-left:1.3em;}
+.wp-fallback__content ul{list-style:disc;}
+.wp-fallback__content ol{list-style:decimal;}
+.wp-fallback__content li + li{margin-top:8px;}
+.wp-fallback__content li::marker{color:var(--navy);}
+.wp-fallback__content strong{font-weight:600;color:var(--navy);}
+.wp-fallback__content .wp-intro{font-size:21px;line-height:1.55;}
+.wp-fallback__content .wp-meta{font-size:14px;opacity:.7;}
+@media (max-width:578.98px){
+  .wp-fallback__content h2{font-size:24px;margin-top:40px;}
+  .wp-fallback__content h3{font-size:18px;margin-top:24px;}
+  .wp-fallback__content .wp-intro{font-size:17px;}
+}
 @media (max-width:1231.98px){ .wp-fallback{padding:160px 64px 120px;} .wp-fallback__title{font-size:52px;} }
 @media (max-width:578.98px){ .wp-fallback{padding:130px 20px 96px;} .wp-fallback__title{font-size:38px;letter-spacing:-.6px;} .wp-fallback__content{font-size:16px;} }

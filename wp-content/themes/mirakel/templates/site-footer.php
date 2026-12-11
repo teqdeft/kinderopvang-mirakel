@@ -61,7 +61,7 @@ defined( 'ABSPATH' ) || exit;
         <span class="word small"><?php mirakel_text( 'site_contact_055', 'KINDEROPVANG', 'Footer · KINDEROPVANG' ); ?></span>
       </div>
 
-      <p class="copy"><?php mirakel_html( 'site_contact_056', '© 2026 KINDEROPVANG MIRAKEL     <a href="#">PRIVACY EN COOKIES</a>', 'Footer · © 2026 KINDEROPVANG MIRAKEL PRIVACY EN COOKIES' ); ?></p>
+      <p class="copy"><?php mirakel_html( 'site_contact_056', '© 2026 KINDEROPVANG MIRAKEL     <a href="#privacy">PRIVACY EN COOKIES</a>', 'Footer · © 2026 KINDEROPVANG MIRAKEL PRIVACY EN COOKIES' ); ?></p>
       <div class="credit"><span><?php mirakel_text( 'site_contact_057', 'Gemaakt met', 'Footer · Gemaakt met' ); ?></span><img src="<?php echo esc_url( mirakel_asset( 'svg/shared/heart.svg' ) ); ?>" alt=""><span><?php mirakel_html( 'site_contact_059', 'door <a href="https://www.studioubique.com" target="_blank" rel="noopener">Studio Ubique</a>', 'Footer · door Studio Ubique' ); ?></span></div>
     </div>
   </footer>

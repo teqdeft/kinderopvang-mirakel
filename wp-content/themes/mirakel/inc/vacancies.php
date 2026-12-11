@@ -245,7 +245,7 @@ function mirakel_seed_vacancies() {
 		if ( $heading ) {
 			// Its own heading and facts; the rest of the page starts as the design's vacancy, to be rewritten.
 			update_field( 'vacancy_vacature_006', $heading, $id );
-			update_field( 'vacancy_vacature_007', '[Introductie van deze vacature]', $id );
+			update_field( 'vacancy_vacature_007', '', $id );
 			update_field( 'vacancy_vacature_011', $facts[0], $id );
 			update_field( 'vacancy_vacature_013', $facts[1], $id );
 			update_field( 'vacancy_vacature_015', $facts[2], $id );

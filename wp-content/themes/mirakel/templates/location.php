@@ -22,8 +22,8 @@ defined( 'ABSPATH' ) || exit;
         </address>
         <div class="beschikbaar">
           <h2><?php mirakel_text( 'location_home_019', 'Beschikbaarheid', 'Home · Beschikbaarheid' ); ?></h2>
-          <p><?php mirakel_text( 'location_home_020', 'Kinderdagverblijf: [door Mirakel zelf in te vullen]', 'Home · Kinderdagverblijf: [door Mirakel zelf in te vul…' ); ?></p>
-          <p><?php mirakel_text( 'location_home_021', 'BSO: [door Mirakel zelf in te vullen]', 'Home · BSO: [door Mirakel zelf in te vullen]' ); ?></p>
+          <p><?php mirakel_text( 'location_home_020', 'Kinderdagverblijf:', 'Home · Kinderdagverblijf: [door Mirakel zelf in te vul…' ); ?></p>
+          <p><?php mirakel_text( 'location_home_021', 'BSO:', 'Home · BSO: [door Mirakel zelf in te vullen]' ); ?></p>
         </div>
         <a class="knop dark" href="#tour"><span class="blok"><?php mirakel_text( 'location_home_022', 'Rondleiding op deze locatie', 'Home · Rondleiding op deze locatie' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
       </div>
@@ -139,7 +139,7 @@ defined( 'ABSPATH' ) || exit;
         <div class="gelukt" id="tour-gelukt" role="status" tabindex="-1" hidden>
           <span class="vink" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26" fill="none"><path d="M5 13.5l5.2 5.2L21 7.5" stroke="#13237B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <h2><?php mirakel_text( 'location_tour_090', 'Bedankt voor je aanvraag', 'Tour · Bedankt voor je aanvraag' ); ?></h2>
-          <p><?php mirakel_text( 'location_tour_091', 'We hebben je aanvraag voor een rondleiding bij Bovenkerkerweg, Amstelveen ontvangen. We nemen binnen [x] werkdagen contact met je op.', 'Tour · We hebben je aanvraag voor een rondleiding bij …' ); ?></p>
+          <p><?php mirakel_text( 'location_tour_091', 'We hebben je aanvraag voor een rondleiding bij Bovenkerkerweg, Amstelveen ontvangen. We nemen contact met je op.', 'Tour · We hebben je aanvraag voor een rondleiding bij …' ); ?></p>
         </div>
       </div>
     </div>

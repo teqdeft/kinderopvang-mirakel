@@ -62,28 +62,8 @@ defined( 'ABSPATH' ) || exit;
     <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/careers/hero-4b333.svg' ) ); ?>" alt="">Collega's aan het woord</div>
     <h2 class="kop"><?php mirakel_html( 'careers_collegas_039', 'Waarom ze <span>blijven.</span>', 'Collega\'s · Waarom ze blijven.' ); ?></h2>
     <div class="rij">
-      <figure class="tegel quote">
-        <figcaption class="wie">
-          <img data-shape="<?php echo esc_url( mirakel_asset( 'img/careers/collega-908b4.png' ) ); ?>" src="<?php echo esc_url( mirakel_image_url( 'careers_collegas_040', 'img/careers/collega-908b4.png' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'careers_collegas_041', 'Portret van Renata', 'Alt-tekst: Portret van Renata' ) ); ?>">
-          <div><?php mirakel_html( 'careers_collegas_042', '<b>Renata</b><span>[25] jaar bij Mirakel</span>', 'Collega\'s · Renata[25] jaar bij Mirakel' ); ?></div>
-        </figcaption>
-        <blockquote><?php mirakel_text( 'careers_collegas_043', '“[Quote van de collega volgt. Kort, in eigen woorden, waarom ze bij Mirakel werkt.]”', 'Collega\'s · “[Quote van de collega volgt. Kort, in eigen wo…' ); ?></blockquote>
-      </figure>
-      <figure class="tegel quote">
-        <figcaption class="wie">
-          <img src="<?php echo esc_url( mirakel_image_url( 'careers_collegas_044', 'svg/careers/collega-f9c42.svg' ) ); ?>" alt="">
-          <div><?php mirakel_html( 'careers_collegas_045', '<b>[Naam collega]</b><span>[x] jaar bij Mirakel</span>', 'Collega\'s · [Naam collega][x] jaar bij Mirakel' ); ?></div>
-        </figcaption>
-        <blockquote><?php mirakel_text( 'careers_collegas_046', '“[Quote van de collega volgt. Kort, in eigen woorden, waarom ze bij Mirakel werkt.]”', 'Collega\'s · “[Quote van de collega volgt. Kort, in eigen wo…' ); ?></blockquote>
-      </figure>
-      <figure class="tegel quote">
-        <figcaption class="wie">
-          <img src="<?php echo esc_url( mirakel_image_url( 'careers_collegas_047', 'svg/careers/collega-f5f29.svg' ) ); ?>" alt="">
-          <div><?php mirakel_html( 'careers_collegas_048', '<b>[Naam collega]</b><span>[x] jaar bij Mirakel</span>', 'Collega\'s · [Naam collega][x] jaar bij Mirakel' ); ?></div>
-        </figcaption>
-        <blockquote><?php mirakel_text( 'careers_collegas_049', '“[Quote van de collega volgt. Kort, in eigen woorden, waarom ze bij Mirakel werkt.]”', 'Collega\'s · “[Quote van de collega volgt. Kort, in eigen wo…' ); ?></blockquote>
-      </figure>
-    </div>
+        <?php mirakel_review_cards_careers(); ?>
+      </div>
   </section>
 
   <section class="sec blok-sec solliciteren" id="solliciteren">

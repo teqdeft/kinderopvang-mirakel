@@ -117,7 +117,7 @@ defined( 'ABSPATH' ) || exit;
       <div class="faq">
         <h2><?php mirakel_text( 'daycare_kosten_089', 'Veelgestelde vragen', 'Kosten · Veelgestelde vragen' ); ?></h2>
         <div class="accordeon">
-<?php foreach ( mirakel_faq_rows( 'daycare_kosten_090_faq', array( array( 'vraag' => 'Hoe gaat het wennen op het kinderdagverblijf?', 'antwoord' => 'Samen maken we een wenschema dat past bij jullie situatie. We bouwen de opvang rustig op, zodat je kind stap voor stap vertrouwd raakt met de groep.' ), array( 'vraag' => 'Wat eet mijn kind bij Mirakel?', 'antwoord' => '[Antwoord volgt]' ), array( 'vraag' => 'Wat neem ik mee op de eerste dag?', 'antwoord' => '[Antwoord volgt]' ) ) ) as $i => $row ) : if ( 0 === $i ) : ?>
+<?php foreach ( mirakel_faq_rows( 'daycare_kosten_090_faq', array( array( 'vraag' => 'Hoe gaat het wennen op het kinderdagverblijf?', 'antwoord' => 'Samen maken we een wenschema dat past bij jullie situatie. We bouwen de opvang rustig op, zodat je kind stap voor stap vertrouwd raakt met de groep.' ), array( 'vraag' => 'Wat eet mijn kind bij Mirakel?', 'antwoord' => '' ), array( 'vraag' => 'Wat neem ik mee op de eerste dag?', 'antwoord' => '' ) ) ) as $i => $row ) : if ( 0 === $i ) : ?>
           <div class="vraag">
             <h3><button type="button" aria-expanded="true" aria-controls="<?php echo esc_attr( 'faq-' . ( $i + 1 ) ); ?>"><span class="q"><?php echo esc_html( $row['vraag'] ); ?></span><span class="teken" aria-hidden="true">–</span></button></h3>
             <div class="antwoord" id="<?php echo esc_attr( 'faq-' . ( $i + 1 ) ); ?>"><p><?php mirakel_faq_answer( $row['antwoord'] ); ?></p></div>

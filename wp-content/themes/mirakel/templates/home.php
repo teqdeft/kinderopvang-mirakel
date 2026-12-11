@@ -162,7 +162,7 @@ defined( 'ABSPATH' ) || exit;
           <div class="kop"><i></i><h3 id="popup-naam"><?php mirakel_text( 'home_locaties_111', 'Bovenkerkerweg, Amstelveen', 'Locaties · Bovenkerkerweg, Amstelveen' ); ?></h3></div>
           <div class="meta">
             <div><span data-k="kdv"><?php mirakel_text( 'home_locaties_112', 'KINDERDAGVERBLIJF', 'Locaties · KINDERDAGVERBLIJF' ); ?></span><span data-k="bso"><?php mirakel_text( 'home_locaties_113', 'BUITENSCHOOLSE OPVANG', 'Locaties · BUITENSCHOOLSE OPVANG' ); ?></span></div>
-            <div><span data-k="kdv"><?php mirakel_text( 'home_locaties_114', '[BESCHIKBAARHEID KDV]', 'Locaties · [BESCHIKBAARHEID KDV]' ); ?></span><span data-k="bso"><?php mirakel_text( 'home_locaties_115', '[BESCHIKBAARHEID BSO]', 'Locaties · [BESCHIKBAARHEID BSO]' ); ?></span></div>
+            <div><span data-k="kdv"><?php mirakel_text( 'home_locaties_114', '', 'Locaties · [BESCHIKBAARHEID KDV]' ); ?></span><span data-k="bso"><?php mirakel_text( 'home_locaties_115', '', 'Locaties · [BESCHIKBAARHEID BSO]' ); ?></span></div>
           </div>
           <a class="knop light m" href="<?php echo esc_url( mirakel_url( 'location' ) ); ?>"><span class="blok"><?php mirakel_text( 'home_locaties_116', 'Rondleiding op deze locatie', 'Locaties · Rondleiding op deze locatie' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
         </div>
@@ -194,7 +194,7 @@ defined( 'ABSPATH' ) || exit;
       <div class="glass" style="left:330px;top:640px;width:470px;">
         <div class="quote-by">
           <img src="<?php echo esc_url( mirakel_image_url( 'home_over_128', 'svg/home/bewijs-30d68.svg' ) ); ?>" alt="">
-          <div><?php mirakel_html( 'home_over_129', '<b class="bp-lang">[Naam collega] | [25] jaar bij Mirakel</b><span class="bp-lang">Pedagogisch medewerker, [locatie]</span><b class="bp-kort">[Naam], [25] jaar bij Mirakel</b>', 'Over · [Naam collega] | [25] jaar bij MirakelPedagogis…' ); ?></div>
+          <div><?php mirakel_html( 'home_over_129', '<b class="bp-lang">jaar bij Mirakel</b><span class="bp-lang">Pedagogisch medewerker</span><b class="bp-kort">jaar bij Mirakel</b>', 'Over · [Naam collega] | [25] jaar bij MirakelPedagogis…' ); ?></div>
         </div>
         <p class="quote-txt"><?php mirakel_text( 'home_over_130', '“Ik zie kinderen hier binnenkomen als baby en weer vertrekken als ze naar school gaan. Dat je dat mag meemaken, daarvoor doe je het.”', 'Over · “Ik zie kinderen hier binnenkomen als baby en w…' ); ?></p>
         

@@ -16,7 +16,7 @@ defined( 'ABSPATH' ) || exit;
         <div class="label l14"><img src="<?php echo esc_url( mirakel_asset( 'svg/about/hero-4b333.svg' ) ); ?>" alt="">Familiebedrijf sinds 1992</div>
         <h1><?php mirakel_html( 'about_over_005', 'Sinds 1992 <span>een familiebedrijf.</span>', 'Over · Sinds 1992 een familiebedrijf.' ); ?></h1>
         <p class="verhaal"><?php mirakel_text( 'about_over_006', 'Mirakel begon in 1992 in Amsterdam Buitenveldert, met Myra Quint aan het roer. Het was de eerste particuliere BSO van Nederland, toen nog NSO genoemd, en de eerste zonder subsidie. Inmiddels zijn we zeven locaties verder en werkt de tweede generatie mee.', 'Over · Mirakel begon in 1992 in Amsterdam Buitenvelder…' ); ?></p>
-        <p class="noot"><?php mirakel_text( 'about_over_007', '[Verhaal in eigen woorden van Mirakel, maximaal zes regels.]', 'Over · [Verhaal in eigen woorden van Mirakel, maximaal…' ); ?></p>
+        <p class="noot"><?php mirakel_text( 'about_over_007', '', 'Over · [Verhaal in eigen woorden van Mirakel, maximaal…' ); ?></p>
       </div>
       <div class="beeld"><span class="hz-mask hz-root"><?php if ( mirakel_field_value( 'about_over_foto', 0 ) ) : ?><img class="hz" data-no-zoom src="<?php echo esc_url( mirakel_image_url( 'about_over_foto', '' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'about_over_foto_alt', 'Speelruimte op een Mirakel-locatie met boekenkasten, een ballenbak en springdieren', 'Alt-tekst: Speelruimte op een Mirakel-locatie met boekenkasten, een ballenbak en springdieren' ) ); ?>" style="object-fit:cover"><?php else : ?><picture>
         <source media="(min-width:1232px) and (max-width:1679.98px)" srcset="<?php echo esc_url( mirakel_asset( 'img/about/hero-d0ba5.png' ) ); ?>">

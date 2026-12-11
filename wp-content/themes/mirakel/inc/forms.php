@@ -72,7 +72,7 @@ function mirakel_forms() {
 				"\n",
 				array(
 					'<h2>Rondleiding aanvragen</h2>',
-					'<p class="uitleg">Kies een moment dat jou past. We nemen binnen [x] werkdagen contact op.</p>',
+					'<p class="uitleg">Kies een moment dat jou past. We nemen contact op.</p>',
 					'<div class="veld">',
 					'  <div class="regel"><label for="f-locatie">Locatie</label></div>',
 					'  [text locatie id:f-locatie readonly]',

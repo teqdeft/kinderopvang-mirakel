@@ -27,7 +27,7 @@ defined( 'ABSPATH' ) || exit;
           <div class="feit" style="background:#baccf2;"><dt><?php mirakel_text( 'vacancy_vacature_010', 'Locatie', 'Vacature · Locatie' ); ?></dt><dd><?php mirakel_text( 'vacancy_vacature_011', 'Pinoké, Amsterdamse Bos', 'Vacature · Pinoké, Amsterdamse Bos' ); ?></dd></div>
           <div class="feit" style="background:#dce7d5;"><dt><?php mirakel_html( 'vacancy_vacature_012', '<span class="feit__breed">Beschikbaar</span><span class="feit__tablet">Beschikbaar</span>', 'Vacature · BeschikbaarBeschikbaar' ); ?></dt><dd><?php mirakel_text( 'vacancy_vacature_013', '1 tot 5 middagen', 'Vacature · 1 tot 5 middagen' ); ?></dd></div>
           <div class="feit" style="background:#f7bdb6;"><dt><?php mirakel_text( 'vacancy_vacature_014', 'Salaris per maand', 'Vacature · Salaris per maand' ); ?></dt><dd><?php mirakel_text( 'vacancy_vacature_015', '€ 2.681 tot € 3.684', 'Vacature · € 2.681 tot € 3.684' ); ?></dd></div>
-          <div class="feit" style="background:#dce6f5;"><dt><?php mirakel_text( 'vacancy_vacature_016', 'Reageren tot', 'Vacature · Reageren tot' ); ?></dt><dd><?php mirakel_text( 'vacancy_vacature_017', '[datum]', 'Vacature · [datum]' ); ?></dd></div>
+          <div class="feit" style="background:#dce6f5;"><dt><?php mirakel_text( 'vacancy_vacature_016', 'Reageren tot', 'Vacature · Reageren tot' ); ?></dt><dd><?php mirakel_text( 'vacancy_vacature_017', '', 'Vacature · [datum]' ); ?></dd></div>
         </dl>
         <p class="check"><?php mirakel_text( 'vacancy_vacature_018', 'Twijfel je over je diploma? We doen een gratis diplomacheck.', 'Vacature · Twijfel je over je diploma? We doen een gratis …' ); ?></p>
       </div>

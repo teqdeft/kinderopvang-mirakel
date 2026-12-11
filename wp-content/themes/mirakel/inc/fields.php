@@ -56,9 +56,19 @@ function mirakel_text( $key, $default, $label = '' ) {
 	echo esc_html( (string) mirakel_field_value( $key, $default ) );
 }
 
-/** Text with simple markup (strong, em, br, span, links). Prints through wp_kses_post. */
+/**
+ * Text with simple markup (strong, em, br, span, links). Prints through wp_kses_post.
+ * A link to "#privacy" goes to the privacy page (Settings > Privacy), e.g. the footer's "Privacy en cookies".
+ */
 function mirakel_html( $key, $default, $label = '' ) {
-	echo wp_kses_post( (string) mirakel_field_value( $key, $default ) );
+	$html = (string) mirakel_field_value( $key, $default );
+	if ( false !== strpos( $html, 'href="#privacy"' ) ) {
+		$privacy = get_privacy_policy_url();
+		if ( $privacy ) {
+			$html = str_replace( 'href="#privacy"', 'href="' . esc_url( $privacy ) . '"', $html );
+		}
+	}
+	echo wp_kses_post( $html );
 }
 
 /** A value without printing (alt texts, attributes). Escape it where you print it. */

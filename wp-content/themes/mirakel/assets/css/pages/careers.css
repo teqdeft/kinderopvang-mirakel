@@ -404,3 +404,11 @@
   .sec.blok-sec.solliciteren{height:auto!important;padding-bottom:2px;}
   .sec.bbl{height:auto!important;padding-bottom:3px;}
 }
+
+/* "Collega's aan het woord": the cards are reviews (post type, inc/reviews.php), so there can be more or fewer
+   than the design's three. The section grows with them; the space below the cards stays as in the design. */
+.sec.blok-sec.collega{height:auto!important;padding-bottom:0;}
+@media (min-width:1232px) and (max-width:1679.98px){ .sec.blok-sec.collega{padding-bottom:1px;} }
+@media (min-width:896px) and (max-width:1231.98px){ .sec.blok-sec.collega{padding-bottom:3px;} }
+@media (min-width:579px) and (max-width:895.98px){ .sec.blok-sec.collega{padding-bottom:2px;} }
+@media (max-width:578.98px){ .sec.blok-sec.collega{padding-bottom:5px;} }
