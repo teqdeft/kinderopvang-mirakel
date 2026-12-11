@@ -45,7 +45,7 @@ defined( 'ABSPATH' ) || exit;
         <?php mirakel_nav_menu(); ?>
         <div class="actions">
           <a class="knop m light ext" href="https://www.aanmeldenkinderopvang.nl/2.0/index.php?id=cb9444b57e82f7da9e6971ba020a1d8e" target="_blank" rel="noopener"><span class="blok"><?php mirakel_text( 'site_header_028', 'Inschrijven', 'Header · Inschrijven' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
-          <a class="knop m dark" href="<?php echo esc_url( mirakel_tour_url() ); ?>"><span class="blok"><?php mirakel_text( 'site_header_029', 'Rondleiding', 'Header · Rondleiding' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
+          <a class="knop m dark" href="<?php echo esc_url( mirakel_url( 'location', 'tour' ) ); ?>"><span class="blok"><?php mirakel_text( 'site_header_029', 'Rondleiding', 'Header · Rondleiding' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
         </div>
       </div>
     </header>

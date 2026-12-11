@@ -536,3 +536,7 @@ html.menu-open,html.menu-open body{overflow:hidden;}
 .wpcf7 .mirakel-cf7 .wpcf7-response-output{display:none;margin:4px 0 0;padding:0;border:0;font:500 15px/1.4 var(--sans);color:#c62832;}
 .wpcf7 .mirakel-cf7.failed .wpcf7-response-output,.wpcf7 .mirakel-cf7.spam .wpcf7-response-output,.wpcf7 .mirakel-cf7.aborted .wpcf7-response-output{display:block;}
 .mirakel-cf7.submitting button[type="submit"]{opacity:.6;pointer-events:none;}
+
+/* Footer logo: a link to the homepage. */
+.logo-wit{text-decoration:none;border-radius:6px;}
+.logo-wit:focus-visible{outline:2px solid #fff;outline-offset:6px;}
