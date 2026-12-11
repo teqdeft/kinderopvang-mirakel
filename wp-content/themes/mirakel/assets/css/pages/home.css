@@ -668,69 +668,69 @@
   .hero>.gloed:nth-child(2)>div{inset:-30% -28.13%!important;}
   .hero>.gloed:nth-child(3){left:160px!important;top:620px!important;width:320px!important;height:280px!important;}
   .hero>.gloed:nth-child(3)>div{inset:-32.14% -28.13%!important;}
-  .hero h1{left:30px;top:132px;width:330px;font-size:47px;letter-spacing:-.94px;}
+  .hero h1{left:30px;top:132px;width:330px;font-size:43px;letter-spacing:-.94px;}
   .hero .intro{left:20px;top:272px;width:350px;gap:12px;}
   .hero .intro .merkstreep span{width:18px;}
-  .hero .intro h2{font-size:16px;}
-  .hero .intro p{font-size:15px;}
+  .hero .intro h2{font-size:15px;}
+  .hero .intro p{font-size:14px;}
   .hero .cta{left:50%;top:470.8px;transform:translateX(-50%);}
   /* cards: the dev build's swipe carousel, bleeding to the screen edges (gutter 20) */
   /* 40px extra top room (and 40px higher) so the raised cards 2 and 4 aren't clipped by the scroller */
   .hero .cards{--cvw:3.9px;left:0;top:529.6px;width:390px;display:flex;gap:14px;padding:56px 20px 48px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none;}
   .hero .cards::-webkit-scrollbar{display:none;}
   .hero .card{flex:0 0 62%;scroll-snap-align:start;border-radius:24px;}
-  .card.fact .lbl p{font-size:14px;}
+  .card.fact .lbl p{font-size:13px;}
 
   /* ---------- Snelknoppen (41:9792): stacked panel / photo ---------- */
   .snel{height:1493px;padding:56px 20px 0;}
   .snel .cols{flex-direction:column;width:350px;border-radius:28px;}
   .snel .col{flex:none;}
   .snel .panel{height:auto;padding:32px 24px 28px;gap:14px;}
-  .snel .panel h2{font-size:30px;letter-spacing:-.45px;}
-  .snel .panel p{width:302px;font-size:15px;line-height:1.55;}
+  .snel .panel h2{font-size:27.5px;letter-spacing:-.45px;}
+  .snel .panel p{width:302px;font-size:14px;line-height:1.55;}
   .snel .pills{gap:8px;}
-  .snel .pill{gap:8px;padding:11px 13px 11px 16px;font-size:14px;}
+  .snel .pill{gap:8px;padding:11px 13px 11px 16px;font-size:13px;}
   .snel .pill img{width:16px;height:16px;}
   .snel .col .photo{height:190px;}
 
   /* ---------- Opvangsoorten (41:9837): photo above text ---------- */
   .opvang{height:1280px;padding:80px 20px 0;gap:44px;}
   /* Figma box is 350; Source Serif 4 runs a little wider, so allow room for "From first steps to" */
-  .opvang h2.kop{width:368px;font-size:42px;line-height:1.02;letter-spacing:-.63px;}
+  .opvang h2.kop{width:368px;font-size:38.5px;line-height:1.02;letter-spacing:-.63px;}
   .opvang .row{flex-direction:column;align-items:flex-start;gap:32px;}
   .opvang .row.rev{flex-direction:column-reverse;}
   .opvang .row .foto{width:350px;height:250px;border-radius:20px;}
   .opvang .row .tekst{gap:14px;width:100%;}
-  .opvang .label{gap:8px;font-size:14px;line-height:normal;}
+  .opvang .label{gap:8px;font-size:13px;line-height:normal;}
   .opvang .label img{width:8px;height:18px;margin-top:1.5px;}
-  .opvang .row .tekst h3{font-size:28px;letter-spacing:-.28px;}
-  .opvang .twee{font-size:15px;line-height:1.6;}
+  .opvang .row .tekst h3{font-size:26px;letter-spacing:-.28px;}
+  .opvang .twee{font-size:14px;line-height:1.6;}
   .opvang .twee p{width:350px;}
   .opvang .row .tekst .knop{margin-top:4px;height:48px;}
-  .opvang .row .tekst .knop .blok{font-size:15px;}
+  .opvang .row .tekst .knop .blok{font-size:14px;}
   .opvang .row .tekst .knop .snede-pijl{width:54px;}
 
   /* ---------- Locaties (41:9861): heading, filters, pin-only map, list ---------- */
   .locaties{height:auto;padding:80px 20px 0;} /* grows with the wrapped filter row */
   .locaties .box{height:auto;flex-direction:column;gap:18px;padding:32px 20px 24px;border-radius:24px;}
   .loc-lijst{display:contents;}
-  .loc-lijst .label{order:1;gap:8px;font-size:14px;line-height:normal;}
+  .loc-lijst .label{order:1;gap:8px;font-size:13px;line-height:normal;}
   .loc-lijst .label img{width:8px;height:18px;margin-top:1.5px;}
-  .loc-lijst h2{order:2;margin-top:0;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
+  .loc-lijst h2{order:2;margin-top:0;font-size:37px;line-height:1.02;letter-spacing:-.6px;}
   /* Four filters: on a phone they wrap onto a second row, so none is hidden behind the edge. */
   .filters{order:3;flex:none;margin-top:0;gap:6px;flex-wrap:wrap;}
   .filters::-webkit-scrollbar{display:none;}
-  .filter{flex:none;padding:9px 14px;font-size:14px;line-height:normal;}
+  .filter{flex:none;padding:9px 14px;font-size:13px;line-height:normal;}
   .loc-kaart{order:4;flex:none;height:300px;border-radius:18px;}
   .locs{order:5;margin-top:0;}
   .loc-row{gap:12px;padding:13px 0;border-radius:0;}
   .loc-row:hover,.loc-row[aria-current="true"]{background:none;}
   .ico{display:none;}
-  .num{width:auto;font-size:14px;line-height:normal;}
-  .naam b{font-size:18px;line-height:normal;}
-  .naam small{font-size:14px;line-height:normal;}
+  .num{width:auto;font-size:13px;line-height:normal;}
+  .naam b{font-size:16.5px;line-height:normal;}
+  .naam small{font-size:13px;line-height:normal;}
   .badges{gap:12px;}
-  .badge{padding:2px 8px;font-size:14px;line-height:normal;}
+  .badge{padding:2px 8px;font-size:13px;line-height:normal;}
   /* the 390 frame uses its own simplified map drawing (assets/home/loc-06b76.svg), without place names or popup */
   .loc-kaart .illu:not(.lijn){width:320px;height:300px;background:url(../../svg/home/loc-06b76.svg) 0 0/100% 100% no-repeat;}
   .loc-kaart .illu:not(.lijn) img{visibility:hidden;}
@@ -750,57 +750,66 @@
   .bewijs .inner>.gloed{display:none;}
   .bewijs .inner>img,.bewijs .inner>.hz-mask{left:40px!important;top:334.4px!important;width:270px!important;height:380px!important;}
   .bewijs .tekst{left:0;top:0;width:350px;gap:16px;}
-  .bewijs .label{gap:8px;font-size:14px;line-height:normal;}
+  .bewijs .label{gap:8px;font-size:13px;line-height:normal;}
   .bewijs .label img{width:8px;height:18px;margin-top:1.5px;}
-  .bewijs .tekst h2{width:350px;font-size:40px;line-height:1.02;letter-spacing:-.6px;}
-  .bewijs .tekst p{width:350px;font-size:15px;line-height:1.6;}
+  .bewijs .tekst h2{width:350px;font-size:37px;line-height:1.02;letter-spacing:-.6px;}
+  .bewijs .tekst p{width:350px;font-size:14px;line-height:1.6;}
   .bewijs .tekst .knop{height:48px;}
-  .bewijs .tekst .knop .blok{font-size:15px;}
+  .bewijs .tekst .knop .blok{font-size:14px;}
   .bewijs .tekst .knop .snede-pijl{width:54px;}
   .glass{gap:10px;padding:18px;border-radius:18px;box-shadow:0 12px 30px 0 rgba(19,35,122,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);}
   .glass .pilltag{display:none;}
   /* Figma clips this card's contents (the stats run wider than 170) */
   .bewijs .tekst+.glass{left:180px!important;top:294.4px!important;width:170px!important;overflow:hidden;}
-  .glass .jaar{font-size:48px;letter-spacing:-.96px;}
+  .glass .jaar{font-size:44px;letter-spacing:-.96px;}
   .stats{gap:16px;}
-  .stats b{font-size:18px;line-height:normal;}
+  .stats b{font-size:16.5px;line-height:normal;}
   .stats span{line-height:normal;}
   .bewijs .tekst+.glass+.glass{left:0!important;top:624.4px!important;width:300px!important;}
   .quote-by{gap:10px;}
   .quote-by img{width:36px;height:36px;}
-  .quote-by b{font-size:14px;line-height:normal;white-space:nowrap;}
-  .quote-txt{width:264px;font-size:17px;}
-  .placeholder{font-size:14px;line-height:normal;letter-spacing:.84px;}
+  .quote-by b{font-size:13px;line-height:normal;white-space:nowrap;}
+  .quote-txt{width:264px;font-size:15.5px;}
+  .placeholder{font-size:13px;line-height:normal;letter-spacing:.84px;}
   .bewijs .tekst+.glass+.glass+.glass{left:100px!important;top:841.4px!important;width:250px!important;}
-  .glass h3{font-size:16px;line-height:normal;}
-  .vandaag{gap:10px;font-size:14px;line-height:normal;}
+  .glass h3{font-size:15px;line-height:normal;}
+  .vandaag{gap:10px;font-size:13px;line-height:normal;}
   .vandaag img{width:10px;height:20px;margin-top:.5px;}
-  .meer{font-size:14px;line-height:normal;}
+  .meer{font-size:13px;line-height:normal;}
 
   /* ---------- Werken bij (41:10011): stacked, photo at the bottom ---------- */
   .werk{height:774px;padding:80px 20px 0;}
   .werk .box{height:auto;flex-direction:column;align-items:flex-start;gap:16px;padding:32px 24px 16px;border-radius:28px;}
   .werk .tekst{flex:none;width:100%;gap:16px;}
-  .werk .label{gap:8px;font-size:14px;line-height:normal;}
+  .werk .label{gap:8px;font-size:13px;line-height:normal;}
   .werk .label img{width:8px;height:18px;margin-top:1.5px;}
-  .werk h2{font-size:34px;line-height:1.06;letter-spacing:-.51px;}
-  .werk p{width:302px;font-size:15px;line-height:1.6;}
+  .werk h2{font-size:31.5px;line-height:1.06;letter-spacing:-.51px;}
+  .werk p{width:302px;font-size:14px;line-height:1.6;}
   .werk .acties{flex-direction:column;align-items:flex-start;gap:16px;}
   .werk .acties .knop{height:48px;}
-  .werk .acties .knop .blok{font-size:15px;}
+  .werk .acties .knop .blok{font-size:14px;}
   .werk .acties .knop .snede-pijl{width:54px;}
-  .werk .acties a.open{font-size:15px;line-height:normal;}
+  .werk .acties a.open{font-size:14px;line-height:normal;}
   .werk .foto{width:318px;height:250px;margin-top:20px;background:url(../../img/home/werk-9a575.png) 0 16.43px/318px 233.56px no-repeat;}
   .werk .foto>img,.werk .foto>.hz-mask{opacity:0;}
 
   /* ---------- Instagram (41:10024): 2x2 posts, Instagram link below ---------- */
   .insta{height:675px;padding:80px 20px 0;gap:20px;}
   .insta .kop{display:contents;}
-  .insta h2{width:365px;font-size:40px;letter-spacing:-.6px;}
-  .insta .volg{order:2;font-size:15px;}
+  .insta h2{width:365px;font-size:37px;letter-spacing:-.6px;}
+  .insta .volg{order:2;font-size:14px;}
   .posts{flex-wrap:wrap;gap:16px 12px;}
   .post{flex:none;width:169px;gap:8px;}
   .post .beeld{height:169px;border-radius:18px;}
   .post .beeld .dot{left:12px;bottom:12px;width:10px;height:10px;}
-  .post p{width:auto;font-size:14px;line-height:1.45;}
+  .post p{width:auto;font-size:13px;line-height:1.45;}
+}
+
+/* Phone: text is a size smaller than the Figma phone design, so sections follow their content
+   instead of the fixed design height; the bottom gap is the one the design had. */
+@media (max-width:578.98px){
+  .sec.snel{height:auto!important;padding-bottom:3px;}
+  .sec.opvang{height:auto!important;padding-bottom:31px;}
+  .sec.werk{height:auto!important;padding-bottom:2px;}
+  .sec.insta{height:auto!important;padding-bottom:2px;}
 }

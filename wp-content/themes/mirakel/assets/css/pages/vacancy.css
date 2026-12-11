@@ -383,7 +383,7 @@
 
 /* ===================================================================== BP390 */
 @media (max-width:578.98px){
-  .label{font-size:14px;line-height:20px;}
+  .label{font-size:13px;line-height:20px;}
   .label img{height:21px;margin:-.7px 0;}
 
   /* Hero: text on top, fact cards stacked below */
@@ -393,28 +393,28 @@
   .hero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
   .hero .inhoud{flex-direction:column;gap:24px;padding:24px 20px 0;}
   .hero .tekst{flex:none;width:100%;gap:13px;}
-  .kruimel{font-size:14px;line-height:22px;}
-  .hero h1{font-size:40px;line-height:40px;letter-spacing:-1.2px;width:auto;white-space:normal;}
+  .kruimel{font-size:13px;line-height:22px;}
+  .hero h1{font-size:37px;line-height:40px;letter-spacing:-1.2px;width:auto;white-space:normal;}
   .hero h1 br{display:none;}
-  .hero .intro{font-size:16px;line-height:26px;width:auto;}
+  .hero .intro{font-size:15px;line-height:26px;width:auto;}
   .hero .knoppen{gap:12px;}
   .hero .knoppen .knop{height:48px;}
-  .hero .knoppen .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .blok{font-size:14px;}
   .hero .knoppen .knop .snede-pijl{width:54px;}
   .hero .beeld{width:100%;gap:9.6px;}
   .feiten{gap:8px;}
   .feit{width:350px;padding:18px;border-radius:20px;gap:4px;}
-  .feit dt{font-size:14px;line-height:20px;}
-  .feit dd{font-size:17px;line-height:21px;}
-  .hero .check{font-size:14px;line-height:21px;}
+  .feit dt{font-size:13px;line-height:20px;}
+  .feit dd{font-size:15.5px;line-height:21px;}
+  .hero .check{font-size:13px;line-height:21px;}
 
   /* Over de functie: stacked cards */
   .functie{height:1528px;padding:72px 20px 0;}
   .functie .kolommen{flex-direction:column;gap:10px;}
   .lijstkaart{width:350px;padding:22px;gap:8px;border-radius:20px;}
-  .lijstkaart h2{font-size:22px;line-height:25px;letter-spacing:-.44px;}
+  .lijstkaart h2{font-size:20px;line-height:25px;letter-spacing:-.44px;}
   .punten{gap:5px;}
-  .punten li{font-size:16px;line-height:25px;}
+  .punten li{font-size:15px;line-height:25px;}
   .punten li img{width:8px;height:27.9px;margin:-1.55px 0;}
 
   /* Team en contact: photo above the contact card */
@@ -424,10 +424,10 @@
   .team .golf--768{display:block;flex:none;width:350px;height:260px;}
   .team .golf--768 img,.team .golf--768 .hz-mask{width:350px!important;height:260px!important;margin:0;}
   .contactkaart{width:350px;padding:26px;gap:8px;border-radius:20px;}
-  .wie h3{font-size:18px;}
-  .wie p{font-size:14px;}
-  .contactkaart .regel{font-size:16px;line-height:26px;}
-  .contactkaart .klein{font-size:14px;line-height:22px;}
+  .wie h3{font-size:16.5px;}
+  .wie p{font-size:13px;}
+  .contactkaart .regel{font-size:15px;line-height:26px;}
+  .contactkaart .klein{font-size:13px;line-height:22px;}
 
   /* Sollicitatieformulier: stacked, full-width send button; confirmation hugs its content */
   .sollicitatie{min-height:1511px;padding:72px 20px 0;}
@@ -436,30 +436,39 @@
   .formvak{flex:none;width:100%;align-self:stretch!important;}
   .formkaart{padding:26px;gap:10px;border-radius:20px;}
   .bevestiging{padding:26px;gap:10px;border-radius:20px;}
-  .formkaart h2,.bevestiging h2{font-size:26px;letter-spacing:-.78px;}
-  .bevestiging p{font-size:16px;}
-  .veld>label,.veld>.veldlabel{font-size:14px;line-height:20px;}
+  .formkaart h2,.bevestiging h2{font-size:24px;letter-spacing:-.78px;}
+  .bevestiging p{font-size:15px;}
+  .veld>label,.veld>.veldlabel{font-size:13px;line-height:20px;}
   .veldrij{flex-direction:column;gap:10px;}
-  .invoer,.drop{font-size:14px;}
+  .invoer,.drop{font-size:13px;}
   .invoer.invoer--vast{padding:7.2px 18px;}
-  .akkoord{font-size:14px;line-height:20px;}
+  .akkoord{font-size:13px;line-height:20px;}
   .knoprij .knop{width:100%;height:48px;}
-  .knoprij .knop .blok{flex:1 0 0;justify-content:center;font-size:15px;}
+  .knoprij .knop .blok{flex:1 0 0;justify-content:center;font-size:14px;}
   .knoprij .knop .snede-pijl{width:54px;}
   .stappen{width:100%;padding:26px 24px;gap:20px;border-radius:20px;}
-  .stappen h2{font-size:18px;line-height:1.15;letter-spacing:-.36px;}
+  .stappen h2{font-size:16.5px;line-height:1.15;letter-spacing:-.36px;}
   .stap{gap:14px;}
   .stap .tekst{gap:2px;padding:2px 0 18px;}
-  .stap .wanneer{font-size:14px;}
-  .stap h3{font-size:18px;line-height:1.15;letter-spacing:-.36px;}
-  .stap p{font-size:15px;}
+  .stap .wanneer{font-size:13px;}
+  .stap h3{font-size:16.5px;line-height:1.15;letter-spacing:-.36px;}
+  .stap p{font-size:14px;}
 
   /* Andere vacatures: stacked cards */
   .andere{height:766px;padding:72px 20px;gap:24px;}
-  .andere h2{font-size:32px;letter-spacing:-.96px;}
+  .andere h2{font-size:29.5px;letter-spacing:-.96px;}
   .vacatures{width:350px;flex-direction:column;gap:10px;}
   .vacature{width:350px;padding:22px;gap:8px;border-radius:20px;}
-  .vacature h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
-  .tag{font-size:14px;}
-  .linkpijl{font-size:15px;}
+  .vacature h3{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
+  .tag{font-size:13px;}
+  .linkpijl{font-size:14px;}
+}
+
+/* Phone: text is a size smaller than the Figma phone design, so sections follow their content
+   instead of the fixed design height; the bottom gap is the one the design had. */
+@media (max-width:578.98px){
+  .sec.functie{height:auto!important;padding-bottom:0px;}
+  .sec.team{height:auto!important;padding-bottom:0px;}
+  .sec.sollicitatie{height:auto!important;min-height:0;padding-bottom:5px;}
+  .sec.andere{height:auto!important;padding-bottom:79px;}
 }

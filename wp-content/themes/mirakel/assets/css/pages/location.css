@@ -428,14 +428,14 @@
    ===================================================================== */
 @media (max-width:578.98px){
   /* Shared bits */
-  .loc .label{font-size:14px;}
+  .loc .label{font-size:13px;}
   .loc .label img{height:19.6px;object-fit:cover;}
-  .kop60{font-size:32px;letter-spacing:-.96px;}
-  .tag{font-size:14px;}
+  .kop60{font-size:29.5px;letter-spacing:-.96px;}
+  .tag{font-size:13px;}
   .kaart{border-radius:20px;}
   .kaart .tekst{padding:22px;gap:7px;}
-  .kaart h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
-  .kaart .tekst>p{font-size:15px;}
+  .kaart h3{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
+  .kaart .tekst>p{font-size:14px;}
 
   /* Hero: one column; order text, availability, button, photo, contact card, gallery */
   /* Height follows the content (the intro text differs per location); bottom gap as in the Bovenkerkerweg design. */
@@ -444,20 +444,20 @@
   .lhero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
   .lhero .inhoud{flex-direction:column;align-items:flex-start;gap:13px;}
   .lhero .tekst,.beeld{display:contents;}
-  .kruimel{order:1;font-size:14px;}
+  .kruimel{order:1;font-size:13px;}
   .lhero .tags{order:2;}
-  .lhero h1{order:3;font-size:40px;letter-spacing:-1.2px;}
+  .lhero h1{order:3;font-size:37px;letter-spacing:-1.2px;}
   .beschikbaar{order:4;border-radius:14px;padding:18px;}
-  .beschikbaar h2,.beschikbaar p{font-size:14px;}
+  .beschikbaar h2,.beschikbaar p{font-size:13px;}
   .lhero .tekst>.knop{order:5;height:48px;}
-  .lhero .tekst>.knop .blok{font-size:15px;}
+  .lhero .tekst>.knop .blok{font-size:14px;}
   .lhero .tekst>.knop .snede-pijl{width:54px;}
   .beeld .groot{order:6;width:100%;height:186px;border-radius:24px;margin-top:11px;}
   .contact-blok{order:7;background:#fff;border-radius:20px;padding:22px;gap:6px;margin-top:-3.4px;}
-  .contact-kop{display:block;font:600 17px/1.3 var(--display);color:var(--navy);}
-  .contact-blok .adres{font-size:16px;}
+  .contact-kop{display:block;font:600 15.5px/1.3 var(--display);color:var(--navy);}
+  .contact-blok .adres{font-size:15px;}
   .punten{gap:5px;}
-  .punten li{gap:8px;font-size:16px;}
+  .punten li{gap:8px;font-size:15px;}
   .punten li img{width:6px;height:24px;object-fit:contain;}
   .galerij{order:8;width:100%;gap:10px;margin-top:-3.4px;}
   .galerij img{height:90px;border-radius:16px;}
@@ -470,8 +470,8 @@
   .ankers{width:350px;flex-direction:column;gap:16px;}
   .ankers .kaart{width:350px;}
   .ankers .kaart>img{height:200px;}
-  .chips2 li{font-size:14px;}
-  .noot{font-size:14px;}
+  .chips2 li{font-size:13px;}
+  .noot{font-size:13px;}
 
   /* Team: photo above the quotes */
   .team{height:1004px;}
@@ -479,18 +479,18 @@
   .leiding .boog{width:260px;height:330px;}
   .leiding .hz-mask{width:260px!important;height:330px!important;}
   .quotes{width:100%;gap:24px;}
-  .quotes blockquote{font-size:20px;letter-spacing:-.36px;}
-  .quotes figcaption b{font-size:18px;}
-  .quotes figcaption span{font-size:14px;}
-  .quotes .assistent{font-size:15px;}
+  .quotes blockquote{font-size:18.5px;letter-spacing:-.36px;}
+  .quotes figcaption b{font-size:16.5px;}
+  .quotes figcaption span{font-size:13px;}
+  .quotes .assistent{font-size:14px;}
 
   /* Praktisch: stacked cards */
   .praktisch{height:984px;}
   .info{width:350px;flex-direction:column;gap:10px;}
   .info .kaart{width:350px;padding:22px;gap:8px;border-radius:20px;}
-  .info h3{font-size:19px;letter-spacing:-.38px;}
+  .info h3{font-size:17.5px;letter-spacing:-.38px;}
   .info ul{gap:5px;}
-  .info li{font-size:16px;}
+  .info li{font-size:15px;}
   .info li img{height:24.8px;object-fit:cover;}
 
   /* Kaart en rondleiding: map above the form, full-width submit */
@@ -499,23 +499,33 @@
   .route .links{flex:none;width:100%;gap:9.6px;}
   .plattegrond{height:280px;border-radius:20px;background:repeating-linear-gradient(90deg,transparent 0 41.75px,rgba(255,255,255,.05) 41.75px 43.75px) 2px 0/306.25px 100% no-repeat var(--navy-deep);}
   .plattegrond .lijn{display:none;}
-  .plattegrond b{font-size:17.6px;}
-  .plattegrond span{font-size:14px;}
+  .plattegrond b{font-size:16px;}
+  .plattegrond span{font-size:13px;}
   .aanvraag{width:100%;padding:26.4px;border-radius:20px;min-height:663.8px;}
   .aanvraag form{gap:10px;}
-  .aanvraag h2{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
-  .aanvraag .uitleg{font-size:15px;}
+  .aanvraag h2{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
+  .aanvraag .uitleg{font-size:14px;}
   .veld .regel{height:auto;min-height:19.6px;flex-wrap:wrap;row-gap:2px;} /* long error messages wrap under the label instead of overlapping the input */
-  .veld label{font-size:14px;}
-  .veld input{font-size:14px;}
+  .veld label{font-size:13px;}
+  .veld input{font-size:13px;}
   .knoprij .knop{width:100%;height:48px;}
-  .knoprij .knop .blok{flex:1;justify-content:center;font-size:15px;}
+  .knoprij .knop .blok{flex:1;justify-content:center;font-size:14px;}
   .knoprij .knop .snede-pijl{width:54px;}
-  .gelukt p{font-size:15px;}
+  .gelukt p{font-size:14px;}
 
   /* Andere locaties: stacked cards */
   .andere{height:1296px;padding-bottom:20px;}
   .andere .rij{width:350px;flex-direction:column;gap:10px;}
   .andere .kaart{width:350px;height:350px;}
   .andere .kaart>img{height:160px;}
+}
+
+/* Phone: text is a size smaller than the Figma phone design, so sections follow their content
+   instead of the fixed design height; the bottom gap is the one the design had. */
+@media (max-width:578.98px){
+  .sec.ritme.opvang-loc{height:auto!important;padding-bottom:4px;}
+  .sec.ritme.team{height:auto!important;padding-bottom:2px;}
+  .sec.ritme.praktisch{height:auto!important;padding-bottom:6px;}
+  .sec.route{height:auto!important;min-height:0;padding-bottom:3px;}
+  .sec.ritme.andere{height:auto!important;padding-bottom:22px;}
 }

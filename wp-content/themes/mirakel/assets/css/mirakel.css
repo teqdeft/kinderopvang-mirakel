@@ -66,6 +66,9 @@ button.knop{border:0;padding:0;background:none;font:inherit;}
 .knop .blok{position:relative;display:flex;align-items:center;padding:0 22px 0 24px;border-radius:7px 0 0 7px;font:600 16px/1 var(--sans);white-space:nowrap;transition:background-color .25s var(--ease);}
 /* Phone canvas: a button is never wider than its column (e.g. a long label): the label wraps onto two lines. */
 @media (max-width:578.98px){
+  /* Smaller logo on phones (was 110px wide). */
+  html:root{--logo-w:92px;--logo-h:30.09px;--logo-s:.58081;}
+  .knop .blok,.knop.m .blok{font-size:14px;}
   .knop{width:max-content;max-width:100%;}
   .knop .blok{flex:0 1 auto;min-width:0;white-space:normal;line-height:1.15;}
 }
@@ -479,7 +482,7 @@ html.menu-open,html.menu-open body{overflow:hidden;}
 @media (max-width:578.98px){
   .header{padding:4px 20px;}
   .mnav{--mnav-pad:19px 20px 32px;}
-  .mnav__big{font-size:26px;letter-spacing:-.52px;}
+  .mnav__big{font-size:24px;letter-spacing:-.52px;}
 
   .kom{height:808px;padding:80px 20px 0;}
   .kom .vlak{width:350px;height:728px;border-radius:28px;background:url(../svg/shared/kom-pattern-390.svg) 0 0/350px 728px no-repeat;}
@@ -490,7 +493,7 @@ html.menu-open,html.menu-open body{overflow:hidden;}
   .kom .intro{width:100%;}
   .kom .kaarten{flex-direction:column;gap:14px;}
   .kaart-wit{width:306px;padding:22px;border-radius:20px;}
-  .kaart-wit h3{font-size:20px;line-height:normal;}
+  .kaart-wit h3{font-size:18.5px;line-height:normal;}
 
   /* Footer: statement, sticker, 2x2 link columns, social pills, centred bottom line */
   .footer{height:1132px;padding-top:80px;--fa-x:-241.7px;--fa-y:39px;}
@@ -501,19 +504,19 @@ html.menu-open,html.menu-open body{overflow:hidden;}
   .footer .vlak>.gloed:nth-child(2),.footer .vlak>.gloed:nth-child(3),.footer .diag,.footer .menu-blok,.footer .contact,.footer .logo-wit{display:none;}
   /* Figma box is 330 wide; Source Serif 4 sets ~3% wider than Figma's Source Serif Pro, so 354 keeps Figma's line breaks */
   .footer .afsluiter{left:18px;top:48px;width:354px;gap:20px;}
-  .footer .afsluiter h2{font-size:30px;line-height:1.02;letter-spacing:0;white-space:normal;}
+  .footer .afsluiter h2{font-size:27.5px;line-height:1.02;letter-spacing:0;white-space:normal;}
   .footer .afsluiter h2 br:first-of-type{display:none;}
   .footer .acties{flex-direction:column;align-items:center;gap:20px;}
   .footer .knop.ghost .blok{--line:rgba(255,255,255,.4);--bw:1px;}
   .sticker{left:68px;top:304px;scale:.6;}
   .footer .kolommen{display:flex;flex-wrap:wrap;gap:28px 16px;position:absolute;left:24px;top:506px;width:342px;}
-  .footer .kolom{display:flex;flex-direction:column;gap:8px;align-items:flex-start;width:162px;padding-left:12px;border-left:1px solid rgba(255,255,255,.18);font:400 14px/1.5 var(--sans);color:#fff;}
+  .footer .kolom{display:flex;flex-direction:column;gap:8px;align-items:flex-start;width:162px;padding-left:12px;border-left:1px solid rgba(255,255,255,.18);font:400 13px/1.5 var(--sans);color:#fff;}
   .footer .kolom__kop{font-weight:500;color:#9faad8;letter-spacing:1.12px;text-transform:uppercase;white-space:nowrap;}
   .footer .kolom a,.footer .kolom span{width:150px;}
   .footer .kolom a{transition:color .2s;}
   .footer .kolom a:hover{color:var(--yellow);}
   .footer .socials{display:flex;justify-content:center;gap:8px;position:absolute;left:0;right:0;top:869px;}
-  .footer .socials a{padding:8px 14px;border:1px solid rgba(255,255,255,.35);border-radius:999px;font:500 14px/1.5 var(--sans);color:#fff;white-space:nowrap;transition:background .2s,color .2s,border-color .2s;}
+  .footer .socials a{padding:8px 14px;border:1px solid rgba(255,255,255,.35);border-radius:999px;font:500 13px/1.5 var(--sans);color:#fff;white-space:nowrap;transition:background .2s,color .2s,border-color .2s;}
   .footer .socials a:hover{background:var(--yellow);border-color:var(--yellow);color:var(--navy);}
   .footer .copy{left:0;right:0;top:980px;text-align:center;white-space:normal;letter-spacing:.72px;}
   .footer .copy a::before{content:"· ";}

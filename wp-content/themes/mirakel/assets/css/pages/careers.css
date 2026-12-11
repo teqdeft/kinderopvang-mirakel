@@ -328,17 +328,17 @@
    BP390 – Figma 41:11231 (frame 6409)
    ====================================================================== */
 @media (max-width:578.98px){
-  .label{font-size:14px;}
+  .label{font-size:13px;}
   .label img{height:19.6px;}
 
   .blok-sec{padding:72px 20px 0;gap:24px;}
-  .blok-sec h2.kop{font-size:32px;letter-spacing:-.96px;}
+  .blok-sec h2.kop{font-size:29.5px;letter-spacing:-.96px;}
   .rij{gap:10px;}
   .tegel{border-radius:20px;padding:22px;gap:8px;}
 
   /* Split buttons in my sections use the M size here */
   .hero .knoppen .knop,.bbl .knop{height:48px;}
-  .hero .knoppen .knop .blok,.bbl .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .blok,.bbl .knop .blok{font-size:14px;}
   .hero .knoppen .knop .snede-pijl,.bbl .knop .snede-pijl{width:54px;}
 
   /* Hero 41:11239: text above the photo */
@@ -347,49 +347,60 @@
   .hero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
   .hero .inhoud{top:98.24px;width:390px;padding:0 20px;flex-direction:column;gap:24px;}
   .hero .tekst{flex:none;width:100%;gap:13px;}
-  .hero h1{font-size:40px;letter-spacing:-1.2px;}
+  .hero h1{font-size:37px;letter-spacing:-1.2px;}
   .hero h1 b{white-space:normal;}
-  .hero .tekst p{font-size:16px;}
+  .hero .tekst p{font-size:15px;}
   .hero .beeld{width:100%;}
   .hero .beeld img,.hero .beeld .hz-mask{width:280px!important;height:350px!important;}
 
   /* Open vacancies 41:11263 */
   .vacatures{height:1036px;}
   .vac{width:350px;}
-  .vac h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
-  .chip-v{font-size:14px;}
-  .vac .bekijk{font-size:15px;}
-  .vacatures .noot{font-size:14px;}
+  .vac h3{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
+  .chip-v{font-size:13px;}
+  .vac .bekijk{font-size:14px;}
+  .vacatures .noot{font-size:13px;}
 
   /* Why Mirakel 41:11304 */
   .waarom{height:667px;}
   .waarom .tegel{width:350px;}
-  .waarom h3{font-size:19px;letter-spacing:-.38px;}
-  .waarom .tegel p{font-size:15px;}
+  .waarom h3{font-size:17.5px;letter-spacing:-.38px;}
+  .waarom .tegel p{font-size:14px;}
 
   /* Colleagues 41:11323 */
   .collega{height:760px;}
   .quote{width:350px;}
-  .quote .wie b{font-size:15px;}
-  .quote .wie span{font-size:14px;}
-  .quote blockquote{font-size:19px;}
+  .quote .wie b{font-size:14px;}
+  .quote .wie span{font-size:13px;}
+  .quote blockquote{font-size:17.5px;}
 
   /* How applying works 41:11351 */
   .solliciteren{height:847px;}
   .stap{width:350px;gap:7px;}
-  .stap .wanneer{font-size:14px;}
-  .stap h3{font-size:18px;letter-spacing:-.36px;}
-  .stap p{font-size:15px;}
+  .stap .wanneer{font-size:13px;}
+  .stap h3{font-size:16.5px;letter-spacing:-.36px;}
+  .stap p{font-size:14px;}
 
   /* BBL and open application 41:11386 */
   .bbl{height:945px;padding:72px 20px 0;}
   .bbl .samen{width:100%;flex-direction:column;gap:24px;}
   .bbl .leren{flex:none;width:100%;border-radius:20px;padding:30.8px;gap:10px;}
-  .bbl .leren h2{font-size:22px;letter-spacing:-.44px;}
-  .bbl .leren p{font-size:16px;}
+  .bbl .leren h2{font-size:20px;letter-spacing:-.44px;}
+  .bbl .leren p{font-size:15px;}
   .form{width:100%;border-radius:20px;padding:26.4px;gap:10px;}
-  .form h2{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
-  .veld label,.veld input,.cv{font-size:14px;}
+  .form h2{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
+  .veld label,.veld input,.cv{font-size:13px;}
   .form .knoprij .knop{width:100%;}
   .form .knoprij .knop .blok{flex:1 0 0;justify-content:center;}
+}
+
+/* Phone: text is a size smaller than the Figma phone design, so sections follow their content
+   instead of the fixed design height; the bottom gap is the one the design had. */
+@media (max-width:578.98px){
+  .sec.hero{height:890px;}
+  .sec.blok-sec.vacatures{height:auto!important;padding-bottom:6px;}
+  .sec.blok-sec.waarom{height:auto!important;padding-bottom:2px;}
+  .sec.blok-sec.collega{height:auto!important;padding-bottom:5px;}
+  .sec.blok-sec.solliciteren{height:auto!important;padding-bottom:2px;}
+  .sec.bbl{height:auto!important;padding-bottom:3px;}
 }

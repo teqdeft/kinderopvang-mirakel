@@ -336,10 +336,10 @@
    BP390 – Figma 41:10194 (8237)
    ===================================================================== */
 @media (max-width:578.98px){
-  .label{font-size:14px;}
+  .label{font-size:13px;}
   .label img{height:21px;margin:-.7px 0;}               /* 19.6px box */
   .blok-sec{padding:72px 20px 0;gap:24px;}
-  .blok-sec h2.kop{font-size:32px;letter-spacing:-.96px;}
+  .blok-sec h2.kop{font-size:29.5px;letter-spacing:-.96px;}
   /* Figma sets these two on one line (Source Serif Pro is narrower than the web font
      Source Serif 4): keep them on one line within the 350px column with tighter tracking. */
   .dag h2.kop,.activiteiten h2.kop{white-space:nowrap;}
@@ -347,7 +347,7 @@
   .activiteiten h2.kop{letter-spacing:-2.2px;}
   /* Large buttons switch to the M size at this width (same as .knop.m) */
   .hero .knoppen .knop,.kost-kaart .knop{height:48px;}
-  .hero .knoppen .knop .blok,.kost-kaart .knop .blok{font-size:15px;}
+  .hero .knoppen .knop .blok,.kost-kaart .knop .blok{font-size:14px;}
   .hero .knoppen .knop .snede-pijl,.kost-kaart .knop .snede-pijl{width:54px;}
 
   /* Hero 41:10202 (920.24): text above the photo */
@@ -356,9 +356,9 @@
   .hero>.gloed:nth-of-type(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
   .hero .inhoud{top:74.24px;width:390px;padding:24px 20px 0;gap:24px;flex-direction:column;align-items:stretch;}
   .hero .tekst{flex:none;gap:13px;}
-  .hero h1{width:auto;font-size:40px;letter-spacing:-1.2px;}
+  .hero h1{width:auto;font-size:37px;letter-spacing:-1.2px;}
   .punten{gap:5px;}
-  .punten li{font-size:16px;}
+  .punten li{font-size:15px;}
   .punten li img{margin:-1.55px 0;}                      /* 8px dot in a 24.8px box */
   .hero .beeld{width:350px;height:300px;}
   .hero .beeld img{width:350px;height:300px;}
@@ -371,23 +371,23 @@
   .groep{width:350px;border-radius:20px;}
   .groep>img{height:240px;}
   .groep .tekst{padding:22px;gap:7px;}
-  .groep h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
-  .groep p{font-size:15px;}
+  .groep h3{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
+  .groep p{font-size:14px;}
 
   /* Een dag bij Mirakel 41:10270 (1048): cards stacked */
   .dag{height:1072px!important;}
   .tijdlijn{flex-direction:column;gap:10px;}
   .stap{width:350px;border-radius:20px;padding:22px;gap:7px;}
-  .stap .tijd{font-size:14px;}
-  .stap h3{font-size:18px;letter-spacing:-.36px;}
-  .stap p{font-size:15px;}
+  .stap .tijd{font-size:13px;}
+  .stap h3{font-size:16.5px;letter-spacing:-.36px;}
+  .stap p{font-size:14px;}
 
   /* Activiteiten 41:10312 (619): 2 x 2 tiles */
   .activiteiten{height:619px!important;}
   .tegels{flex-wrap:wrap;gap:10px;}
   .tegel{width:170px;border-radius:20px;padding:22px;gap:8px;}
-  .tegel h3{font-size:19px;letter-spacing:-.38px;}
-  .tegel p{font-size:15px;}
+  .tegel h3{font-size:17.5px;letter-spacing:-.38px;}
+  .tegel p{font-size:14px;}
 
   /* Locaties met kinderdagverblijf 41:10331 (1699): cards stacked */
   .locaties{height:1732px!important;}
@@ -395,20 +395,31 @@
   .loc-kaart{width:350px;border-radius:20px;}
   .loc-kaart>img{height:160px;}
   .loc-kaart .tekst{padding:22px;gap:7px;}
-  .loc-kaart .badge{font-size:14px;}
-  .loc-kaart h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
-  .loc-kaart address{font-size:15px;}
+  .loc-kaart .badge{font-size:13px;}
+  .loc-kaart h3{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
+  .loc-kaart address{font-size:14px;}
 
   /* Kosten en vragen 41:10374 (682.2): card above the FAQ */
   .kosten{height:728.2px!important;padding:72px 20px 0;}
   .kosten .rij{flex-direction:column;gap:24px;}
   .kost-kaart{width:100%;border-radius:20px;padding:28.6px;gap:9.6px;}
-  .kost-kaart h2,.faq h2{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
-  .kost-kaart p{font-size:15px;}
+  .kost-kaart h2,.faq h2{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
+  .kost-kaart p{font-size:14px;}
   .faq{flex:none;width:100%;gap:9.6px;}
   .vraag button{padding:11px 0;}
-  .vraag .q{font-size:16px;}
-  .vraag .teken{font-size:22px;}
-  .vraag .antwoord{font-size:15px;margin-top:-1px;padding-bottom:11px;}
-  .faq .alle{font-size:15px;}
+  .vraag .q{font-size:15px;}
+  .vraag .teken{font-size:20px;}
+  .vraag .antwoord{font-size:14px;margin-top:-1px;padding-bottom:11px;}
+  .faq .alle{font-size:14px;}
+}
+
+/* Phone: text is a size smaller than the Figma phone design, so sections follow their content
+   instead of the fixed design height; the bottom gap is the one the design had. */
+@media (max-width:578.98px){
+  .sec.hero{height:918.2px!important;}
+  .sec.blok-sec.groepen{height:auto!important;padding-bottom:4px;}
+  .sec.blok-sec.dag{height:auto!important;padding-bottom:3px;}
+  .sec.blok-sec.activiteiten{height:auto!important;padding-bottom:1px;}
+  .sec.blok-sec.locaties{height:auto!important;padding-bottom:2px;}
+  .sec.kosten{height:auto!important;padding-bottom:0;}
 }

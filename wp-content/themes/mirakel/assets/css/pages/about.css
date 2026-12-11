@@ -239,9 +239,9 @@
 
 /* ================= BP390 (Figma frame 41:11541) ================= */
 @media (max-width:578.98px){
-  .label.l14{font-size:14px;}
+  .label.l14{font-size:13px;}
   .label.l14 img{height:21px;margin:-.7px 0;}
-  .kop60{font-size:32px;letter-spacing:-.96px;}
+  .kop60{font-size:29.5px;letter-spacing:-.96px;}
 
   /* Hero – 856 (text above the photo) */
   .over-hero{height:878px;}
@@ -251,11 +251,11 @@
   .over-hero>.gloed:nth-child(2)>div{inset:-34.8% -24.36% !important;}
   .over-hero .inhoud{top:74.24px;width:390px;padding:24px 20px 0;gap:24px;flex-direction:column;}
   .over-hero .tekst{flex:none;width:100%;gap:13px;}
-  .over-hero .kruimel{font-size:14px;}
+  .over-hero .kruimel{font-size:13px;}
   /* Source Serif 4 runs ~5px wider than Figma's Source Serif Pro: give the h1 a little room so it wraps after "family" like the frame */
-  .over-hero h1{font-size:40px;letter-spacing:-1.2px;margin-right:-6px;}
-  .over-hero .verhaal{font-size:16px;}
-  .over-hero .noot{font-size:14px;}
+  .over-hero h1{font-size:37px;letter-spacing:-1.2px;margin-right:-6px;}
+  .over-hero .verhaal{font-size:15px;}
+  .over-hero .noot{font-size:13px;}
   .over-hero .beeld{width:350px;height:300px;}
   .over-hero .beeld .hz-mask{-webkit-mask-image:url("../../img/about/hero-5e7be.png");mask-image:url("../../img/about/hero-5e7be.png");}
 
@@ -263,8 +263,8 @@
   .cijfers{height:340px;padding:58px 20px 0;}
   .cijfers .rij{gap:10px;}
   .feit{width:170px;padding:22px;border-radius:20px;}
-  .feit b{font-size:44px;letter-spacing:-1.76px;}
-  .feit span{font-size:15px;}
+  .feit b{font-size:40.5px;letter-spacing:-1.76px;}
+  .feit span{font-size:14px;}
 
   /* Team op kantoor – 1084 (3 per row; Figma breaks long words) */
   /* Two columns on a phone: long Dutch role words (personeelsplanning) fit without breaking mid-word. */
@@ -272,19 +272,19 @@
   .team .lijst{gap:20px 10px;}
   .persoon{width:170px;}
   .persoon img{width:104px;height:104px;}
-  .persoon h3{font-size:15px;}
-  .persoon p{font-size:14px;overflow-wrap:break-word;}
+  .persoon h3{font-size:14px;}
+  .persoon p{font-size:13px;overflow-wrap:break-word;}
 
   /* Technische dienst – 611 (full-width horizontal cards) */
   .tech{height:611px;padding:72px 20px 0;gap:19.2px;}
   .tech .kop{gap:10px;}
-  .tech .kop p{font-size:16px;}
+  .tech .kop p{font-size:15px;}
   .tech .lijst{gap:13px;}
   .medewerker{width:350px;flex-direction:row;align-items:center;gap:16px;padding:12px;border-radius:20px;}
   .medewerker img{width:96px;height:96px;flex:none;border-radius:14px;}
   .medewerker .tekst{flex:1 0 0;min-width:1px;padding:0;gap:2px;}
-  .medewerker h3{font-size:19px;line-height:1.15;letter-spacing:-.38px;}
-  .medewerker p{font-size:14px;line-height:1.4;}
+  .medewerker h3{font-size:17.5px;line-height:1.15;letter-spacing:-.38px;}
+  .medewerker p{font-size:13px;line-height:1.4;}
 
   /* Meer over Mirakel – 1283 (stacked cards) */
   .meer-over{min-height:1258px;padding:72px 20px 0;gap:24px;}
@@ -292,6 +292,15 @@
   .teaser{width:350px;border-radius:20px;}
   .teaser>img{height:200px;}
   .teaser .tekst{padding:22px;gap:7px;}
-  .teaser h3{font-size:22px;line-height:1.15;letter-spacing:-.44px;}
-  .teaser p,.teaser a{font-size:15px;}
+  .teaser h3{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
+  .teaser p,.teaser a{font-size:14px;}
+}
+
+/* Phone: text is a size smaller than the Figma phone design, so sections follow their content
+   instead of the fixed design height; the bottom gap is the one the design had. */
+@media (max-width:578.98px){
+  .sec.over-hero{height:831px;}
+  .sec.cijfers{height:auto!important;padding-bottom:0px;}
+  .sec.tech{height:auto!important;padding-bottom:1px;}
+  .sec.meer-over{height:auto!important;min-height:0;padding-bottom:0px;}
 }
