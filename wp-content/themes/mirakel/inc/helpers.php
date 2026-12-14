@@ -81,7 +81,11 @@ function mirakel_url( $key, $fragment = '' ) {
  * Prints aria-current="page" when one of $keys is the page being shown (header nav).
  */
 function mirakel_current( $keys ) {
-	if ( in_array( mirakel_current_key(), (array) $keys, true ) ) {
+	$here = array( mirakel_current_key() );
+	if ( is_page() ) {
+		$here[] = 'page-' . get_queried_object_id();
+	}
+	if ( array_intersect( array_filter( $here ), (array) $keys ) ) {
 		echo ' aria-current="page"';
 	}
 }

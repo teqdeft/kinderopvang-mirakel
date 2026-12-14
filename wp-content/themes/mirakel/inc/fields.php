@@ -105,7 +105,8 @@ function mirakel_menu_rows() {
 	$keys = function ( $ids ) {
 		$out = array();
 		foreach ( (array) $ids as $id ) {
-			$key = mirakel_key_for_page( (int) $id );
+			// A page without a Mirakel template (a text page) is known as 'page-<id>' (mirakel_current()).
+			$key = $id ? ( mirakel_key_for_page( (int) $id ) ?: 'page-' . (int) $id ) : null;
 			if ( $key ) {
 				$out[] = $key;
 			}
@@ -177,14 +178,29 @@ function mirakel_menu_label( $item ) {
 	return is_string( $item['page'] ) && isset( $pages[ $item['page'] ] ) ? $pages[ $item['page'] ]['title'] : '';
 }
 
+/** The keys a menu target counts as current on: its Mirakel key, or 'page-<id>' for another page. */
+function mirakel_menu_keys( $page, $key ) {
+	if ( $key ) {
+		return array( $key );
+	}
+	return is_int( $page ) ? array( 'page-' . $page ) : array();
+}
+
 /** Prints the header navigation (the .nav block of the header). */
 function mirakel_nav_menu() {
 	echo '<nav class="nav" aria-label="Hoofdmenu">';
 	foreach ( mirakel_menu_rows() as $row ) {
 		list( $url, $key ) = mirakel_menu_target( $row['page'], $row['anchor'] );
 		// An item that points at a section of a page (anchor) lights up only through its "also" list.
-		$own     = ( $key && '' === $row['anchor'] ) ? array( $key ) : array();
+		$own     = '' === $row['anchor'] ? mirakel_menu_keys( $row['page'], $key ) : array();
 		$current = array_merge( $own, $row['also'] );
+		// A dropdown also lights up on the pages of its items (e.g. Over Mirakel on Onze werkwijze).
+		foreach ( $row['dropdown'] ? $row['items'] : array() as $sub ) {
+			if ( '' === $sub['anchor'] ) {
+				list( , $sub_key ) = mirakel_menu_target( $sub['page'], '' );
+				$current           = array_merge( $current, mirakel_menu_keys( $sub['page'], $sub_key ) );
+			}
+		}
 		$class             = 'nav__link' . ( $row['mobile_only'] ? ' only-mobile' : '' );
 		$label             = wp_kses_post( mirakel_menu_label( $row ) );
 		if ( $row['dropdown'] ) {
@@ -451,4 +467,16 @@ function mirakel_social_url( $network ) {
 	);
 	$value = function_exists( 'get_field' ) ? get_field( 'site_' . $network, 'option' ) : '';
 	return $value ? (string) $value : ( $defaults[ $network ] ?? '' );
+}
+
+/**
+ * Whether a field has a text to show: a saved text, or (never saved) the design's text. A field the editor
+ * emptied counts as empty here, so a block can be left out (mirakel_field_value() falls back to the design).
+ */
+function mirakel_field_filled( $name ) {
+	$store = $GLOBALS['mirakel_field_store'] ?? null;
+	if ( is_numeric( $store ) && metadata_exists( 'post', (int) $store, $name ) ) {
+		return '' !== trim( (string) get_post_meta( (int) $store, $name, true ) );
+	}
+	return true;
 }

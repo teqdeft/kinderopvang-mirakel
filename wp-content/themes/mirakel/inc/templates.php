@@ -23,6 +23,13 @@ function mirakel_templates() {
 			'page_class' => '',
 			'seo' => 'Kinderdagverblijf – Kinderopvang Mirakel',
 		),
+		'bso' => array(
+			'title' => 'Buitenschoolse opvang',
+			'slug' => 'buitenschoolse-opvang',
+			'template' => 'page-templates/bso.php',
+			'page_class' => '',
+			'seo' => 'Buitenschoolse opvang – Kinderopvang Mirakel',
+		),
 		'location' => array(
 			'title' => 'Locatie Bovenkerkerweg',
 			'slug' => 'locatie-bovenkerkerweg',

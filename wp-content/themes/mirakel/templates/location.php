@@ -18,13 +18,14 @@ defined( 'ABSPATH' ) || exit;
         <address class="contact-blok">
           <p class="contact-kop"><?php mirakel_text( 'location_home_007', 'Adres en contact', 'Home · Adres en contact' ); ?></p>
           <p class="adres"><?php mirakel_text( 'location_home_008', 'Bovenkerkerweg 81, 1187 XC Amstelveen', 'Home · Bovenkerkerweg 81, 1187 XC Amstelveen' ); ?></p>
-          <ul class="punten"><?php foreach ( mirakel_rows( 'location_home_010_contact', array( 'Kantoor 020 6406570', 'Babygroepen 020 3453319', 'Peutergroepen 020 6407667', 'BSO 020 6424821', 'bovenkerkerweg@kdvmirakel.nl' ) ) as $text ) : ?><li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/hero-c814d.svg' ) ); ?>" alt=""><?php mirakel_contact_line( $text ); ?></li><?php endforeach; ?></ul>
+          <ul class="punten"><?php foreach ( mirakel_rows( 'location_home_010_contact', array( 'Kantoor 020 6406570', 'Babygroepen 020 3453319', 'Peutergroepen 020 6407667', 'BSO 020 6424821', 'bovenkerkerweg@kdvmirakel.nl' ) ) as $text ) : ?><li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/hero-c814d.svg' ) ); ?>" alt=""><?php mirakel_contact_line( $text ); ?></li><?php endforeach; ?><?php mirakel_location_ggd_items(); ?></ul>
         </address>
+        <?php $mirakel_beschikbaar = mirakel_availability_lines( array( array( 'location_home_020', 'Kinderdagverblijf:' ), array( 'location_home_021', 'BSO:' ) ) ); if ( $mirakel_beschikbaar ) : ?>
         <div class="beschikbaar">
           <h2><?php mirakel_text( 'location_home_019', 'Beschikbaarheid', 'Home · Beschikbaarheid' ); ?></h2>
-          <p><?php mirakel_text( 'location_home_020', 'Kinderdagverblijf:', 'Home · Kinderdagverblijf: [door Mirakel zelf in te vul…' ); ?></p>
-          <p><?php mirakel_text( 'location_home_021', 'BSO:', 'Home · BSO: [door Mirakel zelf in te vullen]' ); ?></p>
+          <?php foreach ( $mirakel_beschikbaar as $line ) : ?><p><?php echo esc_html( $line ); ?></p><?php endforeach; ?>
         </div>
+        <?php endif; ?>
         <a class="knop dark" href="#tour"><span class="blok"><?php mirakel_text( 'location_home_022', 'Rondleiding op deze locatie', 'Home · Rondleiding op deze locatie' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
       </div>
 
@@ -43,6 +44,7 @@ defined( 'ABSPATH' ) || exit;
     <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/location/opvang-4b333.svg' ) ); ?>" alt="">Opvang op deze locatie</div>
     <h2 class="kop60"><?php mirakel_html( 'location_opvang_032', 'Wat je hier <span>vindt.</span>', 'Opvang · Wat je hier vindt.' ); ?></h2>
     <div class="ankers">
+      <?php if ( mirakel_location_offers( 'KDV' ) ) : ?>
       <article class="kaart" id="kdv">
         <img src="<?php echo esc_url( mirakel_image_url( 'location_kdv_033', 'img/location/hero-0c856.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'location_kdv_034', 'Baby op een grote rode zitzak op de babygroep', 'Alt-tekst: Baby op een grote rode zitzak op de babygroep' ) ); ?>">
         <div class="tekst">
@@ -52,6 +54,8 @@ defined( 'ABSPATH' ) || exit;
           <ul class="chips2"><li><?php mirakel_text( 'location_kdv_038', 'Muziekles', 'KDV · Muziekles' ); ?></li><li><?php mirakel_text( 'location_kdv_039', 'Peutergym', 'KDV · Peutergym' ); ?></li><li><?php mirakel_text( 'location_kdv_040', 'Eigen buitenruimte', 'KDV · Eigen buitenruimte' ); ?></li></ul>
         </div>
       </article>
+      <?php endif; ?>
+      <?php if ( mirakel_location_offers( 'BSO' ) ) : ?>
       <article class="kaart" id="bso">
         <img src="<?php echo esc_url( mirakel_image_url( 'location_bso_041', 'img/location/hero-27b5c.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'location_bso_042', 'Pedagogisch medewerker leest kinderen voor aan een picknicktafel buiten', 'Alt-tekst: Pedagogisch medewerker leest kinderen voor aan een picknicktafel buiten' ) ); ?>">
         <div class="tekst">
@@ -61,8 +65,8 @@ defined( 'ABSPATH' ) || exit;
           <ul class="chips2"><li><?php mirakel_text( 'location_bso_046', 'Workshops', 'BSO · Workshops' ); ?></li><li><?php mirakel_text( 'location_bso_047', 'Boksles', 'BSO · Boksles' ); ?></li><li><?php mirakel_text( 'location_bso_048', 'Voetbalkooi', 'BSO · Voetbalkooi' ); ?></li></ul>
         </div>
       </article>
+      <?php endif; ?>
     </div>
-    <p class="noot"><?php mirakel_text( 'location_opvang_049', 'Een blok verschijnt alleen als de locatie die opvangsoort heeft.', 'Opvang · Een blok verschijnt alleen als de locatie die o…' ); ?></p>
   </section>
 
   <section class="sec ritme team" id="team">
@@ -71,16 +75,22 @@ defined( 'ABSPATH' ) || exit;
     <div class="leiding">
       <img data-shape="<?php echo esc_url( mirakel_asset( 'img/location/team-04ed9.png' ) ); ?>" class="boog" src="<?php echo esc_url( mirakel_image_url( 'location_team_052', 'img/location/team-04ed9.png' ) ); ?>" width="440" height="560" alt="<?php echo esc_attr( mirakel_get( 'location_team_053', 'Locatiemanagers Desiré en Deborah', 'Alt-tekst: Locatiemanagers Desiré en Deborah' ) ); ?>">
       <div class="quotes">
+        <?php if ( mirakel_field_filled( 'location_team_054' ) ) : ?>
         <figure>
           <blockquote><?php mirakel_text( 'location_team_054', '“Inmiddels werk ik bijna 20 jaar bij Mirakel. Wat Mirakel voor mij bijzonder maakt, is het vertrouwde team, de fijne samenwerking en de vele bekende gezichten.”', 'Team · “Inmiddels werk ik bijna 20 jaar bij Mirakel. W…' ); ?></blockquote>
           <figcaption><?php mirakel_html( 'location_team_055', '<b>Desiré</b><span>Leidinggevende</span>', 'Team · DesiréLeidinggevende' ); ?></figcaption>
         </figure>
+        <?php endif; ?>
+        <?php if ( mirakel_field_filled( 'location_team_056' ) ) : ?>
         <figure>
           <blockquote><?php mirakel_text( 'location_team_056', '“Ik werk inmiddels ruim 20 jaar met veel plezier bij Mirakel. Wat Mirakel bijzonder maakt, is de persoonlijke benadering, de betrokkenheid en de fijne, open sfeer.”', 'Team · “Ik werk inmiddels ruim 20 jaar met veel plezie…' ); ?></blockquote>
           <figcaption><?php mirakel_html( 'location_team_057', '<b>Deborah</b><span>Leidinggevende</span>', 'Team · DeborahLeidinggevende' ); ?></figcaption>
         </figure>
+        <?php endif; ?>
+        <?php if ( mirakel_field_filled( 'location_team_058' ) ) : ?>
         <hr>
         <p class="assistent"><?php mirakel_text( 'location_team_058', 'Assistent-leidinggevende: Sylvia', 'Team · Assistent-leidinggevende: Sylvia' ); ?></p>
+        <?php endif; ?>
       </div>
     </div>
   </section>
@@ -91,33 +101,18 @@ defined( 'ABSPATH' ) || exit;
     <div class="info">
       <div class="kaart">
         <h3><?php mirakel_text( 'location_praktisch_061', 'Openingstijden', 'Praktisch · Openingstijden' ); ?></h3>
-        <ul>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-8482b.svg' ) ); ?>" alt="">Kinderdagverblijf: maandag tot en met vrijdag, 07.30 tot 18.30</li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-8482b.svg' ) ); ?>" alt="">BSO: maandag tot en met vrijdag, 14.00 tot 18.30</li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-8482b.svg' ) ); ?>" alt="">In de vakanties: 08.00 tot 18.30</li>
-        </ul>
+        <ul><?php foreach ( mirakel_location_lines( 'loc_openingstijden', array( 'Kinderdagverblijf: maandag tot en met vrijdag, 07.30 tot 18.30', 'BSO: maandag tot en met vrijdag, 14.00 tot 18.30', 'In de vakanties: 08.00 tot 18.30' ) ) as $line ) : ?><li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-8482b.svg' ) ); ?>" alt=""><?php echo esc_html( $line ); ?></li><?php endforeach; ?></ul>
       </div>
       <div class="kaart">
         <h3><?php mirakel_text( 'location_praktisch_065', 'Bereikbaarheid', 'Praktisch · Bereikbaarheid' ); ?></h3>
-        <ul>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-1762d.svg' ) ); ?>" alt="">Gratis parkeren in de parkeergarage naast de vestiging</li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-1762d.svg' ) ); ?>" alt="">Bus 199 en 174, halte Amstelveen, Nesserlaan</li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-1762d.svg' ) ); ?>" alt="">Genoeg ruimte voor fietsen, motoren en scooters</li>
-        </ul>
+        <ul><?php foreach ( mirakel_location_lines( 'loc_bereikbaarheid', array( 'Gratis parkeren in de parkeergarage naast de vestiging', 'Bus 199 en 174, halte Amstelveen, Nesserlaan', 'Genoeg ruimte voor fietsen, motoren en scooters' ) ) as $line ) : ?><li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-1762d.svg' ) ); ?>" alt=""><?php echo esc_html( $line ); ?></li><?php endforeach; ?></ul>
       </div>
+      <?php if ( mirakel_location_offers( 'BSO' ) && mirakel_location_lines( 'loc_scholen', array( 'x' ) ) ) : ?>
       <div class="kaart">
         <div class="kopje"><h3><?php mirakel_text( 'location_praktisch_069', 'Scholen die we ophalen', 'Praktisch · Scholen die we ophalen' ); ?></h3><span class="tag blauw"><?php mirakel_text( 'location_praktisch_070', 'BSO', 'Praktisch · BSO' ); ?></span></div>
-        <ul>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-cc84e.svg' ) ); ?>" alt="">De Cirkel</li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-cc84e.svg' ) ); ?>" alt="">Karel Eykman</li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-cc84e.svg' ) ); ?>" alt="">De Pioniers</li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-cc84e.svg' ) ); ?>" alt="">De Triangel</li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-cc84e.svg' ) ); ?>" alt="">Willem-Alexanderschool</li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-cc84e.svg' ) ); ?>" alt="">Piet Hein</li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-cc84e.svg' ) ); ?>" alt="">Het Palet</li>
-          <li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-cc84e.svg' ) ); ?>" alt="">Rembrandt</li>
-        </ul>
+        <ul><?php foreach ( mirakel_location_lines( 'loc_scholen', array( 'De Cirkel', 'Karel Eykman', 'De Pioniers', 'De Triangel', 'Willem-Alexanderschool', 'Piet Hein', 'Het Palet', 'Rembrandt' ) ) as $line ) : ?><li><img src="<?php echo esc_url( mirakel_asset( 'svg/location/praktisch-cc84e.svg' ) ); ?>" alt=""><?php echo esc_html( $line ); ?></li><?php endforeach; ?></ul>
       </div>
+      <?php endif; ?>
     </div>
   </section>
 
@@ -126,7 +121,7 @@ defined( 'ABSPATH' ) || exit;
       <div class="links">
         <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/location/kaart-103c4.svg' ) ); ?>" alt="">Kaart en route</div>
         <h2 class="kop60"><?php mirakel_html( 'location_tour_080', 'Zo kom je <span>er.</span>', 'Tour · Zo kom je er.' ); ?></h2>
-        <div class="plattegrond" role="img" aria-label="Kaart van Bovenkerkerweg (volgt)"><?php mirakel_html( 'location_tour_081', '
+        <div class="plattegrond" role="img" aria-label="<?php echo esc_attr( 'Kaart van ' . get_the_title() ); ?>"><?php mirakel_html( 'location_tour_081', '
           <i class="lijn" style="left:210px;"></i><i class="lijn" style="left:420px;"></i><i class="lijn" style="left:630px;"></i><i class="lijn" style="left:840px;"></i>
           <i class="speld"></i>
           <b>Bovenkerkerweg</b>

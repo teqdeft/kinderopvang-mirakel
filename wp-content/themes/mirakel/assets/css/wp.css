@@ -96,3 +96,4 @@ form.rl-form{display:flex;flex-direction:column;gap:22px;}
   form.rl-form,.rl-rij{gap:18px;}
   .rl-veld .wpcf7-list-item label{height:42px;padding:0 16px;font-size:14px;}
 }
+.screen-reader-text{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}

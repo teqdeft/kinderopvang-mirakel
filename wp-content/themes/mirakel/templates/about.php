@@ -65,7 +65,7 @@ defined( 'ABSPATH' ) || exit;
         <div class="tekst">
           <h3><?php mirakel_text( 'about_teaser_072', 'Onze werkwijze', 'Teaser · Onze werkwijze' ); ?></h3>
           <p><?php mirakel_text( 'about_teaser_073', 'Onze pedagogische visie, de zes interactievaardigheden en hoe we de ontwikkeling van je kind volgen.', 'Teaser · Onze pedagogische visie, de zes interactievaard…' ); ?></p>
-          <a href="#werkwijze"><?php mirakel_text( 'about_teaser_074', 'Lees meer →', 'Teaser · Lees meer →' ); ?></a>
+          <a href="<?php echo esc_url( mirakel_page_url( 'over-mirakel/onze-werkwijze' ) ); ?>"><?php mirakel_text( 'about_teaser_074', 'Lees meer →', 'Teaser · Lees meer →' ); ?></a>
         </div>
       </article>
       <article class="teaser">
@@ -73,7 +73,7 @@ defined( 'ABSPATH' ) || exit;
         <div class="tekst">
           <h3><?php mirakel_text( 'about_teaser_077', 'Inspraak en klachten', 'Teaser · Inspraak en klachten' ); ?></h3>
           <p><?php mirakel_text( 'about_teaser_078', 'De oudercommissie, inspraak en wat je doet als iets niet goed gaat.', 'Teaser · De oudercommissie, inspraak en wat je doet als …' ); ?></p>
-          <a href="#inspraak"><?php mirakel_text( 'about_teaser_079', 'Lees meer →', 'Teaser · Lees meer →' ); ?></a>
+          <a href="<?php echo esc_url( mirakel_page_url( 'over-mirakel/inspraak-en-klachten' ) ); ?>"><?php mirakel_text( 'about_teaser_079', 'Lees meer →', 'Teaser · Lees meer →' ); ?></a>
         </div>
       </article>
       <article class="teaser">

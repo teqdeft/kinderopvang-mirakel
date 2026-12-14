@@ -107,7 +107,7 @@ defined( 'ABSPATH' ) || exit;
           <p class="bp-lang"><?php mirakel_text( 'home_opvang_050', 'Daarna kiezen ze zelf: buitenspelen, creatief bezig zijn of meedoen aan een workshop. In de vakanties maken we er een extra gezellige dag van.', 'Opvang · Daarna kiezen ze zelf: buitenspelen, creatief b…' ); ?></p>
           <p class="bp-kort"><?php mirakel_text( 'home_opvang_051', 'Na school eerst samen aan tafel, daarna kiezen kinderen zelf: buitenspelen, creatief bezig zijn of een workshop.', 'Opvang · Na school eerst samen aan tafel, daarna kiezen …' ); ?></p>
         </div>
-        <a class="knop dark" href="#bso"><span class="blok"><?php mirakel_text( 'home_opvang_052', 'Meer over de buitenschoolse opvang', 'Opvang · Meer over de buitenschoolse opvang' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
+        <a class="knop dark" href="<?php echo esc_url( mirakel_url( 'bso' ) ); ?>"><span class="blok"><?php mirakel_text( 'home_opvang_052', 'Meer over de buitenschoolse opvang', 'Opvang · Meer over de buitenschoolse opvang' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
       </div>
       <div class="foto" data-no-zoom><img src="<?php echo esc_url( mirakel_image_url( 'home_opvang_053', 'img/home/opvang-d2ac3.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'home_opvang_054', 'Kinderen spelen samen na school', 'Alt-tekst: Kinderen spelen samen na school' ) ); ?>"></div>
     </div>

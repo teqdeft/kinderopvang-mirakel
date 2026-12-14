@@ -350,3 +350,112 @@ function mirakel_redirect_old_location() {
 	}
 }
 add_action( 'template_redirect', 'mirakel_redirect_old_location', 1 );
+
+/**
+ * The "Beschikbaarheid" lines of a location page that have a text after the label, e.g. "BSO: wachtlijst".
+ * A line that is only its label ("Kinderdagverblijf:") is left out; with none left the block is not shown.
+ *
+ * @param array $fields Pairs of field key and default text.
+ * @return string[]
+ */
+function mirakel_availability_lines( $fields ) {
+	$lines = array();
+	foreach ( $fields as $field ) {
+		$text  = trim( mirakel_get( $field[0], $field[1] ) );
+		$colon = strpos( $text, ':' );
+		$value = false === $colon ? $text : trim( substr( $text, $colon + 1 ) );
+		if ( '' !== $value ) {
+			$lines[] = $text;
+		}
+	}
+	return $lines;
+}
+
+/** Whether the location being shown offers a type of care ("KDV" or "BSO"), from its "Soort opvang". */
+function mirakel_location_offers( $type ) {
+	$id    = get_queried_object_id();
+	$rows  = function_exists( 'get_field' ) ? (array) get_field( 'loc_types', $id ) : array();
+	$types = array_map( fn( $r ) => strtoupper( trim( (string) ( is_array( $r ) ? ( $r['text'] ?? '' ) : $r ) ) ), $rows );
+	return ! $types || in_array( strtoupper( $type ), $types, true );
+}
+
+/**
+ * The lines of a list field of the location (one line per row of a textarea). Never saved: the design's lines;
+ * saved empty: none.
+ */
+function mirakel_location_lines( $name, $default ) {
+	$id = get_queried_object_id();
+	if ( ! $id || ! metadata_exists( 'post', $id, $name ) ) {
+		return $default;
+	}
+	return array_values( array_filter( array_map( 'trim', preg_split( '/\R/', (string) get_post_meta( $id, $name, true ) ) ), 'strlen' ) );
+}
+
+/** The GGD inspection reports of the location, as items of the contact list. */
+function mirakel_location_ggd_items() {
+	$id    = get_queried_object_id();
+	$links = array_filter(
+		array(
+			'KDV' => (string) get_post_meta( $id, 'loc_ggd_kdv', true ),
+			'BSO' => (string) get_post_meta( $id, 'loc_ggd_bso', true ),
+		)
+	);
+	foreach ( $links as $type => $url ) {
+		$label = count( $links ) > 1 ? 'Inspectierapport GGD ' . $type : 'Inspectierapport GGD';
+		printf(
+			'<li><img src="%s" alt=""><a href="%s" target="_blank" rel="noopener">%s<span class="screen-reader-text"> (opent in een nieuw venster)</span></a></li>',
+			esc_url( mirakel_asset( 'svg/location/hero-c814d.svg' ) ),
+			esc_url( $url ),
+			esc_html( $label )
+		);
+	}
+}
+
+/** Fields for the location page's practical information (hours, transport, schools, GGD). */
+function mirakel_location_info_fields() {
+	if ( ! function_exists( 'acf_add_local_field_group' ) ) {
+		return;
+	}
+	$lines = fn( $name, $label, $instructions ) => array( 'key' => 'field_' . $name, 'label' => $label, 'name' => $name, 'type' => 'textarea', 'rows' => 5, 'new_lines' => '', 'instructions' => $instructions . ' Eén regel per punt.' );
+	acf_add_local_field_group(
+		array(
+			'key'        => 'group_mirakel_locatie_info',
+			'title'      => 'Openingstijden, bereikbaarheid en GGD',
+			'menu_order' => 0,
+			'position'   => 'acf_after_title',
+			'fields'     => array(
+				$lines( 'loc_openingstijden', 'Openingstijden', 'Bijvoorbeeld "Kinderdagverblijf: maandag tot en met vrijdag, 07.30 tot 18.30".' ),
+				$lines( 'loc_bereikbaarheid', 'Bereikbaarheid', 'Parkeren, bus en tram, fietsen.' ),
+				$lines( 'loc_scholen', 'Scholen die we ophalen', 'Alleen bij een BSO. Leeg: het blok staat niet op de pagina.' ),
+				array( 'key' => 'field_loc_ggd_kdv', 'label' => 'GGD-inspectierapport kinderdagverblijf', 'name' => 'loc_ggd_kdv', 'type' => 'url', 'instructions' => 'De link naar het rapport in het Landelijk Register Kinderopvang. Verplicht per locatie.' ),
+				array( 'key' => 'field_loc_ggd_bso', 'label' => 'GGD-inspectierapport BSO', 'name' => 'loc_ggd_bso', 'type' => 'url', 'instructions' => 'Alleen bij een BSO.' ),
+			),
+			'location'   => array( array( array( 'param' => 'post_type', 'operator' => '==', 'value' => MIRAKEL_LOCATION_TYPE ) ) ),
+		)
+	);
+}
+add_action( 'acf/init', 'mirakel_location_info_fields' );
+
+/** The locations with a BSO (the BSO page's cards before anything is picked). */
+function mirakel_bso_locations() {
+	return array_values(
+		array_filter(
+			mirakel_locations(),
+			fn( $p ) => in_array( 'BSO', array_map( 'strtoupper', mirakel_location_card( $p )['types'] ), true )
+		)
+	);
+}
+
+/** Buitenschoolse opvang page, "Vijf BSO's dicht bij school": the picked locations, each with the BSO badge. */
+function mirakel_location_cards_bso() {
+	foreach ( mirakel_picked_locations( 'bso_locaties', mirakel_bso_locations() ) as $post ) {
+		$c = mirakel_location_card( $post );
+		echo '<article class="loc-kaart">';
+		echo '<img src="' . esc_url( $c['photo'] ) . '" alt="' . esc_attr( $c['alt'] ) . '">';
+		echo '<div class="tekst"><span class="badge">BSO</span>';
+		echo '<h3>' . esc_html( $c['name'] ) . '</h3>';
+		echo '<address>' . esc_html( $c['city'] ) . ( $c['street'] ? '<br>' . esc_html( $c['street'] ) : '' ) . '</address>';
+		echo mirakel_location_button( $c['url'] ); // phpcs:ignore WordPress.Security.EscapeOutput
+		echo "</div></article>\n";
+	}
+}

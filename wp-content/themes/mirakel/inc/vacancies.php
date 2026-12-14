@@ -108,7 +108,8 @@ function mirakel_vacancy_card( $post ) {
  * Werken bij, "Wie we zoeken": the picked vacancies (all vacancies until the field is saved).
  */
 function mirakel_vacancy_cards_careers() {
-	foreach ( mirakel_picked_locations( 'careers_vacatures', mirakel_vacancies() ) as $post ) {
+	// At most six vacancies (Studio Ubique review, 11 Dec).
+	foreach ( array_slice( mirakel_picked_locations( 'careers_vacatures', mirakel_vacancies() ), 0, 6 ) as $post ) {
 		$c = mirakel_vacancy_card( $post );
 		echo '<a class="tegel vac" href="' . esc_url( $c['url'] ) . '">';
 		echo '<span class="kleur" style="background:' . esc_attr( $c['colour'] ) . ';"></span>';

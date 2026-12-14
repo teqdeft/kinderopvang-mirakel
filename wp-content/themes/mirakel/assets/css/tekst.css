@@ -1,0 +1,184 @@
+/* Text pages (page-templates/tekst.php): Praktisch, FAQ, Onze werkwijze, Inspraak en klachten, Contact.
+   The look of the opvangsoort pages (hero, labels, accordion) on a flowing layout. Canvas widths: 1920 base,
+   1440, 1024, 768 and 390 (mirakel.css scales the canvas to the screen). */
+
+.tp-hero{background:linear-gradient(to bottom,#fbf8f3 0%,#f7f2ea 60%,#eef2fa 100%);}
+.tp-hero::before,.tp-hero::after{content:"";position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;pointer-events:none;}
+.tp-hero::before{right:-120px;top:-160px;width:760px;height:480px;background:#cfdcf6;}
+.tp-hero::after{left:-220px;bottom:-200px;width:640px;height:420px;background:#f6dcc9;opacity:.4;}
+.tp-hero__in{position:relative;z-index:1;padding:216px 120px 96px;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
+.tp-hero .kruimel{font:400 14px/1.6 var(--sans);color:var(--muted);white-space:pre-wrap;}
+.tp-hero .kruimel a{color:inherit;}
+.tp-hero .kruimel a:hover{color:var(--navy);text-decoration:underline;}
+.tp-hero h1{max-width:1180px;font:400 84px/1 var(--serif);letter-spacing:-2.52px;color:var(--navy);}
+.tp-hero h1 span{color:var(--soft);}
+.tp-hero__intro{max-width:860px;font:400 20px/1.6 var(--sans);color:var(--ink);}
+.tp-hero .knoppen{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px;}
+
+.tp-body{display:grid;grid-template-columns:320px minmax(0,1fr);gap:80px;align-items:start;padding:96px 120px 120px;overflow:visible;}
+.tp-body:not(:has(.tp-ankers)){grid-template-columns:minmax(0,1fr);}
+.tp-ankers{position:sticky;top:150px;padding:28px 28px 22px;border-radius:24px;background:#fff;box-shadow:0 18px 48px rgba(19,35,123,.06);}
+.tp-ankers__kop{font:600 14px/1.4 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;}
+.tp-ankers ul{display:flex;flex-direction:column;}
+.tp-ankers a{display:block;padding:9px 0 9px 16px;border-left:2px solid #e3dacb;font:500 16px/1.4 var(--sans);color:var(--navy);transition:border-color .2s,color .2s;}
+.tp-ankers a:hover,.tp-ankers a.is-actief{border-left-color:var(--navy);}
+.tp-ankers a.is-actief{font-weight:600;}
+
+.tp-secties{display:flex;flex-direction:column;gap:32px;max-width:1080px;}
+.tp-sectie{scroll-margin-top:140px;padding:56px 64px;border-radius:32px;background:#fff;box-shadow:0 18px 48px rgba(19,35,123,.05);display:flex;flex-direction:column;gap:20px;}
+.tp-sectie__kop{font:400 48px/1.08 var(--serif);letter-spacing:-1.2px;color:var(--navy);}
+
+.tp-tekst{font:400 18px/1.65 var(--sans);color:var(--ink);}
+.tp-tekst > * + *{margin-top:14px;}
+.tp-tekst h3{font:600 21px/1.3 var(--sans);color:var(--navy);margin-top:28px;}
+.tp-tekst h4{font:600 18px/1.4 var(--sans);color:var(--navy);margin-top:22px;}
+.tp-tekst h3 + *,.tp-tekst h4 + *{margin-top:8px;}
+.tp-tekst ul,.tp-tekst ol{padding-left:1.3em;}
+.tp-tekst ul{list-style:disc;}
+.tp-tekst ol{list-style:decimal;}
+.tp-tekst li + li{margin-top:6px;}
+.tp-tekst li::marker{color:var(--blue);}
+.tp-tekst strong{font-weight:600;color:var(--navy);}
+.tp-tekst a{color:var(--navy);text-decoration:underline;text-underline-offset:2px;}
+.tp-tekst a:hover{color:var(--blue);}
+.tp-tekst table{width:100%;border-collapse:collapse;font-size:17px;}
+.tp-tekst th,.tp-tekst td{padding:12px 16px 12px 0;border-bottom:1px solid #eee6d9;text-align:left;vertical-align:top;}
+.tp-tekst th{font-weight:600;color:var(--navy);}
+
+.tp-vragen{margin-top:4px;border-top:1px solid #e3dacb;}
+.tp-vraag{border-bottom:1px solid #e3dacb;}
+.tp-vraag h3{margin:0;}
+.tp-vraag button{all:unset;box-sizing:border-box;width:100%;padding:22px 0;display:flex;gap:16px;align-items:center;cursor:pointer;color:var(--navy);}
+.tp-vraag button:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:4px;}
+.tp-vraag button:hover .q{text-decoration:underline;text-underline-offset:3px;}
+.tp-vraag .q{flex:1 0 0;min-width:0;font:600 18px/1.4 var(--sans);}
+.tp-vraag .teken{font:500 24px/1 var(--sans);white-space:nowrap;}
+.tp-antwoord{font-size:17px;margin-top:-8px;padding-bottom:24px;}
+.tp-antwoord[hidden]{display:none;}
+
+/* 1440 */
+@media (min-width:1232px) and (max-width:1679.98px){
+  .tp-hero__in{padding:200px 90px 80px;}
+  .tp-hero h1{max-width:1000px;font-size:72px;letter-spacing:-2.16px;}
+  .tp-body{grid-template-columns:280px minmax(0,1fr);gap:56px;padding:80px 90px 110px;}
+  .tp-sectie{padding:48px 52px;}
+  .tp-sectie__kop{font-size:42px;}
+}
+/* 1024 and 768: the anchors become a row of pills above the sections */
+@media (max-width:1231.98px){
+  .tp-body{grid-template-columns:minmax(0,1fr);gap:32px;}
+  .tp-ankers{position:static;padding:0;background:none;box-shadow:none;}
+  .tp-ankers ul{flex-direction:row;flex-wrap:wrap;gap:10px;}
+  .tp-ankers a{padding:10px 18px;border:1.5px solid var(--navy);border-radius:999px;font-size:15px;line-height:1;}
+  .tp-ankers a:hover{background:var(--navy);color:#fff;}
+  .tp-secties{max-width:none;}
+}
+@media (min-width:896px) and (max-width:1231.98px){
+  .tp-hero__in{padding:180px 64px 72px;}
+  .tp-hero h1{font-size:60px;letter-spacing:-1.5px;}
+  .tp-body{padding:64px 64px 100px;}
+  .tp-sectie{padding:44px 48px;}
+  .tp-sectie__kop{font-size:38px;}
+}
+@media (min-width:579px) and (max-width:895.98px){
+  .tp-hero__in{padding:170px 40px 64px;gap:22px;}
+  .tp-hero h1{font-size:52px;letter-spacing:-1.3px;}
+  .tp-hero__intro{font-size:18px;}
+  .tp-body{padding:56px 40px 88px;}
+  .tp-sectie{padding:40px 40px;border-radius:28px;}
+  .tp-sectie__kop{font-size:34px;letter-spacing:-.8px;}
+  .tp-tekst{font-size:17px;}
+}
+/* 390 */
+@media (max-width:578.98px){
+  .tp-hero::before{width:360px;height:300px;right:-140px;}
+  .tp-hero::after{display:none;}
+  .tp-hero__in{padding:130px 20px 48px;gap:18px;}
+  .tp-hero h1{font-size:38px;letter-spacing:-.6px;line-height:1.05;}
+  .tp-hero__intro{font-size:16px;}
+  .tp-hero .knoppen{gap:12px;}
+  .tp-body{padding:40px 20px 72px;gap:24px;}
+  .tp-ankers__kop{font-size:13px;}
+  .tp-ankers ul{gap:8px;}
+  .tp-ankers a{padding:9px 14px;font-size:14px;}
+  .tp-secties{gap:20px;}
+  .tp-sectie{padding:28px 22px;border-radius:22px;gap:14px;scroll-margin-top:110px;}
+  .tp-sectie__kop{font-size:28px;letter-spacing:-.56px;}
+  .tp-tekst{font-size:16px;}
+  .tp-tekst h3{font-size:18px;margin-top:22px;}
+  .tp-tekst table{font-size:15px;}
+  .tp-vraag button{padding:18px 0;gap:12px;}
+  .tp-vraag .q{font-size:16px;}
+  .tp-antwoord{font-size:15px;}
+}
+
+/* Contact form section (the form uses the .rl-form styles of wp.css) */
+.tp-sectie form.rl-form{margin-top:8px;}
+.tp-privacy{font:400 14px/1.6 var(--sans);color:var(--muted);}
+.tp-privacy a{color:var(--navy);text-decoration:underline;}
+@media (max-width:578.98px){ .tp-sectie .rl-rij{grid-template-columns:1fr;} }
+
+/* Locaties overview (page-templates/locaties.php): filters and the location cards */
+.lo{padding:72px 120px 120px;overflow:visible;}
+.lo-filters{display:flex;flex-wrap:wrap;gap:20px 48px;margin-bottom:28px;}
+.lo-filter{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}
+.lo-filter__kop{font:600 14px/1.4 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:6px;}
+.lo-pill{all:unset;box-sizing:border-box;cursor:pointer;padding:12px 20px;border:1.5px solid var(--navy);border-radius:999px;font:500 16px/1 var(--sans);color:var(--navy);background:#fff;transition:background .2s,color .2s;}
+.lo-pill:hover{background:#eef2fa;}
+.lo-pill[aria-pressed="true"]{background:var(--navy);color:#fff;}
+.lo-pill:focus-visible{outline:3px solid var(--blue);outline-offset:3px;}
+.lo-aantal{font:500 16px/1.5 var(--sans);color:var(--muted);margin-bottom:24px;}
+.lo-kaarten{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;}
+.lo-kaart{background:#fff;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 48px rgba(19,35,123,.05);}
+.lo-kaart[hidden]{display:none;}
+.lo-kaart>img{width:100%;height:240px;object-fit:cover;}
+.lo-kaart .tekst{flex:1;padding:32px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;}
+.lo-kaart .badges{display:flex;gap:8px;}
+.lo-kaart .badge{background:var(--navy);border-radius:999px;padding:4px 12px;font:600 13px/1.4 var(--sans);color:#fff;}
+.lo-kaart h3{font:600 30px/1.08 var(--display);letter-spacing:-.6px;color:var(--navy);}
+.lo-kaart h3 a{color:inherit;}
+.lo-kaart h3 a:hover{text-decoration:underline;text-underline-offset:4px;}
+.lo-kaart address{font:400 16px/1.6 var(--sans);font-style:normal;color:var(--ink);flex:1;}
+.lo-leeg{font:400 18px/1.6 var(--sans);color:var(--ink);padding:24px 0;}
+.lo + .tp-body{padding-top:0;}
+@media (min-width:1232px) and (max-width:1679.98px){
+  .lo{padding:64px 90px 110px;}
+  .lo-kaarten{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media (min-width:896px) and (max-width:1231.98px){
+  .lo{padding:56px 64px 100px;}
+  .lo-kaarten{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+  .lo-kaart>img{height:190px;}
+  .lo-kaart .tekst{padding:26px;}
+  .lo-kaart h3{font-size:24px;}
+  .lo-kaart address{font-size:15px;}
+}
+@media (min-width:579px) and (max-width:895.98px){
+  .lo{padding:48px 40px 88px;}
+  .lo-kaarten{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+  .lo-kaart>img{height:220px;}
+  .lo-kaart h3{font-size:26px;}
+}
+@media (max-width:578.98px){
+  .lo{padding:36px 20px 72px;}
+  .lo-filters{gap:16px;margin-bottom:20px;}
+  .lo-filter{gap:8px;}
+  .lo-filter__kop{width:100%;font-size:13px;}
+  .lo-pill{padding:10px 15px;font-size:14px;}
+  .lo-kaarten{grid-template-columns:1fr;gap:16px;}
+  .lo-kaart{border-radius:22px;}
+  .lo-kaart>img{height:200px;}
+  .lo-kaart .tekst{padding:24px;gap:12px;}
+  .lo-kaart h3{font-size:24px;}
+  .lo-kaart address{font-size:15px;}
+}
+
+/* Long e-mail addresses and links wrap instead of running out of the card. */
+.tp-tekst{overflow-wrap:anywhere;}
+/* Phones: table rows become small blocks (label on top, then the values). */
+@media (max-width:578.98px){
+  .tp-tekst table,.tp-tekst tbody,.tp-tekst tr,.tp-tekst th,.tp-tekst td{display:block;width:auto;}
+  .tp-tekst tr{padding:12px 0;border-bottom:1px solid #eee6d9;}
+  .tp-tekst th,.tp-tekst td{padding:0;border:0;}
+  .tp-tekst td + td{margin-top:2px;}
+}

@@ -107,12 +107,10 @@ button.knop{border:0;padding:0;background:none;font:inherit;}
 .logo .word.small{left:-.55px;top:32.7px;font-size:19.7px;}
 
 /* ---------- Header: fixed under the ticker. Figma "Header (zwevend, bij terugscrollen)": after scrolling it is a
-   white floating bar; it slides away when scrolling down and comes back when scrolling up (js/mirakel.js). ---------- */
+   white floating bar that stays in place (js/mirakel.js). ---------- */
 .header{position:fixed;left:var(--page-left,0px);top:var(--hdr-top,47px);width:var(--canvas-w,1920px);padding:20px 120px;z-index:60;transition:transform .35s var(--ease);}
 .header .bar{display:flex;align-items:center;gap:40px;width:100%;padding:11px 0;border-radius:24px;border:1px solid transparent;transition:background .35s var(--ease),box-shadow .35s var(--ease),padding .35s var(--ease),backdrop-filter .35s,border-color .35s;}
 .is-scrolled .header .bar{padding:10px 10px 10px 32px;border-width:0;background:#fff;box-shadow:0 8px 28px rgba(19,35,122,.1);}
-.hdr-hidden .header{transform:translateY(-140%);}
-.hdr-hidden .header:focus-within{transform:none;}
 /* On the white bar the white "Inschrijven" button becomes the outlined one (Figma: Knop gesplitst, Omlijnd):
    a line on the top, left and bottom of the block and along its diagonal cut. */
 .is-scrolled .header .knop.light .blok{--fill:#fff;--line:rgba(19,35,123,.35);--bw:1px;background:var(--fill);box-shadow:inset var(--bw) 0 0 var(--line),inset 0 var(--bw) 0 var(--line),inset 0 calc(-1 * var(--bw)) 0 var(--line);}
@@ -540,3 +538,13 @@ html.menu-open,html.menu-open body{overflow:hidden;}
 /* Footer logo: a link to the homepage. */
 .logo-wit{text-decoration:none;border-radius:6px;}
 .logo-wit:focus-visible{outline:2px solid #fff;outline-offset:6px;}
+
+/* Screens wider than 1920: the 1920 canvas stays centred (--page-left, js/mirakel.js), but the ticker band, the
+   hero band and the footer's navy block run to the screen edges. Their content keeps its place on the canvas:
+   the band moves left by --page-left and its content moves back by the same amount. Below 1920 --page-left is 0. */
+@media (min-width:1921px){
+  #page .sec.ticker,#page .sec.hero,#page .sec.lhero,#page .sec.over-hero,#page .sec.k-hero,#page .sec.footer{
+    margin-left:calc(-1 * var(--page-left,0px));width:calc(100% + 2 * var(--page-left,0px));}
+  #page .sec.hero>*,#page .sec.lhero>*,#page .sec.over-hero>*,#page .sec.k-hero>*,#page .footer .vlak>*:not(.diag){translate:var(--page-left,0px) 0;}
+  #page .footer .vlak>.diag{width:100%;}
+}

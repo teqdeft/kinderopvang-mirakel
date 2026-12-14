@@ -412,3 +412,10 @@
 @media (min-width:896px) and (max-width:1231.98px){ .sec.blok-sec.collega{padding-bottom:3px;} }
 @media (min-width:579px) and (max-width:895.98px){ .sec.blok-sec.collega{padding-bottom:2px;} }
 @media (max-width:578.98px){ .sec.blok-sec.collega{padding-bottom:5px;} }
+/* "Wie we zoeken" holds up to six vacancies: the section grows with a second row of cards. The bottom padding is
+   the design's space under three cards, so three look as before. */
+.sec.blok-sec.vacatures{height:auto!important;padding-bottom:1px;}
+@media (min-width:896px) and (max-width:1231.98px){ .sec.blok-sec.vacatures{padding-bottom:0;} }
+@media (min-width:579px) and (max-width:895.98px){ .sec.blok-sec.vacatures{padding-bottom:0;} .vacatures .rij{height:auto;min-height:728.4px;} }
+@media (max-width:578.98px){ .sec.blok-sec.vacatures{padding-bottom:6px;} }
+@media (min-width:896px) and (max-width:1231.98px){ .vacatures .rij{align-items:stretch;} .vacatures .vac{height:auto;min-height:347.387px;} }

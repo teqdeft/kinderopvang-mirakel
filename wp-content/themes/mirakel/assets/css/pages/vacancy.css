@@ -472,3 +472,10 @@
   .sec.sollicitatie{height:auto!important;min-height:0;padding-bottom:5px;}
   .sec.andere{height:auto!important;padding-bottom:79px;}
 }
+/* Each vacancy has its own texts: the hero and "Functie" keep the design's height as a minimum and grow with
+   longer lists or a longer intro. */
+.sec.hero{height:auto;min-height:793.8px;} .sec.functie{height:auto;min-height:732px;padding-bottom:40px;}
+@media (min-width:1232px) and (max-width:1679.98px){ .sec.hero{height:auto;min-height:770.8px;} .sec.functie{height:auto;min-height:786.3px;padding-bottom:40px;} }
+@media (min-width:896px) and (max-width:1231.98px){ .sec.hero{height:auto;min-height:570px;padding-bottom:40px;} .sec.functie{height:auto;min-height:813px;padding-bottom:32px;} }
+@media (min-width:579px) and (max-width:895.98px){ .sec.hero{min-height:0;} .sec.functie{height:auto;min-height:1027px;padding-bottom:32px;} }
+@media (max-width:578.98px){ .sec.hero{min-height:0;} .sec.functie{height:auto;min-height:1528px;padding-bottom:24px;} }

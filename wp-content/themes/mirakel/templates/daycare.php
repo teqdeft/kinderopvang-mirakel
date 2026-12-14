@@ -129,7 +129,7 @@ defined( 'ABSPATH' ) || exit;
           </div>
 <?php endif; endforeach; ?>
         </div>
-        <a class="alle" href="#faq"><?php mirakel_text( 'daycare_kosten_096', 'Alle veelgestelde vragen →', 'Kosten · Alle veelgestelde vragen →' ); ?></a>
+        <a class="alle" href="<?php echo esc_url( mirakel_page_url( 'veelgestelde-vragen' ) ); ?>"><?php mirakel_text( 'daycare_kosten_096', 'Alle veelgestelde vragen →', 'Kosten · Alle veelgestelde vragen →' ); ?></a>
       </div>
     </div>
   </section>

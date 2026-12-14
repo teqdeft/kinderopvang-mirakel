@@ -5,6 +5,7 @@
  *   rondleiding   each location page, "Rondleiding aanvragen" (to that location's e-mail address)
  *   vacature      each vacancy page, "Solliciteer direct"
  *   rondleiding_pagina  the page "Rondleiding aanvragen" (page-templates/rondleiding.php), to info@
+ *   contact       text pages with "Contactformulier tonen" on (page-templates/tekst.php, the page Contact), to info@
  *
  * The forms are created once with the markup of the design, so the page looks the same and the page scripts
  * (assets/js/pages) still do the checks and show the thank-you message. After that they are edited in Contact Form 7:
@@ -149,6 +150,37 @@ function mirakel_forms() {
 				'recipient'   => MIRAKEL_INFO_EMAIL,
 				'body'        => "Aanvraag voor een rondleiding via de website.\n\nNaam ouder: [naam-ouder]\nNaam kind: [naam-kind]\nGeslacht kind: [geslacht]\nLeeftijd kind: [leeftijd]\nSchool: [school]\nTelefoonnummer: [telefoon]\nE-mailadres: [email]\n\nVoorkeursdag: [dag]\nVoorkeur vestiging, 1e keuze: [vestiging-1]\nVoorkeur vestiging, 2e keuze: [vestiging-2]\n\nOpmerking:\n[opmerking]\n\n-- \nVerstuurd via [_url]",
 				'reply_to'    => '[naam-ouder] <[email]>',
+				'attachments' => '',
+			),
+			'settings' => '',
+		),
+		// Text pages (page-templates/tekst.php) with "Contactformulier tonen": the fields of the old site's contact form.
+		'contact' => array(
+			'title' => 'Contact (tekstpagina)',
+			'id'    => 'contactformulier',
+			'class' => 'rl-form',
+			'form'  => implode(
+				"\n",
+				array(
+					'<div class="rl-rij">',
+					'  <div class="rl-veld"><label for="ct-naam">Naam <i>*</i></label>[text* naam id:ct-naam autocomplete:name]</div>',
+					'  <div class="rl-veld"><label for="ct-email">E-mailadres <i>*</i></label>[email* email id:ct-email autocomplete:email placeholder "naam@voorbeeld.nl"]</div>',
+					'</div>',
+					'<div class="rl-rij">',
+					'  <div class="rl-veld"><label for="ct-tel">Telefoonnummer</label>[tel telefoon id:ct-tel autocomplete:tel placeholder "06 12345678"]</div>',
+					'  <div class="rl-veld"><label for="ct-onderwerp">Onderwerp</label>[text onderwerp id:ct-onderwerp]</div>',
+					'</div>',
+					'<div class="rl-veld"><label for="ct-bericht">Je vraag of opmerking <i>*</i></label>[textarea* bericht id:ct-bericht x5 maxlength:3000]</div>',
+					'<div class="knoprij">',
+					'  ' . $button( 'Versturen' ),
+					'</div>',
+				)
+			),
+			'mail'  => array(
+				'subject'     => 'Bericht via de website: [onderwerp]',
+				'recipient'   => MIRAKEL_INFO_EMAIL,
+				'body'        => "Bericht via het contactformulier van de website.\n\nNaam: [naam]\nE-mail: [email]\nTelefoon: [telefoon]\nOnderwerp: [onderwerp]\n\nBericht:\n[bericht]\n\n-- \nVerstuurd via [_url]",
+				'reply_to'    => '[naam] <[email]>',
 				'attachments' => '',
 			),
 			'settings' => '',

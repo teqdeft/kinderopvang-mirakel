@@ -105,13 +105,13 @@ defined( 'ABSPATH' ) || exit;
         <span class="nr" style="background:#1ecc60;"><?php mirakel_text( 'costs_zo_werkt_het_061', '1', 'Zo werkt het · 1' ); ?></span>
         <h3><?php mirakel_text( 'costs_zo_werkt_het_062', 'Kinderopvangtoeslag', 'Zo werkt het · Kinderopvangtoeslag' ); ?></h3>
         <p><?php mirakel_text( 'costs_zo_werkt_het_063', 'Wat het is en wie er recht op heeft.', 'Zo werkt het · Wat het is en wie er recht op heeft.' ); ?></p>
-        <a class="lees" href="#faq"><?php mirakel_text( 'costs_zo_werkt_het_064', 'Lees meer in de veelgestelde vragen →', 'Zo werkt het · Lees meer in de veelgestelde vragen →' ); ?></a>
+        <a class="lees" href="<?php echo esc_url( mirakel_page_url( 'veelgestelde-vragen', 'kosten' ) ); ?>"><?php mirakel_text( 'costs_zo_werkt_het_064', 'Lees meer in de veelgestelde vragen →', 'Zo werkt het · Lees meer in de veelgestelde vragen →' ); ?></a>
       </li>
       <li class="stap">
         <span class="nr" style="background:#0a94e5;"><?php mirakel_text( 'costs_zo_werkt_het_065', '2', 'Zo werkt het · 2' ); ?></span>
         <h3><?php mirakel_text( 'costs_zo_werkt_het_066', 'Wat je zelf betaalt', 'Zo werkt het · Wat je zelf betaalt' ); ?></h3>
         <p><?php mirakel_text( 'costs_zo_werkt_het_067', 'Een rekenvoorbeeld met het uurtarief en de toeslag.', 'Zo werkt het · Een rekenvoorbeeld met het uurtarief en de toes…' ); ?></p>
-        <a class="lees" href="#faq"><?php mirakel_text( 'costs_zo_werkt_het_068', 'Lees meer in de veelgestelde vragen →', 'Zo werkt het · Lees meer in de veelgestelde vragen →' ); ?></a>
+        <a class="lees" href="<?php echo esc_url( mirakel_page_url( 'veelgestelde-vragen', 'kosten' ) ); ?>"><?php mirakel_text( 'costs_zo_werkt_het_068', 'Lees meer in de veelgestelde vragen →', 'Zo werkt het · Lees meer in de veelgestelde vragen →' ); ?></a>
       </li>
       <li class="stap">
         <span class="nr" style="background:#fc555e;"><?php mirakel_text( 'costs_zo_werkt_het_069', '3', 'Zo werkt het · 3' ); ?></span>
