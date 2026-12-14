@@ -813,3 +813,26 @@
   .sec.werk{height:auto!important;padding-bottom:2px;}
   .sec.insta{height:auto!important;padding-bottom:2px;}
 }
+
+/* Quick links: the buttons are an editable repeater (inc/snelknoppen.php). With more buttons than the design
+   has, a panel grows instead of overflowing; the three columns keep one height (flex rows stretch). */
+.sec.snel{height:auto!important;min-height:1080px;}
+.snel .panel{height:auto!important;min-height:500px;flex:1 0 auto;}
+@media (min-width:1232px) and (max-width:1679.98px){
+  .sec.snel{min-height:890px;}
+  .snel .panel{min-height:420px;padding-bottom:50px;}
+}
+@media (min-width:896px) and (max-width:1231.98px){
+  .sec.snel{min-height:755px;}
+  .snel .panel{min-height:421.09px;}
+}
+@media (min-width:579px) and (max-width:895.98px){
+  .sec.snel{min-height:1097px;}
+  .snel .col{height:auto!important;min-height:347px;}
+  .snel .panel{flex:none;min-height:347px;}
+  .snel .col .photo{height:auto!important;min-height:347px;}
+}
+@media (max-width:578.98px){
+  .sec.snel{min-height:0;}
+  .snel .panel{min-height:0;}
+}

@@ -48,11 +48,7 @@ defined( 'ABSPATH' ) || exit;
         <div class="panel" style="background:#baccf2;">
           <h2><?php mirakel_text( 'home_snelknoppen_019', 'Vind een locatie', 'Snelknoppen · Vind een locatie' ); ?></h2>
           <p><?php mirakel_text( 'home_snelknoppen_020', 'Kinderdagverblijf en BSO in Amsterdam Buitenveldert, Amstelveen, Waverveen en Vinkeveen.', 'Snelknoppen · Kinderdagverblijf en BSO in Amsterdam Buitenvel…' ); ?></p>
-          <div class="pills">
-            <a class="pill" href="#locaties">Amsterdam <img src="<?php echo esc_url( mirakel_asset( 'svg/shared/pill-arrow.svg' ) ); ?>" alt=""></a>
-            <a class="pill" href="#locaties">Amstelveen <img src="<?php echo esc_url( mirakel_asset( 'svg/shared/pill-arrow.svg' ) ); ?>" alt=""></a>
-            <a class="pill" href="#locaties">De Ronde Venen <img src="<?php echo esc_url( mirakel_asset( 'svg/shared/pill-arrow.svg' ) ); ?>" alt=""></a>
-          </div>
+          <?php mirakel_snel_knoppen( 'snel_locatie_knoppen' ); ?>
         </div>
         <div class="photo"><img src="<?php echo esc_url( mirakel_image_url( 'home_snelknoppen_024', 'img/home/snel-c880d.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'home_snelknoppen_025', 'Kind met een blauwe ballon', 'Alt-tekst: Kind met een blauwe ballon' ) ); ?>"></div>
       </div>
@@ -60,10 +56,7 @@ defined( 'ABSPATH' ) || exit;
         <div class="panel" style="background:#dce6f5;">
           <h2><?php mirakel_text( 'home_snelknoppen_026', 'Wat kost het?', 'Snelknoppen · Wat kost het?' ); ?></h2>
           <p><?php mirakel_text( 'home_snelknoppen_027', 'Uurtarieven 2027, de kinderopvangtoeslag en wat je zelf betaalt voor kinderopvang bij Mirakel.', 'Snelknoppen · Uurtarieven 2027, de kinderopvangtoeslag en wat…' ); ?></p>
-          <div class="pills">
-            <a class="pill" href="<?php echo esc_url( mirakel_url( 'costs', 'tarieven' ) ); ?>">Tarieven 2027 <img src="<?php echo esc_url( mirakel_asset( 'svg/shared/pill-arrow.svg' ) ); ?>" alt=""></a>
-            <a class="pill" href="<?php echo esc_url( mirakel_url( 'costs', 'rekenmodule' ) ); ?>">Kinderopvangtoeslag <img src="<?php echo esc_url( mirakel_asset( 'svg/shared/pill-arrow.svg' ) ); ?>" alt=""></a>
-          </div>
+          <?php mirakel_snel_knoppen( 'snel_kosten_knoppen' ); ?>
         </div>
         <div class="photo"><img src="<?php echo esc_url( mirakel_image_url( 'home_snelknoppen_030', 'img/home/snel-2b94a.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'home_snelknoppen_031', 'Kinderen aan tafel', 'Alt-tekst: Kinderen aan tafel' ) ); ?>"></div>
       </div>
@@ -71,10 +64,7 @@ defined( 'ABSPATH' ) || exit;
         <div class="panel" style="background:#f7bdb6;">
           <h2><?php mirakel_text( 'home_snelknoppen_032', 'Rondleiding', 'Snelknoppen · Rondleiding' ); ?></h2>
           <p><?php mirakel_text( 'home_snelknoppen_033', 'Ervaar de sfeer op de groep, stel je vragen en maak kennis met onze werkwijze.', 'Snelknoppen · Ervaar de sfeer op de groep, stel je vragen en …' ); ?></p>
-          <div class="pills">
-            <a class="pill" href="<?php echo esc_url( mirakel_url( 'location', 'tour' ) ); ?>">Plan een rondleiding <img src="<?php echo esc_url( mirakel_asset( 'svg/shared/pill-arrow.svg' ) ); ?>" alt=""></a>
-            <a class="pill" href="tel:+31206613035">Bel 020 661 30 35 <img src="<?php echo esc_url( mirakel_asset( 'svg/shared/pill-arrow.svg' ) ); ?>" alt=""></a>
-          </div>
+          <?php mirakel_snel_knoppen( 'snel_rondleiding_knoppen' ); ?>
         </div>
         <div class="photo"><img src="<?php echo esc_url( mirakel_image_url( 'home_snelknoppen_036', 'img/home/snel-9b207.jpg' ) ); ?>" alt="<?php echo esc_attr( mirakel_get( 'home_snelknoppen_037', 'Lachende kinderen samen', 'Alt-tekst: Lachende kinderen samen' ) ); ?>"></div>
       </div>
