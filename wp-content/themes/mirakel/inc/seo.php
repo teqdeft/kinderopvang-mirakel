@@ -2,6 +2,11 @@
 /**
  * Meta description and the title suffix.
  *
+ * With Yoast SEO active, Yoast prints the tags and its own fields are the place to edit them. The theme then hides
+ * its "Zoekmachines" box and only supplies defaults: the designed titles ("Troetels, Vinkeveen – Kinderopvang Mirakel")
+ * for a page without a Yoast title, the written description for a page without a Yoast description, the brand name and
+ * the en dash as separator, and a Dutch 404 title.
+ *
  * Every page, location and vacancy gets a "Zoekmachines" box with a meta description. Left empty, the page uses
  * a written default (per page type, or built from the location's or vacancy's own name), so no page goes out
  * without one. All titles end in " – Kinderopvang Mirakel", also the WordPress pages (privacy, 404, search).
@@ -10,10 +15,18 @@ defined( 'ABSPATH' ) || exit;
 
 const MIRAKEL_BRAND = 'Kinderopvang Mirakel';
 
+/** Yoast SEO installed: it prints the title, description, Open Graph and schema; the theme only feeds it. */
+function mirakel_yoast_active() {
+	return defined( 'WPSEO_VERSION' );
+}
+
 add_action(
 	'acf/init',
 	function () {
 		$types = array( 'page', MIRAKEL_LOCATION_TYPE, MIRAKEL_VACANCY_TYPE );
+		if ( mirakel_yoast_active() ) {
+			return; // Yoast has its own description field per page; see the Yoast section below
+		}
 		acf_add_local_field_group(
 			array(
 				'key'      => 'group_mirakel_seo',
@@ -57,6 +70,7 @@ function mirakel_default_description() {
 		'daycare' => 'Kinderdagverblijf bij Mirakel: vaste gezichten, een vast ritme en veel buiten spelen. Bekijk de groepen, een dag bij ons en de locaties.',
 		'costs'   => 'Wat kost kinderopvang bij Mirakel? De uurtarieven voor kinderdagverblijf en BSO, de kinderopvangtoeslag en wat je zelf betaalt.',
 		'careers' => 'Werken bij Kinderopvang Mirakel: bekijk de vacatures, lees waarom collega\'s blijven en hoe solliciteren bij ons gaat.',
+		'bso'     => 'BSO bij Mirakel voor kinderen van 4 tot 12 jaar: ophalen van school, spelen, sport en workshops, ook in de vakanties. Bekijk de vijf locaties.',
 		'about'   => 'Kinderopvang Mirakel is sinds 1992 een familiebedrijf in Amsterdam, Amstelveen en De Ronde Venen. Lees wie we zijn en hoe we werken.',
 	);
 	if ( $key && isset( $texts[ $key ] ) ) {
@@ -72,7 +86,7 @@ function mirakel_default_description() {
 }
 
 function mirakel_meta_description() {
-	if ( is_404() || is_search() ) {
+	if ( mirakel_yoast_active() || is_404() || is_search() ) {
 		return;
 	}
 	$text = ( is_singular() && function_exists( 'get_field' ) ) ? (string) get_field( 'seo_beschrijving' ) : '';
@@ -100,3 +114,78 @@ add_filter(
 		return '–';
 	}
 );
+
+/* ---------- Yoast SEO ---------- */
+
+/** The theme's title for this page, or '' when the page has none of its own (then Yoast's title template applies). */
+function mirakel_yoast_theme_title() {
+	if ( is_404() ) {
+		return 'Pagina niet gevonden – ' . MIRAKEL_BRAND;
+	}
+	if ( is_search() ) {
+		return 'Zoeken – ' . MIRAKEL_BRAND;
+	}
+	if ( is_singular() && '' !== trim( (string) get_post_meta( get_queried_object_id(), '_yoast_wpseo_title', true ) ) ) {
+		return ''; // the editor set a title in Yoast
+	}
+	return function_exists( 'mirakel_document_title' ) ? (string) mirakel_document_title( '' ) : '';
+}
+
+/** The description to fall back on when the Yoast field of the page is empty. */
+function mirakel_yoast_theme_description() {
+	if ( is_404() || is_search() ) {
+		return '';
+	}
+	return trim( preg_replace( '/\s+/', ' ', wp_strip_all_tags( mirakel_default_description() ) ) );
+}
+
+if ( mirakel_yoast_active() ) {
+	foreach ( array( 'wpseo_title', 'wpseo_opengraph_title', 'wpseo_twitter_title' ) as $mirakel_hook ) {
+		add_filter(
+			$mirakel_hook,
+			function ( $title ) {
+				$own = mirakel_yoast_theme_title();
+				return '' !== $own ? $own : $title;
+			}
+		);
+	}
+	foreach ( array( 'wpseo_metadesc', 'wpseo_opengraph_desc', 'wpseo_twitter_description' ) as $mirakel_hook ) {
+		add_filter(
+			$mirakel_hook,
+			function ( $desc ) {
+				return '' !== trim( (string) $desc ) ? $desc : mirakel_yoast_theme_description();
+			}
+		);
+	}
+	// The brand in shared links and in the schema data too (WordPress's own site name may read differently).
+	add_filter(
+		'wpseo_opengraph_site_name',
+		function () {
+			return MIRAKEL_BRAND;
+		}
+	);
+	foreach ( array( 'wpseo_schema_website', 'wpseo_schema_organization' ) as $mirakel_hook ) {
+		add_filter(
+			$mirakel_hook,
+			function ( $data ) {
+				if ( is_array( $data ) && isset( $data['name'] ) ) {
+					$data['name'] = MIRAKEL_BRAND;
+				}
+				return $data;
+			}
+		);
+	}
+	// %%sitename%% and %%sep%% in Yoast's title templates: the brand as the review asks, with an en dash.
+	add_filter(
+		'wpseo_replacements',
+		function ( $replacements ) {
+			if ( isset( $replacements['%%sitename%%'] ) ) {
+				$replacements['%%sitename%%'] = MIRAKEL_BRAND;
+			}
+			if ( isset( $replacements['%%sep%%'] ) ) {
+				$replacements['%%sep%%'] = '–';
+			}
+			return $replacements;
+		}
+	);
+}
