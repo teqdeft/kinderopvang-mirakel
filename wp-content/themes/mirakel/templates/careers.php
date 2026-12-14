@@ -98,7 +98,7 @@ defined( 'ABSPATH' ) || exit;
       <div class="leren">
         <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/careers/waarom-103c4.svg' ) ); ?>" alt="">Werken en leren</div>
         <h2><?php mirakel_text( 'careers_bbl_065', 'Werken en leren met de BBL.', 'BBL · Werken en leren met de BBL.' ); ?></h2>
-        <p><?php mirakel_text( 'careers_bbl_066', 'Nog geen diploma? Met de BBL ga je 1 dag per week naar school en werk je daarnaast op een van onze locaties. Mirakel betaalt je opleiding.', 'BBL · Nog geen diploma? Met de BBL ga je 1 dag per we…' ); ?></p>
+        <p><?php mirakel_text( 'careers_bbl_066', 'Nog geen diploma? Met de BBL ga je 1 dag per week naar het ROC van Amstelveen en werk je daarnaast op een van onze locaties. Je haalt je diploma op niveau 4 en Mirakel betaalt je opleiding.', 'BBL · Nog geen diploma? Met de BBL ga je 1 dag per we…' ); ?></p>
         <a class="knop light" href="<?php echo esc_url( mirakel_vacancy_url( 'pedagogisch-medewerker-in-opleiding-bbl' ) ); ?>"><span class="blok"><?php mirakel_text( 'careers_bbl_067', 'Meer over de BBL', 'BBL · Meer over de BBL' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
       </div>
 
