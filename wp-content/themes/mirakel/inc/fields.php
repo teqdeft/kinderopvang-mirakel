@@ -66,6 +66,9 @@ function mirakel_html( $key, $default, $label = '' ) {
 		$privacy = get_privacy_policy_url();
 		if ( $privacy ) {
 			$html = str_replace( 'href="#privacy"', 'href="' . esc_url( $privacy ) . '"', $html );
+			if ( function_exists( 'mirakel_cookie_footer_link' ) ) {
+				$html = mirakel_cookie_footer_link( $html );
+			}
 		}
 	}
 	echo wp_kses_post( $html );

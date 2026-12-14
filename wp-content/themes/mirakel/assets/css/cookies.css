@@ -1,0 +1,60 @@
+/* Cookie banner (inc/cookies.php). Sits outside the zoomed #page, so sizes are real pixels. */
+.mc{position:fixed;left:24px;bottom:24px;z-index:200;width:440px;max-width:calc(100vw - 48px);max-height:calc(100vh - 48px);overflow:auto;
+  font-family:var(--sans,'Poppins',Arial,sans-serif);color:#2b2f45;border-radius:20px;background:#fff;
+  box-shadow:0 18px 50px rgba(19,35,123,.22),0 2px 8px rgba(19,35,123,.08);
+  animation:mc-in .35s cubic-bezier(.2,.8,.2,1);}
+.mc[hidden]{display:none;}
+@keyframes mc-in{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:none;}}
+@media (prefers-reduced-motion:reduce){.mc{animation:none;}}
+.mc-kaart{padding:24px 24px 22px;}
+.mc-titel{margin:0 0 8px;font:700 20px/1.25 'Montserrat',var(--sans,Arial),sans-serif;color:#13237b;}
+.mc-tekst{margin:0;font-size:14px;line-height:1.6;}
+.mc a{color:#13237b;text-decoration:underline;text-underline-offset:3px;}
+.mc a:hover{color:#0a94e5;}
+
+.mc-keuzes{margin:16px 0 0;}
+.mc-keuzes fieldset{margin:0;padding:0;border:0;}
+.mc-verborgen{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+.mc-keuze{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:16px;padding:12px 0;border-top:1px solid #e6e8f2;}
+.mc-keuze label{grid-column:1;grid-row:1;font-weight:600;font-size:14px;color:#13237b;cursor:pointer;}
+.mc-keuze p{grid-column:1/-1;grid-row:2;margin:4px 0 0;font-size:13px;line-height:1.5;color:#5b6078;}
+.mc-altijd{font-weight:400;color:#5b6078;}
+/* Switch */
+.mc-schakel{grid-column:2;grid-row:1;appearance:none;-webkit-appearance:none;margin:0;width:44px;height:26px;border-radius:13px;
+  background:#c9cde0;position:relative;cursor:pointer;transition:background .2s;flex:none;}
+.mc-schakel::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;
+  box-shadow:0 1px 3px rgba(0,0,0,.2);transition:transform .2s;}
+.mc-schakel:checked{background:#13237b;}
+.mc-schakel:checked::after{transform:translateX(18px);}
+.mc-schakel:disabled{background:#8a93c4;cursor:default;}
+.mc-schakel:focus-visible{outline:3px solid #0a94e5;outline-offset:2px;}
+
+.mc-knoppen{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px;}
+.mc-knop{flex:1 1 150px;min-height:46px;padding:10px 18px;border-radius:999px;font:600 14px/1.2 var(--sans,'Poppins',Arial,sans-serif);cursor:pointer;
+  border:2px solid #13237b;transition:background .2s,color .2s,border-color .2s;}
+.mc-knop[hidden]{display:none;}
+.mc-vol{background:#13237b;color:#fff;}
+.mc-vol:hover{background:#1c2f9a;border-color:#1c2f9a;}
+.mc-rand{background:#fff;color:#13237b;}
+.mc-rand:hover{background:#eef0f8;}
+.mc-link{flex:1 0 100%;min-height:32px;padding:4px 0;border:0;background:none;font:500 14px/1.2 var(--sans,'Poppins',Arial,sans-serif);
+  color:#13237b;text-decoration:underline;text-underline-offset:3px;cursor:pointer;}
+.mc-link:hover{color:#0a94e5;}
+.mc button:focus-visible{outline:3px solid #0a94e5;outline-offset:3px;}
+
+@media (max-width:578.98px){
+  .mc{left:12px;right:12px;bottom:12px;width:auto;max-width:none;max-height:calc(100vh - 24px);border-radius:18px;}
+  .mc-kaart{padding:20px 18px 16px;}
+  .mc-titel{font-size:18px;}
+  .mc-tekst{font-size:13.5px;}
+  .mc-knop{flex-basis:100%;}
+}
+
+/* Footer © line with the extra "Cookie-instellingen" link: keep it clear of the credit line. */
+@media (min-width:579px) and (max-width:895.98px){
+  .footer .copy{top:717.22px;}
+  .footer .copy a[href$="#cookie-instellingen"]{display:block;}
+}
+@media (max-width:578.98px){
+  .footer .copy{top:962px;}
+}
