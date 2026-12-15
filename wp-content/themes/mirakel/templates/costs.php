@@ -17,7 +17,7 @@ defined( 'ABSPATH' ) || exit;
         <h1><?php mirakel_html( 'costs_kosten_005', '<span class="r1">Wat kost kinderopvang</span> <br><span>bij Mirakel?</span>', 'Kosten · Wat kost kinderopvang bij Mirakel?' ); ?></h1>
         <p class="lead"><?php mirakel_text( 'costs_kosten_006', 'Je betaalt een uurtarief. Via de kinderopvangtoeslag krijg je een deel terug. Wat overblijft, betaal je zelf.', 'Kosten · Je betaalt een uurtarief. Via de kinderopvangto…' ); ?></p>
         <div class="knoppen">
-          <a class="knop dark" href="#rekenmodule"><span class="blok"><?php mirakel_text( 'costs_kosten_007', 'Bereken je kosten', 'Kosten · Bereken je kosten' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
+          <a class="knop dark" href="<?php echo '' !== mirakel_reken_code() ? '#rekenmodule' : '#tarieven'; ?>"><span class="blok"><?php if ( '' !== mirakel_reken_code() ) : ?><?php mirakel_text( 'costs_kosten_007', 'Bereken je kosten', 'Kosten · Bereken je kosten' ); ?><?php else : ?>Bekijk de tarieven<?php endif; ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
           <a class="knop light ext" href="#"><span class="blok"><?php mirakel_text( 'costs_kosten_008', 'Tarieven 2027 als PDF', 'Kosten · Tarieven 2027 als PDF' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
         </div>
       </div>
@@ -46,56 +46,15 @@ defined( 'ABSPATH' ) || exit;
     <p class="noot"><?php mirakel_text( 'costs_tarieven_044', 'Uurtarief bij 52 weken opvang per jaar. Alle tarieven, ook voor extra dagen, staan in de tarieven-PDF.', 'Tarieven · Uurtarief bij 52 weken opvang per jaar. Alle ta…' ); ?></p>
   </section>
 
+  <?php if ( '' !== mirakel_reken_code() ) : ?>
   <section class="sec reken" id="rekenmodule">
     <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/costs/reken-a37f2.svg' ) ); ?>" alt="">Rekenhulp</div>
     <h2 class="kop60"><?php mirakel_html( 'costs_rekenmodule_046', 'Reken uit wat je <span>zelf betaalt.</span>', 'Rekenmodule · Reken uit wat je zelf betaalt.' ); ?></h2>
     <p class="lead"><?php mirakel_text( 'costs_rekenmodule_047', 'Vul je inkomen en het aantal uren opvang in. De rekenhulp laat zien wat je na de kinderopvangtoeslag zelf betaalt.', 'Rekenmodule · Vul je inkomen en het aantal uren opvang in. De…' ); ?></p>
 
-    <div class="calc">
-      <form id="calc" novalidate onsubmit="return false;">
-        <fieldset class="veld breed">
-          <legend><?php mirakel_text( 'costs_rekenmodule_048', 'Soort opvang', 'Rekenmodule · Soort opvang' ); ?></legend>
-          <div class="soort">
-            <input type="radio" name="soort" id="soort-kdv" value="kdv" checked><label for="soort-kdv"><?php mirakel_text( 'costs_rekenmodule_049', 'Kinderdagverblijf', 'Rekenmodule · Kinderdagverblijf' ); ?></label>
-            <input type="radio" name="soort" id="soort-bso" value="bso"><label for="soort-bso"><?php mirakel_text( 'costs_rekenmodule_050', 'Buitenschoolse opvang', 'Rekenmodule · Buitenschoolse opvang' ); ?></label>
-          </div>
-        </fieldset>
-        <div class="veld">
-          <label for="c-locatie"><?php mirakel_text( 'costs_rekenmodule_051', 'Locatie', 'Rekenmodule · Locatie' ); ?></label>
-          <select class="invoer" id="c-locatie"></select>
-        </div>
-        <div class="veld">
-          <label for="c-inkomen"><?php mirakel_text( 'costs_rekenmodule_052', 'Gezamenlijk inkomen per jaar', 'Rekenmodule · Gezamenlijk inkomen per jaar' ); ?></label>
-          <div class="euro"><span aria-hidden="true">€</span><input class="invoer" id="c-inkomen" type="number" inputmode="numeric" min="0" step="1000" value="60000"></div>
-        </div>
-        <div class="veld">
-          <label for="c-uren"><?php mirakel_text( 'costs_rekenmodule_053', 'Uren opvang per dag', 'Rekenmodule · Uren opvang per dag' ); ?></label>
-          <input class="invoer" id="c-uren" type="number" inputmode="decimal" min="0" max="12" step="0.5" value="10">
-        </div>
-        <div class="veld">
-          <label for="c-dagen"><?php mirakel_text( 'costs_rekenmodule_054', 'Dagen per week', 'Rekenmodule · Dagen per week' ); ?></label>
-          <select class="invoer" id="c-dagen">
-            <option value="1">1 dag</option>
-            <option value="2" selected>2 dagen</option>
-            <option value="3">3 dagen</option>
-            <option value="4">4 dagen</option>
-            <option value="5">5 dagen</option>
-          </select>
-        </div>
-      </form>
-
-      <div class="uitkomst" aria-live="polite">
-        <h3><?php mirakel_text( 'costs_rekenmodule_055', 'Jouw schatting per maand', 'Rekenmodule · Jouw schatting per maand' ); ?></h3>
-        <dl>
-          <div><dt>Uren opvang per maand, à <span id="o-tarief">–</span> per uur</dt><dd id="o-uren">–</dd></div>
-          <div><dt><?php mirakel_text( 'costs_rekenmodule_056', 'Brutokosten per maand', 'Rekenmodule · Brutokosten per maand' ); ?></dt><dd id="o-bruto">–</dd></div>
-          <div><dt>Kinderopvangtoeslag (indicatief, <span id="o-pct">–</span>)</dt><dd id="o-toeslag">–</dd></div>
-        </dl>
-        <div class="netto"><span><?php mirakel_text( 'costs_rekenmodule_057', 'Je betaalt zelf', 'Rekenmodule · Je betaalt zelf' ); ?></span><output id="o-netto" for="c-locatie c-inkomen c-uren c-dagen">–</output></div>
-        <p class="disclaimer"><?php mirakel_text( 'costs_rekenmodule_058', 'Indicatieve berekening voor een eerste kind, op basis van 52 weken opvang per jaar. Je werkelijke kinderopvangtoeslag hangt af van je situatie; controleer dit bij de Belastingdienst.', 'Rekenmodule · Indicatieve berekening voor een eerste kind, op…' ); ?></p>
-      </div>
-    </div>
+    <div class="reken__module"><?php echo mirakel_reken_code(); // phpcs:ignore WordPress.Security.EscapeOutput ?></div>
   </section>
+  <?php endif; ?>
 
   <section class="sec stappen" id="zo-werkt-het">
     <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/costs/stappen-7551e.svg' ) ); ?>" alt="">Zo werkt de toeslag</div>

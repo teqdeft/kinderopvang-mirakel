@@ -111,8 +111,8 @@ defined( 'ABSPATH' ) || exit;
       <div class="kost-kaart">
         <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/daycare/kosten-e796e.svg' ) ); ?>" alt="">Wat kost het?</div>
         <h2><?php mirakel_text( 'bso_kosten_086', 'Uurtarief BSO 2027: € 10,43 tot € 11,26, afhankelijk van de locatie', 'Kosten · Uurtarief BSO 2027: € 10,43 tot € 11,26, afhank…' ); ?></h2>
-        <p><?php mirakel_text( 'bso_kosten_087', 'Met de kinderopvangtoeslag betaal je zelf vaak een stuk minder. Reken uit wat het voor jou kost.', 'Kosten · Met de kinderopvangtoeslag betaal je zelf vaak …' ); ?></p>
-        <a class="knop dark" href="<?php echo esc_url( mirakel_url( 'costs' ) ); ?>"><span class="blok"><?php mirakel_text( 'bso_kosten_088', 'Bereken je kosten', 'Kosten · Bereken je kosten' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
+        <p><?php mirakel_text( 'bso_kosten_087', 'Met de kinderopvangtoeslag betaal je zelf vaak een stuk minder. Bekijk onze uurtarieven.', 'Kosten · Met de kinderopvangtoeslag betaal je zelf vaak …' ); ?></p>
+        <a class="knop dark" href="<?php echo esc_url( mirakel_url( 'costs' ) ); ?>"><span class="blok"><?php mirakel_text( 'bso_kosten_088', 'Bekijk de tarieven', 'Kosten · Bekijk de tarieven' ); ?></span><span class="snede-pijl" aria-hidden="true"></span></a>
       </div>
       <div class="faq">
         <h2><?php mirakel_text( 'bso_kosten_089', 'Veelgestelde vragen', 'Kosten · Veelgestelde vragen' ); ?></h2>

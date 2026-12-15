@@ -161,7 +161,7 @@ function mirakel_tp_hero( $id, $defaults = array() ) {
 <section class="sec tp-hero">
   <div class="tp-hero__in">
     <nav class="kruimel" aria-label="<?php esc_attr_e( 'Kruimelpad', 'mirakel' ); ?>">
-      <a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Home', 'mirakel' ); ?></a>  /  <?php if ( $parent ) : ?><a href="<?php echo esc_url( get_permalink( $parent ) ); ?>"><?php echo esc_html( get_the_title( $parent ) ); ?></a>  /  <?php endif; ?><span aria-current="page"><?php echo esc_html( get_the_title( $id ) ); ?></span>
+      <a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Home', 'mirakel' ); ?></a>&nbsp; / &nbsp;<?php if ( $parent ) : ?><a href="<?php echo esc_url( get_permalink( $parent ) ); ?>"><?php echo esc_html( get_the_title( $parent ) ); ?></a>&nbsp; / &nbsp;<?php endif; ?><span aria-current="page"><?php echo esc_html( get_the_title( $id ) ); ?></span>
     </nav>
     <?php if ( $label ) : ?>
       <div class="label"><img src="<?php echo esc_url( mirakel_asset( 'svg/daycare/hero-7551e.svg' ) ); ?>" alt=""><?php echo esc_html( $label ); ?></div>

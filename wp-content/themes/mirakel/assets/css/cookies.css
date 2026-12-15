@@ -17,7 +17,7 @@
 .mc-verborgen{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
 .mc-keuze{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:16px;padding:12px 0;border-top:1px solid #e6e8f2;}
 .mc-keuze label{grid-column:1;grid-row:1;font-weight:600;font-size:14px;color:#13237b;cursor:pointer;}
-.mc-keuze p{grid-column:1/-1;grid-row:2;margin:4px 0 0;font-size:13px;line-height:1.5;color:#5b6078;}
+.mc-keuze p{grid-column:1/-1;grid-row:2;margin:4px 0 0;font-size:14px;line-height:1.5;color:#5b6078;}
 .mc-altijd{font-weight:400;color:#5b6078;}
 /* Switch */
 .mc-schakel{grid-column:2;grid-row:1;appearance:none;-webkit-appearance:none;margin:0;width:44px;height:26px;border-radius:13px;
@@ -46,7 +46,7 @@
   .mc{left:12px;right:12px;bottom:12px;width:auto;max-width:none;max-height:calc(100vh - 24px);border-radius:18px;}
   .mc-kaart{padding:20px 18px 16px;}
   .mc-titel{font-size:18px;}
-  .mc-tekst{font-size:13.5px;}
+  .mc-tekst{font-size:14px;}
   .mc-knop{flex-basis:100%;}
 }
 

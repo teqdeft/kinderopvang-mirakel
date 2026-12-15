@@ -351,7 +351,7 @@
    BP390 – Figma 41:10950
    ===================================================================== */
 @media (max-width:578.98px){
-  .k-hero .label,.tarieven .label,.reken .label,.stappen .label{font-size:13px;line-height:20px;}
+  .k-hero .label,.tarieven .label,.reken .label,.stappen .label{font-size:14px;line-height:20px;}
   .k-hero .label img,.tarieven .label img,.reken .label img,.stappen .label img{height:19.6px;object-fit:cover;}
   .kop60{font-size:29.5px;line-height:33px;letter-spacing:-.96px;}
   .lees{font-size:14px;}
@@ -362,7 +362,7 @@
   .k-hero>.gloed:nth-of-type(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
   .k-hero .inhoud{top:74.24px;width:390px;padding:24px 20px 0;gap:24px;flex-direction:column;align-items:center;}
   .k-hero .tekst{flex:none;width:350px;gap:13px;}
-  .k-hero .kruimel{font-size:13px;line-height:22px;}
+  .k-hero .kruimel{font-size:14px;line-height:22px;}
   /* negative margin: Source Serif 4 runs ~1% wider than Figma's Source Serif Pro; keeps Figma's line breaks */
   .k-hero h1{font-size:37px;line-height:1;letter-spacing:-1.2px;margin-right:-16px;}
   .k-hero h1 br{display:none;}
@@ -389,9 +389,9 @@
   .tabel td:nth-child(1){grid-column:1;grid-row:1;}
   .tabel td:nth-child(2){grid-column:2;grid-row:1 / span 2;}
   .tabel td:nth-child(3){grid-column:1;grid-row:2;color:var(--navy);}
-  .tabel th{font-size:13px;line-height:20px;}
+  .tabel th{font-size:14px;line-height:20px;}
   .tabel td{font-size:15px;line-height:22px;}
-  .tarieven .noot{font-size:13px;line-height:22px;}
+  .tarieven .noot{font-size:14px;line-height:22px;}
 
   /* Rekenmodule 41:11018 – calculator. The design's 350 x 320 embed slot cannot hold the fields and the estimate
      legibly, and a scrolling box inside the page hid the estimate on phones: the panel grows with its content. */
@@ -403,17 +403,17 @@
   .veld{gap:4px;}
   .veld>label,.veld>legend,.veld .vlabel{font-size:12px;line-height:16px;}
   .soort{position:relative;width:100%;padding:3px;gap:3px;}
-  .soort label{flex:1 1 auto;text-align:center;padding:10px 5px;font-size:13px;}
-  .invoer{height:40px;padding:0 12px;font-size:13px;border-radius:10px;}
+  .soort label{flex:1 1 auto;text-align:center;padding:10px 5px;font-size:14px;}
+  .invoer{height:40px;padding:0 12px;font-size:14px;border-radius:10px;}
   select.invoer{padding-right:34px;background-position:right 12px center;}
-  .euro span{left:12px;font-size:13px;}
+  .euro span{left:12px;font-size:14px;}
   .euro .invoer{padding-left:30px;}
   .uitkomst{width:auto;flex:none;padding:14px 16px;border-radius:14px;}
   .uitkomst h3{font-size:12.5px;}
   .uitkomst dl{margin-top:6px;}
-  .uitkomst dl div{padding:4px 0;font-size:13px;gap:10px;}
+  .uitkomst dl div{padding:4px 0;font-size:14px;gap:10px;}
   .uitkomst .netto{margin-top:10px;flex-direction:column;align-items:flex-start;gap:2px;}
-  .uitkomst .netto span{font-size:13px;}
+  .uitkomst .netto span{font-size:14px;}
   .uitkomst .netto output{font-size:31.5px;letter-spacing:-.8px;white-space:nowrap;}
   .uitkomst .netto small{font-size:12px;}
   .uitkomst .disclaimer{padding-top:10px;font-size:11px;line-height:1.4;}
@@ -446,3 +446,7 @@
   .sec.stappen{height:auto!important;padding-bottom:0px;}
   .sec.arr{height:auto!important;padding-bottom:0px;}
 }
+
+/* Rekenmodule: the supplier's module sets its own height (inc/rekenmodule.php). */
+.sec.reken{height:auto;min-height:0;padding-bottom:110px;}
+.reken__module{width:100%;}

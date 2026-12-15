@@ -1,5 +1,87 @@
 /* vacancy.html – page script */
-// Application form: client-side validation, inline errors, in-place confirmation (per the Figma dev note).
+// "Andere vacatures" as a slider when the cards do not fit (Figma dev note): arrows next to the heading, dots below.
+  (function () {
+    var rij = document.querySelector('.andere .vacatures'), kop = document.getElementById('andere-kop');
+    if (!rij || !kop || rij.children.length < 3) return;
+    var kaarten = [].slice.call(rij.children);
+    rij.setAttribute('role', 'list');
+    kaarten.forEach(function (k) { k.setAttribute('role', 'listitem'); });
+
+    var regel = document.createElement('div');
+    regel.className = 'andere__kop';
+    kop.parentNode.insertBefore(regel, kop);
+    regel.appendChild(kop);
+    var pijlen = document.createElement('div');
+    pijlen.className = 'andere__pijlen';
+    function knop(label, pad, stap) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', label);
+      b.innerHTML = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + pad + '"/></svg>';
+      b.addEventListener('click', function () { naar((doel === null ? positie() : doel) + stap); });
+      pijlen.appendChild(b);
+      return b;
+    }
+    var vorige = knop('Vorige vacature', 'M16 9H2M8 3L2 9l6 6', -1), volgende = knop('Volgende vacature', 'M2 9h14M10 3l6 6-6 6', 1);
+    regel.appendChild(pijlen);
+    var stippen = document.createElement('div');
+    stippen.className = 'andere__stippen';
+    stippen.setAttribute('aria-hidden', 'true');
+    rij.parentNode.insertBefore(stippen, rij.nextSibling);
+
+    // The places the slider can stop at: one per card, as far as it can scroll.
+    function plekken() {
+      var eind = rij.scrollWidth - rij.clientWidth, uit = [];
+      kaarten.forEach(function (k) {
+        var x = Math.min(k.offsetLeft - kaarten[0].offsetLeft, eind);
+        if (!uit.length || x - uit[uit.length - 1] > 2) uit.push(x);
+      });
+      return uit;
+    }
+    function positie() {
+      var p = plekken(), best = 0;
+      p.forEach(function (x, i) { if (Math.abs(x - rij.scrollLeft) < Math.abs(p[best] - rij.scrollLeft)) best = i; });
+      return best;
+    }
+    // While an arrow scrolls the row, snapping is off: a snap halfway would cancel the movement.
+    var doel = null, klaar;
+    function naar(i) {
+      var p = plekken(), rustig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      doel = Math.max(0, Math.min(p.length - 1, i));
+      rij.style.scrollSnapType = 'none';
+      rij.scrollTo({ left: p[doel], behavior: rustig ? 'auto' : 'smooth' });
+      clearTimeout(klaar);
+      klaar = setTimeout(function () { if (doel !== null) { rij.scrollTo({ left: plekken()[doel], behavior: 'auto' }); einde(); } }, 1200);
+      toon();
+    }
+    function einde() {
+      clearTimeout(klaar);
+      doel = null;
+      rij.style.scrollSnapType = '';
+      toon();
+    }
+    // The visitor takes over (swipe, trackpad): snapping goes back on at once.
+    ['pointerdown', 'touchstart', 'wheel'].forEach(function (t) {
+      rij.addEventListener(t, function () { if (doel !== null) einde(); }, { passive: true });
+    });
+    function toon() {
+      var n = plekken().length, nu = doel === null ? positie() : doel;
+      pijlen.hidden = stippen.hidden = n < 2;
+      while (stippen.children.length < n) stippen.appendChild(document.createElement('span'));
+      while (stippen.children.length > n) stippen.removeChild(stippen.lastChild);
+      [].forEach.call(stippen.children, function (s, i) { s.classList.toggle('aan', i === nu); });
+      vorige.disabled = nu === 0;
+      volgende.disabled = nu >= n - 1;
+    }
+    rij.addEventListener('scroll', function () {
+      if (doel !== null && Math.abs(rij.scrollLeft - plekken()[doel]) < 1.5) einde(); else toon();
+    }, { passive: true });
+    window.addEventListener('resize', toon);
+    window.addEventListener('load', toon);
+    toon();
+  })();
+
+  // Application form: client-side validation, inline errors, in-place confirmation (per the Figma dev note).
   (function () {
     var form = document.getElementById('sollicitatieformulier');
     if (!form) return;

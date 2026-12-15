@@ -29,7 +29,7 @@ function mirakel_snel_defaults( $kolom ) {
 		),
 		'snel_kosten_knoppen'      => array(
 			array( 'Tarieven 2027', mirakel_url( 'costs', 'tarieven' ) ),
-			array( 'Kinderopvangtoeslag', mirakel_url( 'costs', 'rekenmodule' ) ),
+			array( 'Kinderopvangtoeslag', mirakel_url( 'costs', 'zo-werkt-het' ) ),
 		),
 		'snel_rondleiding_knoppen' => array(
 			array( 'Plan een rondleiding', mirakel_url( 'location', 'tour' ) ),

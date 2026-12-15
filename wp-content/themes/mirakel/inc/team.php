@@ -111,7 +111,9 @@ function mirakel_team_cards_office() {
 		} else {
 			echo '<img src="' . esc_url( mirakel_asset( 'svg/about/team-a4bac.svg' ) ) . '" alt="">';
 		}
-		echo '<h3>' . esc_html( $m['name'] ) . '</h3><p>' . esc_html( $m['role'] ) . '</p></li>' . "\n";
+		// Soft hyphens: the two words that are wider than the narrow columns break at a good place.
+		$role = str_replace( array( 'personeelsplanning', 'onlinecommunicatie' ), array( 'personeels&shy;planning', 'online&shy;communicatie' ), esc_html( $m['role'] ) );
+		echo '<h3>' . esc_html( $m['name'] ) . '</h3><p>' . $role . '</p></li>' . "\n";
 	}
 }
 

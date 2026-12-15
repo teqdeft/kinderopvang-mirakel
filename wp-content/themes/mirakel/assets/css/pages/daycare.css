@@ -336,7 +336,7 @@
    BP390 – Figma 41:10194 (8237)
    ===================================================================== */
 @media (max-width:578.98px){
-  .label{font-size:13px;}
+  .label{font-size:14px;}
   .label img{height:21px;margin:-.7px 0;}               /* 19.6px box */
   .blok-sec{padding:72px 20px 0;gap:24px;}
   .blok-sec h2.kop{font-size:29.5px;letter-spacing:-.96px;}
@@ -378,7 +378,7 @@
   .dag{height:1072px!important;}
   .tijdlijn{flex-direction:column;gap:10px;}
   .stap{width:350px;border-radius:20px;padding:22px;gap:7px;}
-  .stap .tijd{font-size:13px;}
+  .stap .tijd{font-size:14px;}
   .stap h3{font-size:16.5px;letter-spacing:-.36px;}
   .stap p{font-size:14px;}
 
@@ -395,7 +395,7 @@
   .loc-kaart{width:350px;border-radius:20px;}
   .loc-kaart>img{height:160px;}
   .loc-kaart .tekst{padding:22px;gap:7px;}
-  .loc-kaart .badge{font-size:13px;}
+  .loc-kaart .badge{font-size:14px;}
   .loc-kaart h3{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
   .loc-kaart address{font-size:14px;}
 

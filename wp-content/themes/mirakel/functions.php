@@ -26,6 +26,7 @@ require MIRAKEL_DIR . '/inc/vacancies.php';
 require MIRAKEL_DIR . '/inc/reviews.php';
 require MIRAKEL_DIR . '/inc/text-pages.php';
 require MIRAKEL_DIR . '/inc/snelknoppen.php';
+require MIRAKEL_DIR . '/inc/rekenmodule.php';
 require MIRAKEL_DIR . '/inc/typography.php';
 require MIRAKEL_DIR . '/inc/seo.php';
 require MIRAKEL_DIR . '/inc/forms.php';

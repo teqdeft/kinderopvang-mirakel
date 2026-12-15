@@ -328,7 +328,7 @@
    BP390 – Figma 41:11231 (frame 6409)
    ====================================================================== */
 @media (max-width:578.98px){
-  .label{font-size:13px;}
+  .label{font-size:14px;}
   .label img{height:19.6px;}
 
   .blok-sec{padding:72px 20px 0;gap:24px;}
@@ -357,9 +357,9 @@
   .vacatures{height:1036px;}
   .vac{width:350px;}
   .vac h3{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
-  .chip-v{font-size:13px;}
+  .chip-v{font-size:14px;}
   .vac .bekijk{font-size:14px;}
-  .vacatures .noot{font-size:13px;}
+  .vacatures .noot{font-size:14px;}
 
   /* Why Mirakel 41:11304 */
   .waarom{height:667px;}
@@ -371,13 +371,13 @@
   .collega{height:760px;}
   .quote{width:350px;}
   .quote .wie b{font-size:14px;}
-  .quote .wie span{font-size:13px;}
+  .quote .wie span{font-size:14px;}
   .quote blockquote{font-size:17.5px;}
 
   /* How applying works 41:11351 */
   .solliciteren{height:847px;}
   .stap{width:350px;gap:7px;}
-  .stap .wanneer{font-size:13px;}
+  .stap .wanneer{font-size:14px;}
   .stap h3{font-size:16.5px;letter-spacing:-.36px;}
   .stap p{font-size:14px;}
 
@@ -389,7 +389,7 @@
   .bbl .leren p{font-size:15px;}
   .form{width:100%;border-radius:20px;padding:26.4px;gap:10px;}
   .form h2{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
-  .veld label,.veld input,.cv{font-size:13px;}
+  .veld label,.veld input,.cv{font-size:14px;}
   .form .knoprij .knop{width:100%;}
   .form .knoprij .knop .blok{flex:1 0 0;justify-content:center;}
 }

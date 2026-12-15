@@ -250,13 +250,13 @@
   .locaties .box{height:967px;gap:40px;padding:24px 24px 24px 56px;}
   .loc-lijst{width:500px;}
   .loc-lijst h2{font-size:60px;letter-spacing:-1.2px;}
-  .loc-kaart .illu:not(.lijn){width:825px;height:750px;}
+  .loc-kaart .illu:not(.lijn){width:825px;height:100%;}
   .loc-kaart .t,.loc-kaart .stad{line-height:normal;}
   .loc-kaart>span:nth-of-type(1){left:13.64px!important;top:88.32px!important;}
   .loc-kaart>span:nth-of-type(2){left:13.64px!important;top:493.12px!important;}
   .loc-kaart>span:nth-of-type(3){left:291.4px!important;top:82.8px!important;}
   .loc-kaart>span:nth-of-type(4){left:40px!important;top:276px!important;}
-  .loc-kaart>span:nth-of-type(5){left:459px!important;top:480px!important;}
+  .loc-kaart>span:nth-of-type(5){left:459px!important;top:545px!important;}
   .loc-kaart>span:nth-of-type(6){left:331.08px!important;top:148.12px!important;}
   .loc-kaart>span:nth-of-type(7){left:275.28px!important;top:221.72px!important;}
   .loc-kaart>span:nth-of-type(8){left:132.68px!important;top:341.32px!important;}
@@ -377,31 +377,31 @@
   .naam small{font-size:14px;line-height:normal;}
   .badge{padding:2px 7px;border-width:.71px;font-size:14px;line-height:normal;}
   .loc-kaart{border-radius:12px;}
-  .loc-kaart .illu:not(.lijn){width:400.67px;height:533.33px;}
+  .loc-kaart .illu:not(.lijn){width:100%;height:100%;}
   .loc-kaart .t,.loc-kaart .t.yy{font-size:14px;line-height:normal;}
   .loc-kaart .stad{font-size:17px;line-height:normal;}
-  .loc-kaart>span:nth-of-type(1){left:6.62px!important;top:62.81px!important;}
-  .loc-kaart>span:nth-of-type(2){left:6.62px!important;top:350.66px!important;}
-  .loc-kaart>span:nth-of-type(3){left:141.52px!important;top:58.88px!important;}
-  .loc-kaart>span:nth-of-type(4){left:19.43px!important;top:196.27px!important;}
-  .loc-kaart>span:nth-of-type(5){left:222.92px!important;top:341.33px!important;}
-  .loc-kaart>span:nth-of-type(6){left:168.86px!important;top:105.33px!important;}
-  .loc-kaart>span:nth-of-type(7){left:141.76px!important;top:157.67px!important;}
-  .loc-kaart>span:nth-of-type(8){left:72.51px!important;top:242.72px!important;}
-  .loc-kaart>span:nth-of-type(9){left:247.15px!important;top:445.53px!important;}
-  .loc-kaart>span:nth-of-type(10){left:147.79px!important;top:543.66px!important;}
-  .loc-kaart>span:nth-of-type(11){left:261.15px!important;top:504.41px!important;}
+  .loc-kaart>span:nth-of-type(1){left:6.62px!important;top:78.72px!important;}
+  .loc-kaart>span:nth-of-type(2){left:6.62px!important;top:439.48px!important;}
+  .loc-kaart>span:nth-of-type(3){left:141.52px!important;top:73.79px!important;}
+  .loc-kaart>span:nth-of-type(4){left:19.43px!important;top:245.99px!important;}
+  .loc-kaart>span:nth-of-type(5){left:222.92px!important;top:480px!important;}
+  .loc-kaart>span:nth-of-type(6){left:168.86px!important;top:132.01px!important;}
+  .loc-kaart>span:nth-of-type(7){left:141.76px!important;top:197.61px!important;}
+  .loc-kaart>span:nth-of-type(8){left:72.51px!important;top:304.20px!important;}
+  .loc-kaart>span:nth-of-type(9){left:247.15px!important;top:558.38px!important;}
+  .loc-kaart>span:nth-of-type(10){left:147.79px!important;top:681.37px!important;}
+  .loc-kaart>span:nth-of-type(11){left:261.15px!important;top:632.18px!important;}
   .loc-kaart>.pin{width:9.24px!important;height:9.24px!important;border-radius:2.13px;}
-  .loc-kaart>.pin:nth-of-type(1){left:89.4px!important;top:381.88px!important;}
-  .loc-kaart>.pin:nth-of-type(2){left:154.62px!important;top:106.97px!important;}
-  .loc-kaart>.pin:nth-of-type(3){left:127.52px!important;top:159.3px!important;}
-  .loc-kaart>.pin:nth-of-type(4){left:58.26px!important;top:244.35px!important;}
-  .loc-kaart>.pin:nth-of-type(5){left:232.91px!important;top:447.16px!important;}
-  .loc-kaart>.pin:nth-of-type(6){left:133.54px!important;top:545.29px!important;}
-  .loc-kaart>.pin:nth-of-type(7){left:246.91px!important;top:506.04px!important;}
-  .loc-kaart .lijn{left:96.16px!important;top:320.71px!important;width:36.98px!important;height:66.13px!important;border-right:1.07px solid rgba(255,255,255,.45);border-bottom:1.07px solid rgba(255,255,255,.45);}
+  .loc-kaart>.pin:nth-of-type(1){left:89.4px!important;top:478.61px!important;}
+  .loc-kaart>.pin:nth-of-type(2){left:154.62px!important;top:134.07px!important;}
+  .loc-kaart>.pin:nth-of-type(3){left:127.52px!important;top:199.65px!important;}
+  .loc-kaart>.pin:nth-of-type(4){left:58.26px!important;top:306.24px!important;}
+  .loc-kaart>.pin:nth-of-type(5){left:232.91px!important;top:560.43px!important;}
+  .loc-kaart>.pin:nth-of-type(6){left:133.54px!important;top:683.41px!important;}
+  .loc-kaart>.pin:nth-of-type(7){left:246.91px!important;top:634.22px!important;}
+  .loc-kaart .lijn{left:96.16px!important;top:417px!important;width:36.98px!important;height:66.13px!important;border-right:1.07px solid rgba(255,255,255,.45);border-bottom:1.07px solid rgba(255,255,255,.45);}
   .loc-kaart .lijn img{display:none;}
-  .popup{left:24px;top:177.78px;width:394px;padding:24px;gap:14px;border-width:1.07px;border-radius:12px;}
+  .popup{left:24px;top:223px;width:394px;padding:24px;gap:14px;border-width:1.07px;border-radius:12px;}
   .popup .kop{gap:9px;}
   .popup .kop i{width:8.53px;height:8.53px;border-radius:2.13px;}
   .popup .kop h3{font-size:14px;}
@@ -537,8 +537,8 @@
   .opvang .row .tekst .knop .snede-pijl{width:54px;}
 
   /* ---------- Locaties (38:5209): heading, filters, map, then the list ---------- */
-  .locaties{height:1456px;padding:80px 40px 0;}
-  .locaties .box{height:1376px;flex-direction:column;gap:18px;padding:32px;border-radius:12px;}
+  .locaties{height:1396px;padding:80px 40px 0;}
+  .locaties .box{height:1316px;flex-direction:column;gap:18px;padding:32px;border-radius:12px;}
   .loc-lijst{display:contents;}
   .loc-lijst .label{order:1;gap:8px;font-size:14px;line-height:normal;}
   .loc-lijst .label img{width:8px;height:18px;margin-top:1.5px;}
@@ -546,7 +546,7 @@
   .filters{order:3;flex:none;margin-top:0;gap:6px;overflow-x:auto;scrollbar-width:none;}
   .filters::-webkit-scrollbar{display:none;}
   .filter{flex:none;padding:9px 14px;font-size:14px;line-height:normal;}
-  .loc-kaart{order:4;flex:none;height:600px;border-radius:12px;}
+  .loc-kaart{order:4;flex:none;height:540px;border-radius:12px;}
   .locs{order:5;margin-top:0;}
   .loc-row{gap:12px;padding:13px 0;border-radius:0;}
   .loc-row:hover,.loc-row[aria-current="true"]{background:none;}
@@ -556,14 +556,14 @@
   .naam small{font-size:14px;line-height:normal;}
   .badges{gap:12px;}
   .badge{padding:2px 8px;font-size:14px;line-height:normal;}
-  .loc-kaart .illu:not(.lijn){width:804.38px;height:489.75px;}
+  .loc-kaart .illu:not(.lijn){width:804.38px;height:540px;}
   .loc-kaart .t,.loc-kaart .t.yy{font-size:14px;line-height:normal;}
   .loc-kaart .stad{font-size:18px;line-height:normal;}
   .loc-kaart>span:nth-of-type(1){left:13px!important;top:58px!important;}
   .loc-kaart>span:nth-of-type(2){left:13px!important;top:322px!important;}
   .loc-kaart>span:nth-of-type(3){left:284px!important;top:54px!important;}
   .loc-kaart>span:nth-of-type(4){left:39px!important;top:180px!important;}
-  .loc-kaart>span:nth-of-type(5){left:448px!important;top:313px!important;}
+  .loc-kaart>span:nth-of-type(5){left:448px!important;top:340px!important;}
   .loc-kaart>span:nth-of-type(6){left:325px!important;top:93px!important;}
   .loc-kaart>span:nth-of-type(7){left:271px!important;top:141px!important;}
   .loc-kaart>span:nth-of-type(8){left:132px!important;top:219px!important;}
@@ -689,7 +689,7 @@
   .snel .panel h2{font-size:27.5px;letter-spacing:-.45px;}
   .snel .panel p{width:302px;font-size:14px;line-height:1.55;}
   .snel .pills{gap:8px;}
-  .snel .pill{gap:8px;padding:11px 13px 11px 16px;font-size:13px;}
+  .snel .pill{gap:8px;padding:11px 13px 11px 16px;font-size:14px;}
   .snel .pill img{width:16px;height:16px;}
   .snel .col .photo{height:190px;}
 
@@ -701,7 +701,7 @@
   .opvang .row.rev{flex-direction:column-reverse;}
   .opvang .row .foto{width:350px;height:250px;border-radius:20px;}
   .opvang .row .tekst{gap:14px;width:100%;}
-  .opvang .label{gap:8px;font-size:13px;line-height:normal;}
+  .opvang .label{gap:8px;font-size:14px;line-height:normal;}
   .opvang .label img{width:8px;height:18px;margin-top:1.5px;}
   .opvang .row .tekst h3{font-size:26px;letter-spacing:-.28px;}
   .opvang .twee{font-size:14px;line-height:1.6;}
@@ -714,27 +714,35 @@
   .locaties{height:auto;padding:80px 20px 0;} /* grows with the wrapped filter row */
   .locaties .box{height:auto;flex-direction:column;gap:18px;padding:32px 20px 24px;border-radius:24px;}
   .loc-lijst{display:contents;}
-  .loc-lijst .label{order:1;gap:8px;font-size:13px;line-height:normal;}
+  .loc-lijst .label{order:1;gap:8px;font-size:14px;line-height:normal;}
   .loc-lijst .label img{width:8px;height:18px;margin-top:1.5px;}
   .loc-lijst h2{order:2;margin-top:0;font-size:37px;line-height:1.02;letter-spacing:-.6px;}
   /* Four filters: on a phone they wrap onto a second row, so none is hidden behind the edge. */
   .filters{order:3;flex:none;margin-top:0;gap:6px;flex-wrap:wrap;}
   .filters::-webkit-scrollbar{display:none;}
-  .filter{flex:none;padding:9px 14px;font-size:13px;line-height:normal;}
-  .loc-kaart{order:4;flex:none;height:300px;border-radius:18px;}
+  .filter{flex:none;padding:9px 14px;font-size:14px;line-height:normal;}
+  .loc-kaart{order:4;flex:none;height:auto;border-radius:18px;}
   .locs{order:5;margin-top:0;}
   .loc-row{gap:12px;padding:13px 0;border-radius:0;}
   .loc-row:hover,.loc-row[aria-current="true"]{background:none;}
   .ico{display:none;}
-  .num{width:auto;font-size:13px;line-height:normal;}
+  .num{width:auto;font-size:14px;line-height:normal;}
   .naam b{font-size:16.5px;line-height:normal;}
-  .naam small{font-size:13px;line-height:normal;}
+  .naam small{font-size:14px;line-height:normal;}
   .badges{gap:12px;}
-  .badge{padding:2px 8px;font-size:13px;line-height:normal;}
-  /* the 390 frame uses its own simplified map drawing (assets/home/loc-06b76.svg), without place names or popup */
+  .badge{padding:2px 8px;font-size:14px;line-height:normal;}
+  /* the 390 frame uses its own simplified map drawing (assets/home/loc-06b76.svg), without place names; the card with the
+     button sits below the drawing instead of on top of it */
   .loc-kaart .illu:not(.lijn){width:320px;height:300px;background:url(../../svg/home/loc-06b76.svg) 0 0/100% 100% no-repeat;}
   .loc-kaart .illu:not(.lijn) img{visibility:hidden;}
-  .loc-kaart .t,.loc-kaart .stad,.loc-kaart .lijn,.popup{display:none;}
+  .loc-kaart .t,.loc-kaart .stad,.loc-kaart .lijn,.popup .meta{display:none;}
+  .popup{position:relative;left:auto;top:auto;width:auto;margin-top:300px;padding:16px 14px 14px;gap:12px;background:#0f1c66;border:0;border-top:1px solid rgba(255,255,255,.18);border-radius:0;}
+  .popup .kop{gap:9px;}
+  .popup .kop i{width:9px;height:9px;border-radius:2px;}
+  .popup .kop{min-height:39px;} /* room for two lines, so the list below never jumps */
+  .popup .kop h3{font-size:16px;white-space:normal;}
+  .popup .knop{width:100%;margin-top:0;}
+  .popup .knop .blok{flex:1 1 auto;padding:0 0 0 14px;font-size:14px;white-space:nowrap;}
   .loc-kaart>.pin{width:9px!important;height:9px!important;border-radius:2px;}
   .loc-kaart>.pin:nth-of-type(1){left:91.5px!important;top:179.5px!important;}
   .loc-kaart>.pin:nth-of-type(2){left:156px!important;top:50px!important;}
@@ -745,12 +753,12 @@
   .loc-kaart>.pin:nth-of-type(7){left:262px!important;top:236px!important;}
 
   /* ---------- Bewijs (41:9965): text, then photo with three cards ---------- */
-  .bewijs{height:1239px;padding:80px 20px 0;}
-  .bewijs .inner{width:350px;height:1137.4px;}
+  .bewijs{height:1199px;padding:80px 20px 0;}
+  .bewijs .inner{width:350px;height:1097.4px;}
   .bewijs .inner>.gloed{display:none;}
   .bewijs .inner>img,.bewijs .inner>.hz-mask{left:40px!important;top:334.4px!important;width:270px!important;height:380px!important;}
   .bewijs .tekst{left:0;top:0;width:350px;gap:16px;}
-  .bewijs .label{gap:8px;font-size:13px;line-height:normal;}
+  .bewijs .label{gap:8px;font-size:14px;line-height:normal;}
   .bewijs .label img{width:8px;height:18px;margin-top:1.5px;}
   .bewijs .tekst h2{width:350px;font-size:37px;line-height:1.02;letter-spacing:-.6px;}
   .bewijs .tekst p{width:350px;font-size:14px;line-height:1.6;}
@@ -768,20 +776,20 @@
   .bewijs .tekst+.glass+.glass{left:0!important;top:624.4px!important;width:300px!important;}
   .quote-by{gap:10px;}
   .quote-by img{width:36px;height:36px;}
-  .quote-by b{font-size:13px;line-height:normal;white-space:nowrap;}
+  .quote-by b{font-size:14px;line-height:normal;white-space:nowrap;}
   .quote-txt{width:264px;font-size:15.5px;}
-  .placeholder{font-size:13px;line-height:normal;letter-spacing:.84px;}
-  .bewijs .tekst+.glass+.glass+.glass{left:100px!important;top:841.4px!important;width:250px!important;}
+  .placeholder{font-size:14px;line-height:normal;letter-spacing:.84px;}
+  .bewijs .tekst+.glass+.glass+.glass{left:0!important;top:841.4px!important;width:350px!important;}
   .glass h3{font-size:15px;line-height:normal;}
-  .vandaag{gap:10px;font-size:13px;line-height:normal;}
+  .vandaag{gap:10px;font-size:14px;line-height:normal;}
   .vandaag img{width:10px;height:20px;margin-top:.5px;}
-  .meer{font-size:13px;line-height:normal;}
+  .meer{font-size:14px;line-height:normal;}
 
   /* ---------- Werken bij (41:10011): stacked, photo at the bottom ---------- */
   .werk{height:774px;padding:80px 20px 0;}
   .werk .box{height:auto;flex-direction:column;align-items:flex-start;gap:16px;padding:32px 24px 16px;border-radius:28px;}
   .werk .tekst{flex:none;width:100%;gap:16px;}
-  .werk .label{gap:8px;font-size:13px;line-height:normal;}
+  .werk .label{gap:8px;font-size:14px;line-height:normal;}
   .werk .label img{width:8px;height:18px;margin-top:1.5px;}
   .werk h2{font-size:31.5px;line-height:1.06;letter-spacing:-.51px;}
   .werk p{width:302px;font-size:14px;line-height:1.6;}
@@ -802,7 +810,7 @@
   .post{flex:none;width:169px;gap:8px;}
   .post .beeld{height:169px;border-radius:18px;}
   .post .beeld .dot{left:12px;bottom:12px;width:10px;height:10px;}
-  .post p{width:auto;font-size:13px;line-height:1.45;}
+  .post p{width:auto;font-size:14px;line-height:1.45;}
 }
 
 /* Phone: text is a size smaller than the Figma phone design, so sections follow their content
@@ -835,4 +843,10 @@
 @media (max-width:578.98px){
   .sec.snel{min-height:0;}
   .snel .panel{min-height:0;}
+}
+
+/* Phone map: the name of the chosen location next to its pin (page script). */
+.pin-naam{display:none;}
+@media (max-width:578.98px){
+  .pin-naam{display:block;position:absolute;z-index:3;transform:translateY(-50%);padding:4px 10px;border-radius:999px;background:#fff;font:600 14px/1.4 var(--sans);color:var(--navy);white-space:nowrap;pointer-events:none;}
 }

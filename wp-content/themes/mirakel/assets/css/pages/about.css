@@ -213,7 +213,7 @@
   .persoon{width:128px;}
   .persoon img{width:104px;height:104px;}
   .persoon h3{font-size:15px;}
-  .persoon p{font-size:12px;} /* 12px: personeelsplanning and onlinecommunicatie fit the 128px column */
+  .persoon p{font-size:14px;} /* the two long words carry a soft hyphen (inc/team.php) */
 
   /* Technische dienst – 407 (small horizontal cards; Figma breaks the words in the narrow text column) */
   .tech{height:auto;padding:72px 40px 0;gap:19.2px;} /* grows with the stacked cards */
@@ -239,7 +239,7 @@
 
 /* ================= BP390 (Figma frame 41:11541) ================= */
 @media (max-width:578.98px){
-  .label.l14{font-size:13px;}
+  .label.l14{font-size:14px;}
   .label.l14 img{height:21px;margin:-.7px 0;}
   .kop60{font-size:29.5px;letter-spacing:-.96px;}
 
@@ -251,11 +251,11 @@
   .over-hero>.gloed:nth-child(2)>div{inset:-34.8% -24.36% !important;}
   .over-hero .inhoud{top:74.24px;width:390px;padding:24px 20px 0;gap:24px;flex-direction:column;}
   .over-hero .tekst{flex:none;width:100%;gap:13px;}
-  .over-hero .kruimel{font-size:13px;}
+  .over-hero .kruimel{font-size:14px;}
   /* Source Serif 4 runs ~5px wider than Figma's Source Serif Pro: give the h1 a little room so it wraps after "family" like the frame */
   .over-hero h1{font-size:37px;letter-spacing:-1.2px;margin-right:-6px;}
   .over-hero .verhaal{font-size:15px;}
-  .over-hero .noot{font-size:13px;}
+  .over-hero .noot{font-size:14px;}
   .over-hero .beeld{width:350px;height:300px;}
   .over-hero .beeld .hz-mask{-webkit-mask-image:url("../../img/about/hero-5e7be.png");mask-image:url("../../img/about/hero-5e7be.png");}
 
@@ -273,7 +273,7 @@
   .persoon{width:170px;}
   .persoon img{width:104px;height:104px;}
   .persoon h3{font-size:14px;}
-  .persoon p{font-size:13px;overflow-wrap:break-word;}
+  .persoon p{font-size:14px;overflow-wrap:break-word;}
 
   /* Technische dienst – 611 (full-width horizontal cards) */
   .tech{height:611px;padding:72px 20px 0;gap:19.2px;}
@@ -284,7 +284,7 @@
   .medewerker img{width:96px;height:96px;flex:none;border-radius:14px;}
   .medewerker .tekst{flex:1 0 0;min-width:1px;padding:0;gap:2px;}
   .medewerker h3{font-size:17.5px;line-height:1.15;letter-spacing:-.38px;}
-  .medewerker p{font-size:13px;line-height:1.4;}
+  .medewerker p{font-size:14px;line-height:1.4;}
 
   /* Meer over Mirakel – 1283 (stacked cards) */
   .meer-over{min-height:1258px;padding:72px 20px 0;gap:24px;}

@@ -15,7 +15,7 @@ function mirakel_asset_version( $file ) {
 }
 
 function mirakel_assets() {
-	wp_enqueue_style( 'mirakel-fonts', 'https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;1,400&family=Ubuntu:ital,wght@0,700;1,700&display=swap', array(), null );
+	wp_enqueue_style( 'mirakel-fonts', MIRAKEL_URI . '/assets/css/fonts.css', array(), mirakel_asset_version( 'assets/css/fonts.css' ) );
 	wp_enqueue_style( 'mirakel', MIRAKEL_URI . '/assets/css/mirakel.css', array( 'mirakel-fonts' ), mirakel_asset_version( 'assets/css/mirakel.css' ) );
 	wp_enqueue_script( 'mirakel', MIRAKEL_URI . '/assets/js/mirakel.js', array(), mirakel_asset_version( 'assets/js/mirakel.js' ), true );
 
@@ -26,6 +26,14 @@ function mirakel_assets() {
 	wp_enqueue_style( 'mirakel-wp', MIRAKEL_URI . '/assets/css/wp.css', array( 'mirakel' ), mirakel_asset_version( 'assets/css/wp.css' ) );
 	if ( $key && file_exists( MIRAKEL_DIR . "/assets/js/pages/{$key}.js" ) ) {
 		wp_enqueue_script( 'mirakel-page', MIRAKEL_URI . "/assets/js/pages/{$key}.js", array( 'mirakel' ), mirakel_asset_version( "assets/js/pages/{$key}.js" ), true );
+		if ( 'home' === $key ) {
+			// Location name => its tour section, for the button on the map card.
+			$urls = array();
+			foreach ( mirakel_locations() as $location ) {
+				$urls[ mb_strtolower( trim( $location->post_title ) ) ] = get_permalink( $location ) . '#tour';
+			}
+			wp_add_inline_script( 'mirakel-page', 'window.mirakelLocaties=' . wp_json_encode( $urls ) . ';', 'before' );
+		}
 	}
 }
 add_action( 'wp_enqueue_scripts', 'mirakel_assets' );
@@ -53,18 +61,6 @@ function mirakel_favicon_ico() {
 	}
 }
 add_action( 'do_faviconico', 'mirakel_favicon_ico' );
-
-/**
- * Preconnect to Google Fonts.
- */
-function mirakel_resource_hints( $urls, $relation ) {
-	if ( 'preconnect' === $relation ) {
-		$urls[] = 'https://fonts.googleapis.com';
-		$urls[] = array( 'href' => 'https://fonts.gstatic.com', 'crossorigin' );
-	}
-	return $urls;
-}
-add_filter( 'wp_resource_hints', 'mirakel_resource_hints', 10, 2 );
 
 /**
  * Document titles from the HTML site.

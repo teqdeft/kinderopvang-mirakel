@@ -39,7 +39,11 @@
     var shape = img.getAttribute('data-shape') || img.getAttribute('src') || '';
     if (!/\.png$/i.test(shape) || img.closest('.header, .footer, .ticker, [data-no-zoom]')) return;
     var cs = getComputedStyle(img);
-    if (parseFloat(cs.width) < 300 || parseFloat(cs.height) < 300) return;
+    // Small pictures keep their own outline, except a photo uploaded in place of the design's PNG: that one
+    // has no outline of its own, so it is always cut to the shape.
+    var naam = function (u) { return (u || '').split('/').pop().replace(/(-\d+x\d+|-scaled)?\.\w+$/, ''); };
+    var vervangen = img.hasAttribute('data-shape') && naam(img.getAttribute('src')) !== naam(shape);
+    if (!vervangen && (parseFloat(cs.width) < 300 || parseFloat(cs.height) < 300)) return;
     var w = document.createElement('span');
     var mask = 'url("' + (img.getAttribute('data-shape') || img.src) + '") 0 0/100% 100% no-repeat';
     w.className = 'hz-mask hz-root';
@@ -185,7 +189,7 @@
       ['Opvang', [['Kinderdagverblijf'], ['Buitenschoolse opvang', 'BSO'], ['Locaties'], ['Wat kost het']]],
       ['Praktisch', [['Praktische informatie', 'Praktisch'], ['Inschrijven'], ['Ouderapp'], ['Veelgestelde vragen'], ['Inspraak en klachten']]],
       ['Over Mirakel', [['Over Mirakel'], ['Onze werkwijze'], ['Werken bij'], ['Contact']]],
-      ['Contact', [].slice.call(fVlak.querySelectorAll('.contact span')).map(function (s) { return [s.textContent.trim(), null]; })]
+      ['Contact', [].slice.call(fVlak.querySelectorAll('.contact span, .contact a')).map(function (s) { return [s.textContent.trim(), null, s.getAttribute('href')]; })]
     ];
     var kol = document.createElement('div');
     kol.className = 'kolommen';
@@ -197,7 +201,7 @@
       kop.textContent = c[0];
       col.appendChild(kop);
       c[1].forEach(function (it) {
-        var href = it[1] === null ? null : hrefOf(it);
+        var href = it[1] === null ? it[2] : hrefOf(it);
         var el = document.createElement(href ? 'a' : 'span');
         if (href) el.href = href;
         el.textContent = it[0];

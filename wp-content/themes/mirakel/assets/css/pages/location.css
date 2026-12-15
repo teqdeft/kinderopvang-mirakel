@@ -428,10 +428,10 @@
    ===================================================================== */
 @media (max-width:578.98px){
   /* Shared bits */
-  .loc .label{font-size:13px;}
+  .loc .label{font-size:14px;}
   .loc .label img{height:19.6px;object-fit:cover;}
   .kop60{font-size:29.5px;letter-spacing:-.96px;}
-  .tag{font-size:13px;}
+  .tag{font-size:14px;}
   .kaart{border-radius:20px;}
   .kaart .tekst{padding:22px;gap:7px;}
   .kaart h3{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
@@ -444,11 +444,11 @@
   .lhero>.gloed:nth-child(2){left:-46.8px!important;top:58.5px!important;width:156px!important;height:109.2px!important;}
   .lhero .inhoud{flex-direction:column;align-items:flex-start;gap:13px;}
   .lhero .tekst,.beeld{display:contents;}
-  .kruimel{order:1;font-size:13px;}
+  .kruimel{order:1;font-size:14px;}
   .lhero .tags{order:2;}
   .lhero h1{order:3;font-size:37px;letter-spacing:-1.2px;}
   .beschikbaar{order:4;border-radius:14px;padding:18px;}
-  .beschikbaar h2,.beschikbaar p{font-size:13px;}
+  .beschikbaar h2,.beschikbaar p{font-size:14px;}
   .lhero .tekst>.knop{order:5;height:48px;}
   .lhero .tekst>.knop .blok{font-size:14px;}
   .lhero .tekst>.knop .snede-pijl{width:54px;}
@@ -470,8 +470,8 @@
   .ankers{width:350px;flex-direction:column;gap:16px;}
   .ankers .kaart{width:350px;}
   .ankers .kaart>img{height:200px;}
-  .chips2 li{font-size:13px;}
-  .noot{font-size:13px;}
+  .chips2 li{font-size:14px;}
+  .noot{font-size:14px;}
 
   /* Team: photo above the quotes */
   .team{height:1004px;}
@@ -481,7 +481,7 @@
   .quotes{width:100%;gap:24px;}
   .quotes blockquote{font-size:18.5px;letter-spacing:-.36px;}
   .quotes figcaption b{font-size:16.5px;}
-  .quotes figcaption span{font-size:13px;}
+  .quotes figcaption span{font-size:14px;}
   .quotes .assistent{font-size:14px;}
 
   /* Praktisch: stacked cards */
@@ -500,14 +500,14 @@
   .plattegrond{height:280px;border-radius:20px;background:repeating-linear-gradient(90deg,transparent 0 41.75px,rgba(255,255,255,.05) 41.75px 43.75px) 2px 0/306.25px 100% no-repeat var(--navy-deep);}
   .plattegrond .lijn{display:none;}
   .plattegrond b{font-size:16px;}
-  .plattegrond span{font-size:13px;}
+  .plattegrond span{font-size:14px;}
   .aanvraag{width:100%;padding:26.4px;border-radius:20px;min-height:663.8px;}
   .aanvraag form{gap:10px;}
   .aanvraag h2{font-size:20px;line-height:1.15;letter-spacing:-.44px;}
   .aanvraag .uitleg{font-size:14px;}
   .veld .regel{height:auto;min-height:19.6px;flex-wrap:wrap;row-gap:2px;} /* long error messages wrap under the label instead of overlapping the input */
-  .veld label{font-size:13px;}
-  .veld input{font-size:13px;}
+  .veld label{font-size:14px;}
+  .veld input{font-size:14px;}
   .knoprij .knop{width:100%;height:48px;}
   .knoprij .knop .blok{flex:1;justify-content:center;font-size:14px;}
   .knoprij .knop .snede-pijl{width:54px;}
